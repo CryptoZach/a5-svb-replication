@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T02:05:00Z
+url: https://web.archive.org/cdx/search/cdx?url=businesswire.com/news/home/20230308005795/en*&output=json&fl=timestamp,original,statuscode,digest&limit=4
+http_status: 200
+content_type: not recorded (curl -w printed http=200 at fetch time)
+bytes: 533
+sha256: a642e43687bb4e78564a69e9812da2be5df3a43efe67caeb95f849715a576a64
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

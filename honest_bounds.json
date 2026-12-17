@@ -1,0 +1,142 @@
+{
+ "task": "A5 Phase D D4: relative-magnitudes honest bounds (RR 2023 Delta^RM)",
+ "spec": "event study: depeg_pct ~ i(hours_binned, treated, ref=-1) + token FE; panel clean: drop MIM/LUSD, drop USDC price<0.80; window +-72h around 2023-03-10 21:00 UTC; BUSD excluded; G=7; cluster-by-token vcov NOT used (point-estimate arithmetic only)",
+ "of_record_gates_reproduced": {
+  "trough_k": 10,
+  "trough_beta": -9.77,
+  "n_pre_coefs": 71,
+  "pre_mean_abs": 0.03
+ },
+ "V_max_abs_consecutive_pre_change_pp": 0.0986,
+ "V_definition": "max |beta_{s+1} - beta_s| over the 71 observed pre coefficients augmented with the reference-period zero at bin -1 (71 diffs); step into ref included per delta_{-1}=0 normalization",
+ "V_argmax_left_bin": -25,
+ "V_excluding_ref_step_pp": 0.0986,
+ "trough_plus10": {
+  "strict_RR_accumulation_11_steps": {
+   "label": "strict RR linear accumulation: 11 consecutive steps from ref bin -1 to bin +10",
+   "estimate_pp": -9.767,
+   "steps": 11,
+   "half_width_per_unit_Mbar": 1.0844,
+   "identified_set_rule": "[beta - Mbar*V*11, beta + Mbar*V*11]",
+   "breakdown_Mbar_set_includes_zero": 9.01,
+   "identified_sets": {
+    "Mbar_0.5": {
+     "lower": -10.31,
+     "upper": -9.225,
+     "includes_zero": false
+    },
+    "Mbar_1.0": {
+     "lower": -10.852,
+     "upper": -8.683,
+     "includes_zero": false
+    },
+    "Mbar_2.0": {
+     "lower": -11.936,
+     "upper": -7.599,
+     "includes_zero": false
+    },
+    "Mbar_5.0": {
+     "lower": -15.189,
+     "upper": -4.345,
+     "includes_zero": false
+    }
+   }
+  },
+  "task_stated_10_steps": {
+   "label": "task-brief rule: accumulation from event onset (bin 0), 10 steps",
+   "estimate_pp": -9.767,
+   "steps": 10,
+   "half_width_per_unit_Mbar": 0.9858,
+   "identified_set_rule": "[beta - Mbar*V*10, beta + Mbar*V*10]",
+   "breakdown_Mbar_set_includes_zero": 9.91,
+   "identified_sets": {
+    "Mbar_0.5": {
+     "lower": -10.26,
+     "upper": -9.274,
+     "includes_zero": false
+    },
+    "Mbar_1.0": {
+     "lower": -10.753,
+     "upper": -8.782,
+     "includes_zero": false
+    },
+    "Mbar_2.0": {
+     "lower": -11.739,
+     "upper": -7.796,
+     "includes_zero": false
+    },
+    "Mbar_5.0": {
+     "lower": -14.696,
+     "upper": -4.838,
+     "includes_zero": false
+    }
+   }
+  },
+  "conservative_single_period_no_accumulation": {
+   "label": "per-period bound without accumulation (narrowest set; understates worst case)",
+   "estimate_pp": -9.767,
+   "steps": 1,
+   "half_width_per_unit_Mbar": 0.0986,
+   "identified_set_rule": "[beta - Mbar*V*1, beta + Mbar*V*1]",
+   "breakdown_Mbar_set_includes_zero": 99.08,
+   "identified_sets": {
+    "Mbar_0.5": {
+     "lower": -9.817,
+     "upper": -9.718,
+     "includes_zero": false
+    },
+    "Mbar_1.0": {
+     "lower": -9.866,
+     "upper": -9.669,
+     "includes_zero": false
+    },
+    "Mbar_2.0": {
+     "lower": -9.965,
+     "upper": -9.57,
+     "includes_zero": false
+    },
+    "Mbar_5.0": {
+     "lower": -10.26,
+     "upper": -9.274,
+     "includes_zero": false
+    }
+   }
+  }
+ },
+ "recovery_break_plus49": {
+  "label": "local break contrast mean(beta+50..+55) - mean(beta+43..+48); window centers 7 steps apart",
+  "estimate_pp": 3.118,
+  "steps": 7,
+  "half_width_per_unit_Mbar": 0.6901,
+  "identified_set_rule": "[beta - Mbar*V*7, beta + Mbar*V*7]",
+  "breakdown_Mbar_set_includes_zero": 4.52,
+  "identified_sets": {
+   "Mbar_0.5": {
+    "lower": 2.773,
+    "upper": 3.463,
+    "includes_zero": false
+   },
+   "Mbar_1.0": {
+    "lower": 2.428,
+    "upper": 3.808,
+    "includes_zero": false
+   },
+   "Mbar_2.0": {
+    "lower": 1.738,
+    "upper": 4.498,
+    "includes_zero": false
+   },
+   "Mbar_5.0": {
+    "lower": -0.332,
+    "upper": 6.569,
+    "includes_zero": true
+   }
+  },
+  "operationalization_note": "Of-record +49 claim is a segmented-regression break (Chow F(2,69)=7.41 p=0.0012; HAC joint Wald F(2,69)=12.71); strict RM level-accumulation over 50 steps is uninformative for a local break, so the bound is applied to the flanking-window event-study contrast instead.",
+  "window_means": {
+   "pre_43_48": -3.902,
+   "post_50_55": -0.784
+  }
+ },
+ "caveat": "FEW-TREATED-UNITS CAVEAT: G = 7 token clusters with a single treated unit; the event-study coefficient vcov is shaky, so these bounds are reported as identification-robustness arithmetic on point estimates (how large relative pre-trend violations would have to be to overturn the sign), NOT as a delta-method confidence interval per Rambachan and Roth (2023)."
+}

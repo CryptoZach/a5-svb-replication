@@ -1,0 +1,122 @@
+Raw panel: 10091 obs, 10 tokens
+Dropped 3 USDC garbage rows (price < $0.80)
+Clean panel: 8550 obs, 8 tokens: BUSD, DAI, FRAX, GUSD, TUSD, USDC, USDP, USDT
+Narrow window (+-72h): 1007 obs
+  USDC: pre=67, post=78 | Controls: pre=337, post=525
+
+=== TABLE 2 (CORRECTED): MAIN DiD ===
+
+--- (A) Full panel TWFE ---
+  beta = -1.4634, SE = 0.9374, p = 0.1625
+
+--- (B) Narrow +-72h, OLS [MAIN NARROW] ---
+  beta = -4.0792, SE = 2.4947, p = 0.1460
+
+--- (C) Narrow, abs_depeg ---
+  beta = -0.5937, SE = 1.9830, p = 0.7733
+
+--- (D) Narrow, drop BUSD ---
+  beta = -1.6004, SE = 0.6235, p = 0.0425
+
+--- (E) USDC vs USDT only ---
+  beta = -3.6376, SE = 0.0000, p = 0.0000
+
+  RAW DiD decomposition:
+    USDC:  pre=0.0470%, post=-3.1890% (change: -3.2360%)
+    Ctrl:  pre=0.0017%, post=0.8449% (change: 0.8432%)
+    DiD = -4.0792 pp
+    USDC trough (narrow window): -9.7453%
+
+  GATE G2 (narrow window): p = 0.1460 -> FAIL (point est. -4pp, limited power with N=1 treated)
+Warning message:
+To compile a LaTeX document with this table, the following commands must be placed in the document preamble:
+
+\usepackage{tabularray}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{codehigh}
+\usepackage[normalem]{ulem}
+\UseTblrLibrary{booktabs}
+\UseTblrLibrary{siunitx}
+\newcommand{\tinytableTabularrayUnderline}[1]{\underline{#1}}
+\newcommand{\tinytableTabularrayStrikeout}[1]{\sout{#1}}
+\NewTableCommand{\tinytableDefineColor}[3]{\definecolor{#1}{#2}{#3}}
+
+To disable `siunitx` and prevent `modelsummary` from wrapping numeric entries in `\num{}`, call:
+
+options("modelsummary_format_numeric_latex" = "plain")
+ This warning appears once per session. 
+  Table 2 saved
+
+=== FIGURE 2: EVENT STUDY ===
+  Figure 2 saved
+  Pre-event coefficient range: [-0.0488, 0.0953] pp
+  Pre-event |mean|: 0.0296 pp (want ~0 for parallel trends)
+  Post-event trough: -9.7674 pp at hour 10
+  Post-event mean: -3.4102 pp
+
+=== FIGURE 1: PRICE PATHS ===
+Warning messages:
+1: In scale_x_datetime() :
+  A <numeric> value was passed to a Datetime scale.
+ℹ The value was converted to a <POSIXct> object.
+2: In scale_x_datetime() :
+  A <numeric> value was passed to a Datetime scale.
+ℹ The value was converted to a <POSIXct> object.
+Warning messages:
+1: In scale_x_datetime() :
+  A <numeric> value was passed to a Datetime scale.
+ℹ The value was converted to a <POSIXct> object.
+2: In scale_x_datetime() :
+  A <numeric> value was passed to a Datetime scale.
+ℹ The value was converted to a <POSIXct> object.
+  Figure 1 saved
+
+=== TABLE 3: CONTAGION CHANNEL ===
+--- Contagion (depeg_pct) ---
+  beta = -5.5033, p = 0.1401
+--- Contagion (abs_depeg) ---
+  beta = -1.1343, p = 0.7033
+  Table 3 saved
+
+=== TABLE 4: DOSE-RESPONSE ===
+--- Dose-response (depeg_pct) ---
+  beta = -6.0871, p = 0.1230
+--- Dose-response (abs_depeg) ---
+  beta = -1.0187, p = 0.7444
+  Table 4 saved
+
+=== CLII HETEROGENEITY ===
+  CLII panel: 5649 obs, tokens: BUSD, DAI, USDC, USDT
+  CLII x Post (full panel):   beta=-4.8869, p=0.0823
+  CLII x Post (narrow):       beta=10.9518, p=0.3969
+  CLII table saved
+
+=== PLACEBO TESTS ===
+  Placebo (Feb 17):    beta=-2.4772, p=0.3225 -> PASS
+  Placebo (Silvergate): beta=-0.0526, p=0.3004 -> PASS
+
+=== TABLE 5: ROBUSTNESS ===
+  Table 5 saved
+  (B) Main: beta=-4.0792, p=0.1460
+  (D) NoBUSD: beta=-1.6004, p=0.0425
+  (E) USDCvUSDT: beta=-3.6376, p=0.0000
+
+=== GATE SUMMARY ===
+                                Gate             Estimate P_value   Status
+1 G1: Pre-event |mean| (event study)        0.0296 pp abs  visual     PASS
+2           G2: Main DiD (full TWFE)           -1.4634 pp  0.1625     FAIL
+3              G2: Narrow window OLS           -4.0792 pp  0.1460 MARGINAL
+4              G2: USDC vs USDT only           -3.6376 pp  0.0000  PASS 5%
+5                G3a: Placebo Feb 17           -2.4772 pp  0.3225     PASS
+6            G3b: Placebo Silvergate           -0.0526 pp  0.3004     PASS
+7        G4: Dose-response (|depeg|)      -1.0187 pp/unit  0.7444    CHECK
+8       G5: CLII x Post (full panel) -4.8869 pp/unit CLII  0.0823    insig
+
+=== COMPLETE: P1-C-CORRECTED ===
+Outputs in ~/Research/paper1/output/ (*_corrected.*)
+Figures in ~/Research/paper1/figures/ (*_corrected.*)
+
+Note: N_treated=1 (USDC only). Narrow-window clustered SEs
+collapse to machine precision for specs with token FE — use
+OLS (no FE) for narrow window, or wild bootstrap in P1-D.

@@ -1,0 +1,118 @@
+{
+ "as_of": "2026-06-10",
+ "dune_queries": {
+  "q1": {
+   "query_id": 7691255,
+   "execution_id": "01KTRJ3W6W9R0ES6EXJRPYQ59M",
+   "credits": 4.428,
+   "url": "https://dune.com/queries/7691255",
+   "spec": "erc20_ethereum.evt_Transfer USDC; burns to 0x0 Mar3-18; senders into top-3 burners (dominant 0x55fe002 Circle); PSM 0x89B78CfA + gem join 0x0A59649758aa4d66E25f08Dd01271e891fe52199 inflows by sender Mar10-13 + daily in/out Mar9-14"
+  },
+  "q2": {
+   "query_id": 7691262,
+   "execution_id": "01KTRJ61CG39ZRYBXTYTKPP42Y",
+   "credits": 0.357,
+   "url": "https://dune.com/queries/7691262",
+   "spec": "dex.trades ethereum block_date 2023-03-11..13, token_bought USDC, 0.50<=amount_usd/token_bought_amount<0.97, by taker top50 + totals"
+  }
+ },
+ "findings": {
+  "a_redeemer_concentration": {
+   "burn_initiator": {
+    "addr": "0x55fe002aeff02f77364de339a1292923a15844b8",
+    "label": "Circle hot wallet",
+    "share_stress_burns": 0.99695,
+    "stress_burn_usd": 5181237454.89,
+    "baseline_burn_usd": 1609656397.16
+   },
+   "queue_stress_mar10_14": {
+    "total_usd": 5558420776,
+    "distinct_senders": 668,
+    "top5_share": 0.746,
+    "top10_share": 0.8339
+   },
+   "queue_baseline_mar03_07": {
+    "total_usd": 1757700000,
+    "distinct_senders": 328,
+    "top5_share": 0.8473,
+    "top10_share": 0.8994
+   },
+   "mints_excluded_note": "transfers from 0x0 into Circle wallet are mints; excluded ($1.607B stress, $2.291B baseline)",
+   "top_sender_stress": {
+    "addr": "0xad4ac4eb660d2b2d78a062bf136610af15defd80",
+    "usd": 2045900000,
+    "n": 32,
+    "label": "unlabeled EOA, first active 2022-12-14"
+   },
+   "second_sender": {
+    "addr": "0x2cc5146929a893d1d73bc34fb37815cc1a44ae33",
+    "usd": 1286000000,
+    "label": "Coinbase Circle Deposit 1 (Blockscout tag)"
+   }
+  },
+  "b_psm": {
+   "mar11_gross_in_usd": 1388364922.14,
+   "mar11_net_usd": 1302227650.27,
+   "mar11_senders": 42,
+   "mar10_12_gross_in_usd": 2464063104.62,
+   "mar10_12_net_usd": 2223783281.8,
+   "mar10_12_senders": 63,
+   "top10_share_mar11": 0.9532,
+   "largest": {
+    "addr": "0x7122db0ebe4eb9b434a9f2ffe6760bc03bfbd0e0",
+    "mar11_usd": 729600000,
+    "mar10_12_usd": 1551500000,
+    "share_mar11": 0.5255,
+    "label": "unverified contract deployed 2023-01-20"
+   },
+   "daily": {
+    "mar09": {
+     "in": 34400000.0,
+     "out": 60700000.0
+    },
+    "mar10": {
+     "in": 352100000.0,
+     "out": 137300000.0
+    },
+    "mar11": {
+     "in": 1388400000.0,
+     "out": 86100000.0
+    },
+    "mar12": {
+     "in": 723600000.0,
+     "out": 16800000.0
+    },
+    "mar13": {
+     "in": 190100000.0,
+     "out": 338900000.0
+    }
+   }
+  },
+  "c_arbitrageur_trace": {
+   "total_sub097_buys_usd": 6923282051.83,
+   "total_usdc": 7389153694.96,
+   "distinct_takers": 6414,
+   "trades": 51652,
+   "top50_usd": 6080400000,
+   "top50_share": 0.8783,
+   "top50_profit_proxy_usd": 380200000,
+   "overlap_with_circle_queue_mar10_17": {
+    "count": 0,
+    "combined_buy_usd": 0,
+    "profit_proxy_usd": 0,
+    "sensitivity": "sender list truncated at 500 rows; cutoff $25,177 Mar10-17 inflow; zero overlap robust above that threshold"
+   },
+   "overlap_with_psm_senders_mar10_12": {
+    "count": 16,
+    "combined_buy_usd": 2187000000,
+    "profit_proxy_usd": 134300000
+   },
+   "top_taker": {
+    "addr": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
+    "usd": 986324093.14,
+    "vwap": 0.93486,
+    "label": "MEV Bot (Blockscout tag)"
+   }
+  }
+ }
+}

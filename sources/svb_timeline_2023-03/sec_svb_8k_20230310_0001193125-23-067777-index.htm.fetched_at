@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:41:37Z
+url: https://www.sec.gov/Archives/edgar/data/719739/000119312523067777/0001193125-23-067777-index.htm
+http_status: 200
+content_type: text/html; charset=UTF-8
+bytes: 9989
+sha256: 2ee064ac9496b49b9ec4a968c44ce0105de4437f50e986a8d56d79d22d69452f
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:59:49Z
+url: https://www.federalreserve.gov/econres/feds/files/2025078pap.pdf
+http_status: 200
+content_type: application/pdf
+bytes: 873641
+sha256: 3060dd04a4c969892c542c8d7bae0d11d6c91fd46a3695d2951fa1ae9c303c82
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

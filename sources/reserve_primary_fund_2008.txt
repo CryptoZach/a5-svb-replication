@@ -1,0 +1,171 @@
+RESERVE PRIMARY FUND, SEPTEMBER 2008: SOURCE VERIFICATION PACK
+Supporting text for the A5 SVB causal paper (Reserve Primary Fund precedent + Kacperczyk-Schnabl 2013 citation).
+
+Access date: 2026-07-11 (all URLs fetched this date).
+Verifier note: all figures below are quoted verbatim from authoritative primary and peer-reviewed sources fetched this date, not from memory.
+
+SOURCES FETCHED (with retrieval method):
+[S1] SEC Litigation Release No. 21025 (May 5, 2009), SEC v. Reserve Management Company, Inc., et al.
+     URL: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21025
+     Method: curl with SEC-compliant declared User-Agent (WebFetch returned HTTP 403; a plain-UA curl hit the SEC "Request Rate Threshold Exceeded" gate; a contact-declaring UA succeeded).
+[S2] Opinion, In re The Reserve Fund Securities and Derivative Litigation, No. 1:09-md-02011-PGG (S.D.N.Y. Nov. 25, 2009) (Gardephe, J.) ("Gardephe Opinion"), hosted by SEC.
+     URL: https://www.sec.gov/spotlight/reserve_primary_fund_investors/gardephe_opinion.pdf
+     Method: curl with SEC-compliant declared User-Agent, then pdftotext. 45-page court order.
+[S3] Kacperczyk, Marcin, and Philipp Schnabl. "How Safe Are Money Market Funds?" Quarterly Journal of Economics 128 (3): 1073-1122 (2013). Published QJE version, authors' hosted copy.
+     URL: https://pages.stern.nyu.edu/pschnabl/research/KacperczykSchnabl2013.pdf
+     Method: WebFetch saved the PDF to disk; pdftotext extraction of the body text.
+[S4] CrossRef DOI registry record for DOI 10.1093/qje/qjt010 (authoritative bibliographic metadata).
+     URL: https://api.crossref.org/works/10.1093/qje/qjt010
+     Method: curl to the CrossRef REST API.
+[S5] The Reserve Fund's original press release of September 16, 2008 (RMCI Ex. 14 in the litigation), reproduced verbatim by Crane Data (money-fund industry data service).
+     URL: https://cranedata.com/archives/all-articles/2488/
+     Method: WebFetch. Note: the same press-release text is quoted in [S2] as "Osnato Decl. Ex. 14."
+
+NOTE ON sec.gov ACCESS: WebFetch returns HTTP 403 for sec.gov and for web.archive.org. Workaround used: curl with a declared, contact-bearing User-Agent string per the SEC Internet-access policy. This succeeded for both [S1] and [S2].
+
+====================================================================
+TASK 1: RESERVE PRIMARY FUND FACTS (each with source + verbatim quote)
+====================================================================
+
+FACT A. Broke the buck on September 16, 2008; NAV fell below $1.00 / to $0.97 per share.
+--------------------------------------------------------------------
+[S1] SEC Litigation Release No. 21025:
+  "The Reserve Primary Fund 'broke the buck' on Sept. 16, 2008, when its net asset value
+   fell below $1.00 per share, meaning investors in the money market fund would lose money."
+  (S1 states the sub-$1.00 fact and the exact date but does NOT print the $0.97 figure.)
+
+[S2] Gardephe Opinion (pp. 7-8), quoting the RMCI press release of Sept. 16, 2008:
+  "[The board voted to] value the Lehman debt to zero as of 4:00 p.m. on September 16, 2008,
+   which caused the Primary Fund's NAV to drop to $0.97 per share. ... Redemption requests
+   received after 3:00 p.m. would be redeemed at a NAV that attributed a zero value to the
+   Lehman holdings, yielding a NAV of $0.97 per share. ... The Primary Fund had thus 'broken
+   the buck,' becoming the first retail money market fund ever to do so."
+
+[S5] The Reserve Fund's original September 16, 2008 press release (verbatim):
+  "The value of the debt securities issued by Lehman Brothers Holdings, Inc. (face value
+   $785 million) and held by the Primary Fund has been valued at zero effective as of 4:00PM
+   New York time today." ... "the NAV of the Primary Fund ... is $0.97 per share." ...
+   "All redemption requests received prior to 3:00PM today will be redeemed at a net asset
+   value of $1.00 per share."
+
+CROSS-CHECK: $0.97 confirmed by two independent sources ([S2] court order and [S5] the fund's
+own primary press release). [S1] and [S3] independently confirm the weaker "below $1.00" claim.
+
+ADMINISTRATIVE-ERROR NUANCE (for precision): [S2] p. 8 records that on November 26, 2008 RMCI
+issued a later press release stating the Fund had actually dropped below $1.00 NAV as of about
+11:00 a.m. on September 16, 2008 (an "administrative error" in the hourly NAV computation),
+rather than at 4:00 p.m. as first announced. The canonical, widely-cited figure remains the
+$0.97 NAV struck as of 4:00 p.m. on September 16, 2008. The break-the-buck DATE (Sept. 16, 2008)
+is unaffected.
+
+FACT B. Lehman exposure: $785 million face value against $62.5 billion in assets (= 1.26%).
+--------------------------------------------------------------------
+[S1] SEC Litigation Release No. 21025:
+  "The fund, which held $785 million in Lehman-issued securities, became illiquid on that day
+   when the fund was unable to meet investor requests for redemptions."
+
+[S2] Gardephe Opinion (Background, p. 2):
+  "This action arises from the unprecedented collapse of the Reserve Primary Fund, a money
+   market fund that, as of September 14, 2008, held debt securities issued by Lehman Bros.
+   Holdings, Inc. ('Lehman') with a face value of $785 million, amid total assets under
+   management of $62.5 billion."
+
+[S5] The Reserve Fund press release: "(face value $785 million)" (quoted in full under Fact A).
+
+[S3] Kacperczyk-Schnabl 2013 (published QJE, p. 1089-1090), on the holdings buildup:
+  "By May 2008, the fund further increased its Lehman's holdings to $775 million, which at
+   the time accounted for about 1% of its holdings."
+  (Note: S3's $775M is the MAY 2008 figure and is stated as "about 1%"; the $785M is the
+   face value at collapse, as of Sept. 14, 2008, per S1/S2/S5.)
+
+PERCENTAGE ARITHMETIC (derived, not quoted): $785,000,000 / $62,500,000,000 = 0.01256 = 1.256%.
+  So the precise exposure is about 1.26% of fund assets. See DISCREPANCY FLAGS below.
+
+FACT C. Redemptions suspended / gated.
+--------------------------------------------------------------------
+[S1] SEC Litigation Release No. 21025:
+  "The fund ... became illiquid on that day when the fund was unable to meet investor requests
+   for redemptions."
+
+[S2] Gardephe Opinion:
+  p. 8: "The Primary Fund also announced a 'seven day redemption delay' on September 16, in
+   place 'until further notice.'"
+  p. 9: "[On September 22, 2008, the] Commission entered an order suspending redemptions based
+   on RMCI's representation on behalf of the Primary Fund that it would 'create a plan for the
+   orderly liquidation' of the Fund."
+  (The SEC's formal instrument is captioned in S2 as an "Order Temporarily Suspending
+   Redemption of Investment Company Shares and Postponing the Date of Payment.")
+
+[S3] Kacperczyk-Schnabl 2013 (published QJE, p. 1090):
+  "The fund's sponsor did not have sufficient financial resources to guarantee payments and
+   was forced to halt redemptions."
+
+FACT D. Fund subsequently liquidated.
+--------------------------------------------------------------------
+[S2] Gardephe Opinion (p. 9):
+  "[The order was based on] the Reserve Fund's representation that it would 'create a plan for
+   the orderly liquidation of each Fund's assets to meet redemption requests and for the
+   appropriate payments to each Fund's shareholders ...'"
+
+[S1] SEC Litigation Release No. 21025:
+  "In bringing the enforcement action, the SEC also seeks to expedite the distribution of the
+   fund's remaining assets to investors."
+
+FACT E. Exact date the buck broke: September 16, 2008.
+--------------------------------------------------------------------
+[S1]: "'broke the buck' on Sept. 16, 2008" (quoted under Fact A).
+[S2]: "as of 4:00 p.m. on September 16, 2008" (quoted under Fact A).
+Lehman Brothers Holdings filed for bankruptcy on September 15, 2008 (S1: "after Lehman
+Brothers filed for bankruptcy protection on September 15"; S2: "On Sunday, September 14, 2008,
+Lehman announced that it would file for bankruptcy protection the following day.").
+
+====================================================================
+DISCREPANCY FLAGS (claimed values vs. what the sources say)
+====================================================================
+1. NAV $0.97: CONFIRMED exactly. No correction needed. Two independent sources ([S2], [S5]).
+
+2. Lehman exposure ~1.2%: SLIGHT ROUNDING NOTE. The precise ratio using the court-of-record
+   figures is $785M / $62.5B = 1.256%, i.e. about 1.26% (which rounds to 1.3% at one decimal).
+   "Approximately 1.2 percent" is defensible as a loose approximation (and $785M / $65B =
+   1.21%), but the tightest single-number statement supported by the primary record is
+   "about 1.26% of a $62.5 billion fund." Kacperczyk-Schnabl themselves characterize the
+   (slightly smaller, May-2008) $775M position as "about 1%." Recommended paper language:
+   "roughly 1.2 to 1.3 percent (about $785 million of a $62.5 billion fund)."
+
+3. "$785 million" Lehman holdings: CONFIRMED exactly (face value, as of Sept. 14, 2008).
+   Minor nuance: this is the FACE VALUE; on Sept. 16 the fund valued those same securities at
+   ZERO, which is what drove the NAV to $0.97.
+
+4. Fund assets "$62-65 billion": The precise court-of-record figure is $62.5 billion (total
+   assets under management as of Sept. 14, 2008). The claimed "$62-65 billion" range brackets
+   this correctly; "$62.5 billion" is the exact figure to prefer.
+
+5. Gating and liquidation: CONFIRMED (SEC order suspending redemptions + orderly-liquidation
+   representation; seven-day redemption delay).
+
+====================================================================
+TASK 2: KACPERCZYK-SCHNABL 2013 CITATION (authoritative confirmation)
+====================================================================
+Confirmed via CrossRef DOI registry [S4] (DOI 10.1093/qje/qjt010) and cross-checked against the
+published-PDF running headers/metadata [S3] (PDF producer metadata string "OP-QJEC130010
+1073..1122"; page footers show pp. 1089-1091 inside the 1073-1122 range).
+
+CrossRef [S4] returned:
+  Title:            "How Safe Are Money Market Funds?" (the trailing "*" in the registry string
+                    is the acknowledgments footnote marker, not part of the title)
+  Authors:          Marcin Kacperczyk; Philipp Schnabl
+  Container title:  The Quarterly Journal of Economics
+  Volume:           128
+  Issue:            3
+  Pages:            1073-1122
+  Published (print): 2013-08-01 (August 2013)
+  Published (online): 2013-07-04
+  DOI:              10.1093/qje/qjt010
+  Publisher:        Oxford University Press (OUP)
+  ISSN:             0033-5533 (print), 1531-4650 (online)
+
+CHICAGO AUTHOR-DATE REFERENCE ENTRY (hyphenated page range per house no-en-dash rule):
+  Kacperczyk, Marcin, and Philipp Schnabl. 2013. "How Safe Are Money Market Funds?"
+  Quarterly Journal of Economics 128 (3): 1073-1122. DOI: 10.1093/qje/qjt010.
+
+(If the house style prefers the full journal title, use "The Quarterly Journal of Economics.")

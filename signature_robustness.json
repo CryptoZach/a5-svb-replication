@@ -1,0 +1,178 @@
+{
+ "task": "D2b drop-Signature-exposed-controls rerun",
+ "as_of": "2026-06-10",
+ "panel": "svb_did_panel_hourly.csv",
+ "conventions": "narrow +-72h window around 2023-03-10 21:00 UTC; BUSD excluded; OLS depeg_pct ~ treated*post; cluster ~token; t df = G-1; RI per ri_verify.py (p = count/G incl. USDC; floor 1/G); Conley-Taber per phase2_inference.py (centered placebo quantiles)",
+ "specs": [
+  {
+   "label": "Full col D (of-record sanity; expect -1.70 / 0.659 / p 0.0417 / N 860 / G 7)",
+   "dropped_controls": [],
+   "drop_rationale": "no drops; reproduction anchor",
+   "did_colD": {
+    "beta": -1.7,
+    "se": 0.659,
+    "t": -2.581,
+    "p_clusterT_df_Gminus1": 0.0417,
+    "N": 860,
+    "G": 7,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "randomization_inference": {
+    "per_token_placebo_betas": {
+     "USDT": 2.817,
+     "TUSD": 2.064,
+     "USDC": -1.7,
+     "FRAX": -1.66,
+     "DAI": -1.207,
+     "GUSD": -1.075,
+     "USDP": 0.853
+    },
+    "usdc_beta": -1.7,
+    "abs_rank": 3,
+    "G": 7,
+    "ri_p": 0.429,
+    "ri_p_fraction": "3/7",
+    "floor_1_over_G": 0.143,
+    "floor_1_over_Gminus1": 0.167
+   },
+   "conley_taber": {
+    "n_controls": 6,
+    "placebo_effects": [
+     -1.207,
+     -1.66,
+     -1.075,
+     2.064,
+     0.853,
+     2.817
+    ],
+    "placebo_mean": 0.299,
+    "placebo_sd": 1.884,
+    "ci90_centered": [
+     -4.03,
+     0.15
+    ],
+    "covers_zero": true
+   }
+  },
+  {
+   "label": "Spec A: drop TUSD (primary Signature-drop spec)",
+   "dropped_controls": [
+    "TUSD"
+   ],
+   "drop_rationale": "TUSD ~$800M (~40% of bank balances) in reserve deposits at Signature per real-time attestation; unambiguous direct failed-bank exposure (HIGH confidence)",
+   "did_colD": {
+    "beta": -1.402,
+    "se": 0.719,
+    "t": -1.949,
+    "p_clusterT_df_Gminus1": 0.1087,
+    "N": 755,
+    "G": 6,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "randomization_inference": {
+    "per_token_placebo_betas": {
+     "USDT": 3.248,
+     "USDC": -1.402,
+     "FRAX": -1.362,
+     "USDP": 1.22,
+     "DAI": -0.895,
+     "GUSD": -0.768
+    },
+    "usdc_beta": -1.402,
+    "abs_rank": 2,
+    "G": 6,
+    "ri_p": 0.333,
+    "ri_p_fraction": "2/6",
+    "floor_1_over_G": 0.167,
+    "floor_1_over_Gminus1": 0.2
+   },
+   "conley_taber": {
+    "n_controls": 5,
+    "placebo_effects": [
+     -0.895,
+     -1.362,
+     -0.768,
+     1.22,
+     3.248
+    ],
+    "placebo_mean": 0.289,
+    "placebo_sd": 1.928,
+    "ci90_centered": [
+     -3.96,
+     0.15
+    ],
+    "covers_zero": true
+   }
+  },
+  {
+   "label": "Spec B: drop TUSD + USDP (strict Signature-drop spec)",
+   "dropped_controls": [
+    "TUSD",
+    "USDP"
+   ],
+   "drop_rationale": "USDP added: Paxos entity held $250M at Signature; corporate-vs-reserve split undisclosed (MEDIUM classification confidence), so run both with and without",
+   "did_colD": {
+    "beta": -1.218,
+    "se": 0.897,
+    "t": -1.357,
+    "p_clusterT_df_Gminus1": 0.2462,
+    "N": 666,
+    "G": 5,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "USDC",
+     "USDT"
+    ]
+   },
+   "randomization_inference": {
+    "per_token_placebo_betas": {
+     "USDT": 3.638,
+     "USDC": -1.218,
+     "FRAX": -1.177,
+     "DAI": -0.688,
+     "GUSD": -0.566
+    },
+    "usdc_beta": -1.218,
+    "abs_rank": 2,
+    "G": 5,
+    "ri_p": 0.4,
+    "ri_p_fraction": "2/5",
+    "floor_1_over_G": 0.2,
+    "floor_1_over_Gminus1": 0.25
+   },
+   "conley_taber": {
+    "n_controls": 4,
+    "placebo_effects": [
+     -0.688,
+     -1.177,
+     -0.566,
+     3.638
+    ],
+    "placebo_mean": 0.302,
+    "placebo_sd": 2.24,
+    "ci90_centered": [
+     -3.92,
+     0.19
+    ],
+    "covers_zero": true
+   }
+  }
+ ]
+}

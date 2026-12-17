@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:58:28Z
+url: https://dfpi.ca.gov/wp-content/uploads/sites/337/2023/03/SVB-tender-of-appointment.pdf
+http_status: 200
+content_type: application/pdf
+bytes: 20992
+sha256: f21d14adb19b3c74b136c0ed2e9ad2f35917ede4f1c54873d805cc9b790efb52
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

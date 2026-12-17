@@ -1,0 +1,175 @@
+{
+ "curve_3pool_by_event_type": {
+  "window_utc": [
+   "2023-03-10 00:00:00",
+   "2023-03-13 01:00:00"
+  ],
+  "units": "millions of token units, net into the pool (in minus out)",
+  "DAI": {
+   "swap_only": 66.76,
+   "liquidity_only": -36.33,
+   "swap_and_liquidity": -1.38,
+   "none": 0.0,
+   "total": 29.06,
+   "transfers_in_mixed_transactions": 203
+  },
+  "USDC": {
+   "swap_only": 133.13,
+   "liquidity_only": -126.48,
+   "swap_and_liquidity": 28.07,
+   "none": 0.0,
+   "total": 34.73,
+   "transfers_in_mixed_transactions": 363
+  },
+  "USDT": {
+   "swap_only": -198.07,
+   "liquidity_only": 31.76,
+   "swap_and_liquidity": -27.92,
+   "none": 0.0,
+   "total": -194.23,
+   "transfers_in_mixed_transactions": 308
+  },
+  "sum": {
+   "swap_only": 1.82,
+   "liquidity_only": -131.05,
+   "swap_and_liquidity": -1.23,
+   "none": 0.0,
+   "total": -130.44
+  },
+  "committed_extract_totals": {
+   "DAI": 29.06,
+   "USDC": 34.73,
+   "USDT": -194.23
+  },
+  "split_reproduces_extract": true
+ },
+ "queue_senders_complete_logs": {
+  "rule": "USDC transfers into the burn wallets (src circle) or the PSM (src psm); transfers from the zero address excluded; a sender counts if its period value is positive; shares are of the period's complete value",
+  "circle_base": {
+   "senders": 328,
+   "senders_any_value": 328,
+   "value_usd": 1757731737.0,
+   "top5_share": 0.8473,
+   "top10_share": 0.8994,
+   "senders_ge_25177": 146,
+   "value_share_ge_25177": 0.9995,
+   "senders_ge_100k": 105,
+   "senders_ge_1m": 42
+  },
+  "circle_stress": {
+   "senders": 668,
+   "senders_any_value": 669,
+   "value_usd": 5558403853.0,
+   "top5_share": 0.746,
+   "top10_share": 0.8339,
+   "senders_ge_25177": 380,
+   "value_share_ge_25177": 0.9997,
+   "senders_ge_100k": 281,
+   "senders_ge_1m": 112
+  },
+  "psm_base": {
+   "senders": 9,
+   "senders_any_value": 9,
+   "value_usd": 69801382.0,
+   "top5_share": 0.9739,
+   "top10_share": 1.0,
+   "senders_ge_25177": 8,
+   "value_share_ge_25177": 1.0,
+   "senders_ge_100k": 8,
+   "senders_ge_1m": 6
+  },
+  "psm_stress": {
+   "senders": 72,
+   "senders_any_value": 73,
+   "value_usd": 2654146913.0,
+   "top5_share": 0.8437,
+   "top10_share": 0.9285,
+   "senders_ge_25177": 58,
+   "value_share_ge_25177": 1.0,
+   "senders_ge_100k": 51,
+   "senders_ge_1m": 33
+  },
+  "circle_by_day": {
+   "2023-03-01": {
+    "senders": 186,
+    "value_musd": 284.4
+   },
+   "2023-03-02": {
+    "senders": 173,
+    "value_musd": 286.9
+   },
+   "2023-03-03": {
+    "senders": 151,
+    "value_musd": 1037.6
+   },
+   "2023-03-04": {
+    "senders": 52,
+    "value_musd": 91.5
+   },
+   "2023-03-05": {
+    "senders": 69,
+    "value_musd": 34.7
+   },
+   "2023-03-06": {
+    "senders": 160,
+    "value_musd": 593.9
+   },
+   "2023-03-07": {
+    "senders": 158,
+    "value_musd": 580.7
+   },
+   "2023-03-08": {
+    "senders": 139,
+    "value_musd": 191.3
+   },
+   "2023-03-09": {
+    "senders": 168,
+    "value_musd": 305.8
+   },
+   "2023-03-10": {
+    "senders": 225,
+    "value_musd": 2007.6
+   },
+   "2023-03-11": {
+    "senders": 364,
+    "value_musd": 1486.0
+   },
+   "2023-03-12": {
+    "senders": 95,
+    "value_musd": 202.7
+   },
+   "2023-03-13": {
+    "senders": 136,
+    "value_musd": 1862.2
+   },
+   "2023-03-14": {
+    "senders": 141,
+    "value_musd": 1319.4
+   },
+   "2023-03-15": {
+    "senders": 145,
+    "value_musd": 901.7
+   },
+   "2023-03-16": {
+    "senders": 150,
+    "value_musd": 797.8
+   },
+   "2023-03-17": {
+    "senders": 157,
+    "value_musd": 799.3
+   },
+   "NaN": {
+    "senders": 1270,
+    "value_musd": 12783.5
+   }
+  },
+  "reproduces_table4": {
+   "stress_668_senders": true,
+   "stress_value": true,
+   "stress_top5_top10": true,
+   "base_328_senders": true,
+   "base_value": true,
+   "base_top5_top10": true
+  }
+ }
+}

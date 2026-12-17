@@ -1,0 +1,150 @@
+{
+ "panel_meta": {
+  "raw_rows": 10091,
+  "clean_rows": 8550,
+  "clean_tokens": [
+   "BUSD",
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ],
+  "committed_clii_nonnull_tokens": [
+   "BUSD",
+   "DAI",
+   "USDC",
+   "USDT"
+  ]
+ },
+ "clii_4token_full": {
+  "spec": "depeg_pct ~ clii:post | token + timestamp(hour) FE; cluster ~token; t df=G-1",
+  "label": "4 canonical tokens (committed clii column)",
+  "beta": -4.8869,
+  "se": 1.9002,
+  "t": -2.572,
+  "p_clusterT": 0.0824,
+  "N": 5649,
+  "G": 4,
+  "tokens": [
+   "BUSD",
+   "DAI",
+   "USDC",
+   "USDT"
+  ]
+ },
+ "clii_4token_narrow": {
+  "spec": "depeg_pct ~ clii*post OLS, +-72h; cluster ~token; t df=G-1",
+  "label": "4 canonical tokens (committed clii column)",
+  "beta": 11.7134,
+  "se": 11.861,
+  "t": 0.988,
+  "p_clusterT": 0.3962,
+  "N": 572,
+  "G": 4
+ },
+ "clii_8token_full": {
+  "spec": "depeg_pct ~ clii:post | token + timestamp(hour) FE; cluster ~token; t df=G-1",
+  "label": "8 tokens (Table 1 scores)",
+  "beta": -1.9367,
+  "se": 2.8193,
+  "t": -0.687,
+  "p_clusterT": 0.5142,
+  "N": 8550,
+  "G": 8,
+  "tokens": [
+   "BUSD",
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ]
+ },
+ "clii_8token_narrow": {
+  "spec": "depeg_pct ~ clii*post OLS, +-72h; cluster ~token; t df=G-1",
+  "label": "8 tokens (Table 1 scores)",
+  "beta": 7.4301,
+  "se": 6.4856,
+  "t": 1.146,
+  "p_clusterT": 0.2896,
+  "N": 997,
+  "G": 8
+ },
+ "clii_7token_exBUSD_full": {
+  "spec": "depeg_pct ~ clii:post | token + timestamp(hour) FE; cluster ~token; t df=G-1",
+  "label": "7 tokens ex-BUSD (Table 1 scores)",
+  "beta": -2.6988,
+  "se": 3.0237,
+  "t": -0.893,
+  "p_clusterT": 0.4065,
+  "N": 7218,
+  "G": 7,
+  "tokens": [
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ]
+ },
+ "clii_7token_exBUSD_narrow": {
+  "spec": "depeg_pct ~ clii*post OLS, +-72h; cluster ~token; t df=G-1",
+  "label": "7 tokens ex-BUSD (Table 1 scores)",
+  "beta": 0.6729,
+  "se": 1.5073,
+  "t": 0.446,
+  "p_clusterT": 0.671,
+  "N": 860,
+  "G": 7
+ },
+ "sanity_did_colD": {
+  "beta": -1.7,
+  "se": 0.659,
+  "p_clusterT": 0.0417,
+  "N": 860,
+  "G": 7
+ },
+ "hac_joint_wald_plus49": {
+  "spec": "USDC post-event (+0..+72h), depeg_pct ~ t + post_fdic + t_fdic; break at FDIC = 2023-03-12 22:00 UTC (hour +49); HAC Newey-West maxlag 5",
+  "N": 73,
+  "hac_level_shift_beta": 1.648,
+  "hac_level_shift_p": 0.4557,
+  "hac_slope_change_beta": 0.0331,
+  "hac_slope_change_p": 0.5747,
+  "hac_joint_F": 12.705,
+  "hac_joint_F_df": [
+   2,
+   69
+  ],
+  "hac_joint_F_p": 2e-05,
+  "hac_joint_chi2": 25.411,
+  "hac_joint_chi2_df": 2,
+  "hac_joint_chi2_p": 3e-06,
+  "classical_joint_F": 7.41,
+  "classical_joint_F_df": [
+   2,
+   69
+  ],
+  "classical_joint_F_p": 0.001213
+ },
+ "hac_joint_wald_plus49_centred": {
+  "spec": "as hac_joint_wald_plus49, slope-change term centred at the break: depeg_pct ~ t + post_fdic + (t - 49) x post_fdic",
+  "N": 73,
+  "pre_break_slope_beta": 0.0067,
+  "level_shift_at_49_beta": 3.268,
+  "level_shift_at_49_hac_p": 0.0005,
+  "level_shift_at_49_classical_p": 0.0028,
+  "slope_change_beta": 0.0331,
+  "slope_change_hac_p": 0.5747,
+  "slope_change_classical_p": 0.6236,
+  "hac_joint_F": 12.705,
+  "classical_joint_F": 7.41
+ }
+}

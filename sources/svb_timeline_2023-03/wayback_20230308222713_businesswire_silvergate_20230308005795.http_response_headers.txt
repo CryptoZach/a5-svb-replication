@@ -1,0 +1,46 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+server: nginx
+date: Tue, 27 Oct 2026 02:05:48 GMT
+content-type: text/html; charset=UTF-8
+x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains
+x-archive-orig-x-xss-protection: 1; mode=block
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-content-security-policy: frame-ancestors 'self'
+x-archive-orig-referrer-policy: no-referrer-when-downgrade
+x-archive-orig-strict-transport-security: max-age=31536000; includeSubDomains
+x-archive-orig-x-xss-protection: 1; mode=block
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-content-security-policy: frame-ancestors 'self'
+x-archive-orig-referrer-policy: no-referrer-when-downgrade
+x-archive-orig-pragma: no-cache
+x-archive-orig-svr: 4
+x-archive-orig-content-security-policy: frame-ancestors 'self'
+x-archive-orig-x-frame-options: SAMEORIGIN
+x-archive-orig-cache-control: public, max-age=0, s-maxage=300000
+x-archive-orig-expires: Wed, 08 Mar 2023 22:27:13 GMT
+x-archive-orig-date: Wed, 08 Mar 2023 22:27:13 GMT
+x-archive-orig-connection: close
+cache-control: max-age=1800
+memento-datetime: Wed, 08 Mar 2023 22:27:13 GMT
+link: <https://www.businesswire.com/news/home/20230308005795/en/>; rel="original", <https://web.archive.org/web/timemap/link/https://www.businesswire.com/news/home/20230308005795/en/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.businesswire.com/news/home/20230308005795/en/>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: GDELT-20230308114051-crawl501/GDELT-20230308191222-01517.warc.gz
+server-timing: captures_list;dur=0.499674, exclusion.robots;dur=0.051823, exclusion.robots.policy;dur=0.042082, esindex;dur=0.007126, cdx.remote;dur=7.200626, LoadShardBlock;dur=123.982234, PetaboxLoader3.resolve;dur=308.886996, PetaboxLoader3.datanode;dur=84.856008, load_resource;dur=330.950635
+x-app-server: wwwb-app244-dc8
+x-ts: 200
+x-tr: 487
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
+cache-control: private
+x-location: All
+x-as: 7738
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: V tal
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+content-encoding: gzip

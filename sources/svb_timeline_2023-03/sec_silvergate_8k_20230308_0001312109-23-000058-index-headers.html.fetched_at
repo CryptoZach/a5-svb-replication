@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:47:58Z
+url: https://www.sec.gov/Archives/edgar/data/1312109/000131210923000058/0001312109-23-000058-index-headers.html
+http_status: 200
+content_type: text/html
+bytes: 6254
+sha256: bdc71463c7eccc5ef9f5c264aeb81e1a47d64a990542d537e4c585a0eda7d5a5
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

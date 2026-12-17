@@ -1,0 +1,70 @@
+{
+  "task": "A5 Phase D, Task D2: per-issuer failed-bank exposure, March 2023",
+  "as_of": "2026-06-10",
+  "method": "WebSearch + WebFetch of primary regulator releases and issuer statements archived in contemporaneous coverage",
+  "issuers": [
+    {
+      "issuer": "Circle", "token": "USDC",
+      "svb": {"amount_usd": 3300000000, "detail": "USD 3.3B of ~USD 40B total USDC reserves (~8%); cash portion of reserves", "source": "Circle tweet ~22:00 ET 2023-03-10, covered CoinDesk 2023-03-11", "url": "https://www.coindesk.com/business/2023/03/11/circle-confirms-33b-of-usdcs-cash-reserves-stuck-at-failed-silicon-valley-bank", "confidence": "HIGH"},
+      "signature": {"amount_usd": 0, "detail": "'Circle holds no USDC reserves with Signature Bank' (spokesperson); Signature was the Signet settlement rail for mint/redeem; settlement shifted to BNY Mellon + Cross River announced 2023-03-12", "source": "CoinDesk 2023-03-12", "url": "https://www.coindesk.com/policy/2023/03/12/circle-scrambles-to-right-usdc-after-signature-bank-failure", "confidence": "HIGH"},
+      "silvergate": {"amount_usd": 0, "detail": "'small percentage' of USDC reserve deposits transferred out by 2023-03-03/04; wind-down begun 2022; SEN discontinued", "source": "Circle statement 2023-03-03/04, covered U.Today / Investing.com (CoinEdition)", "url": "https://u.today/circle-releases-crucial-update-on-usdcsilvergate-issues", "confidence": "MEDIUM-HIGH (zero at event time inferred from transfer-out statement)"}
+    },
+    {
+      "issuer": "Tether", "token": "USDT",
+      "svb": {"amount_usd": 0, "detail": "Ardoino: no exposure to SVB, 2023-03-10", "source": "Cointelegraph roundup 2023-03-14 (TradingView mirror)", "url": "https://www.tradingview.com/news/cointelegraph:5c5f6ad58094b:0-svb-crisis-here-are-the-crypto-firms-denying-exposure-to-troubled-us-banks/", "confidence": "HIGH (issuer statement; not independently audited)"},
+      "signature": {"amount_usd": 0, "detail": "Ardoino: 'zero exposure to Signature Bank', 2023-03-12; reiterated 'no direct or indirect exposure' 2023-04-05 after Bloomberg reported Tether had routed US access via Signature", "source": "Cointelegraph roundup 2023-03-14; Daily Hodl 2023-04-05", "url": "https://dailyhodl.com/2023/04/05/tether-cto-paolo-ardoino-addresses-recent-reports-says-company-had-no-exposure-to-collapsed-signature-bank/", "confidence": "HIGH for contemporaneous statement; disputed indirect-rails allegation noted"},
+      "silvergate": {"amount_usd": 0, "detail": "Ardoino: no exposure to Silvergate, 2023-03-02", "source": "CryptoSlate 2023-03-02; Cointelegraph roundup", "url": "https://cryptoslate.com/tether-has-no-exposure-to-silvergate-says-cto-paolo-ardoino/", "confidence": "HIGH (issuer statement)"}
+    },
+    {
+      "issuer": "Paxos", "token": "BUSD + USDP",
+      "svb": {"amount_usd": 0, "detail": "'no relationship with Silicon Valley Bank'; 'Paxos stablecoins have zero exposure to Silicon Valley Bank failure', 2023-03-10", "source": "Decrypt 2023-03-12 + search-verified Paxos tweet 2023-03-10", "url": "https://decrypt.co/123278/crypto-firm-exposure-signature-bank-failure", "confidence": "HIGH"},
+      "signature": {"amount_usd": 250000000, "detail": "'Paxos currently holds $250M at Signature Bank and holds private deposit insurance well in excess of our cash balance and FDIC per-account limits'; statement notes >90% of stablecoin reserves in short-term T-bills and overnight repo; corporate-vs-reserve-cash split NOT specified", "source": "Paxos statement 2023-03-12, covered Decrypt + FXNewsGroup 2023-03-13", "url": "https://decrypt.co/123278/crypto-firm-exposure-signature-bank-failure", "confidence": "HIGH on amount; MEDIUM on reserve-vs-corporate classification (UNVERIFIED)"},
+      "silvergate": {"amount_usd": 0, "detail": "'virtually no exposure to Silvergate'; SEN connectivity and inbound wires discontinued the prior week", "source": "Bloomberg Law / CoinDesk 2023-03-09", "url": "https://www.coindesk.com/business/2023/03/09/crypto-stakeholders-say-no-exposure-to-shuttered-silvergate", "confidence": "HIGH ('virtually no' = small nonzero possible)"}
+    },
+    {
+      "issuer": "Gemini", "token": "GUSD",
+      "svb": {"amount_usd": 0, "detail": "'@Gemini does not have any banking relationship with Silicon Valley Bank' (Gemini on Twitter, status 1634260777686257664, created 2023-03-10 18:31:47 UTC by its snowflake id); on 2023-03-13 Gemini said its customer funds were held at JPMorgan, Goldman Sachs and State Street Bank and some GUSD reserves at Fidelity (The Block, 2023-03-13 10:04 EDT, captured 2026-12-17 in sources/issuer_statements_2023-03/gemini_theblock.txt; the 2026-06-10 entry had named State Street, Goldman Sachs and Fidelity as GUSD reserve banks)", "source": "Gemini statement on Twitter 2023-03-10, quoted in Anadu et al. (2024), Federal Reserve Bank of New York Staff Report 1073, note 23", "url": "https://twitter.com/Gemini/status/1634260777686257664", "confidence": "HIGH (issuer statement; not independently audited)", "revised": "2026-12-17 (A5 v3.8, take-in row S2:005:14; follow-up dispatch item 6): inferred zero to stated zero; the 2026-06-10 entry read: no explicit SVB statement located, source Cointelegraph / The Block 2023-03-13, confidence UNVERIFIED explicit zero, inferred zero from named reserve banks"},
+      "signature": {"amount_usd": 0, "detail": "'zero customer funds and zero Gemini dollar (GUSD) funds held at Signature Bank', 2023-03-13", "source": "Gemini statement, The Block / Cointelegraph 2023-03-13", "url": "https://www.theblock.co/post/219292/gemini-had-no-customer-funds-gusd-at-signature-bank", "confidence": "HIGH"},
+      "silvergate": {"amount_usd": null, "detail": "No explicit Silvergate statement located; same named-banks inference", "source": "same", "url": "same", "confidence": "UNVERIFIED explicit zero; inferred zero"}
+    },
+    {
+      "issuer": "Techteryx (issuer) / TrueCoin-Archblock (reserves)", "token": "TUSD",
+      "svb": {"amount_usd": null, "detail": "No explicit SVB statement located; no SVB account appears in TUSD real-time attestation coverage", "source": "DL News 2023-03; attestation via The Network Firm", "url": "https://www.dlnews.com/articles/regulation/trueusd-signature-bank-reserves-stablecoin-svb-usdc/", "confidence": "UNVERIFIED explicit zero; inferred zero"},
+      "signature": {"amount_usd": 800000000, "detail": "~USD 800M = 40% of TUSD total bank balances in DEPOSITS at Signature as of 2023-03-13 per real-time attestation on TUSD website; reserves, not only Signet rails; minting/redemption paused for 'small number' of Signature users; >USD 1.4B moved to Capital Union Bank (Bahamas) by ~2023-03-15", "source": "DL News (attestation screenshot) + CoinDesk 2023-03-13 + Bloomberg 2023-03-15", "url": "https://www.dlnews.com/articles/regulation/trueusd-signature-bank-reserves-stablecoin-svb-usdc/", "confidence": "HIGH (attestation-derived via contemporaneous coverage)"},
+      "silvergate": {"amount_usd": null, "detail": "No explicit Silvergate statement located", "source": "n/a", "url": null, "confidence": "UNVERIFIED explicit zero; inferred zero"}
+    },
+    {
+      "issuer": "MakerDAO", "token": "DAI",
+      "svb": {"amount_usd": 0, "detail": "No bank accounts (on-chain protocol); exposure channel = ~USD 3.1B USDC collateral (PSM + LP collaterals), DAI ~54.5% USDC-backed; emergency executive 2023-03-11", "source": "Maker governance forum + vote.makerdao.com executive 2023-03-11", "url": "https://vote.makerdao.com/executive/template-executive-vote-emergency-parameter-changes-march-11-2023", "confidence": "HIGH (structural zero; indirect channel modeled in-paper)"},
+      "signature": {"amount_usd": 0, "detail": "Structural zero (no bank accounts); second-order exposure via GUSD and USDP PSM holdings", "source": "same", "url": "same", "confidence": "HIGH"},
+      "silvergate": {"amount_usd": 0, "detail": "Structural zero", "source": "same", "url": "same", "confidence": "HIGH"}
+    },
+    {
+      "issuer": "Frax Finance", "token": "FRAX",
+      "svb": {"amount_usd": 0, "detail": "No fiat bank accounts in March 2023 (fully on-chain; FinresPBC fiat rails came later in 2023); exposure channel = USDC as dominant collateral (FRAX traded to ~USD 0.88-0.885)", "source": "Flywheel DeFi retrospective; no contemporaneous issuer zero-statement located", "url": "https://flywheeldefi.com/article/frax-v3-full-details-founder-sam", "confidence": "MEDIUM (structural zero; UNVERIFIED explicit issuer statement)"},
+      "signature": {"amount_usd": 0, "detail": "Structural zero (no bank accounts)", "source": "same", "url": "same", "confidence": "MEDIUM (UNVERIFIED explicit statement)"},
+      "silvergate": {"amount_usd": 0, "detail": "Structural zero", "source": "same", "url": "same", "confidence": "MEDIUM (UNVERIFIED explicit statement)"}
+    },
+    {
+      "issuer": "Coinbase (context only; not a panel issuer)", "token": "n/a",
+      "signature": {"amount_usd": 240000000, "detail": "'approximately $240m balance in corporate cash at Signature' as of close of business 2023-03-10; full recovery expected per FDIC", "source": "Coinbase tweet 2023-03-12, covered Decrypt", "url": "https://decrypt.co/123278/crypto-firm-exposure-signature-bank-failure", "confidence": "HIGH"}
+    }
+  ],
+  "joint_statement_verification": {
+    "claim": "The +49 break (2023-03-12 22:00 UTC anchor) is the joint SVB + Signature resolution announcement, not an SVB-only backstop",
+    "verified": true,
+    "evidence": [
+      {"source": "Fed/Treasury/FDIC joint statement, 2023-03-12, ~18:15 ET (22:15 UTC)", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm", "quotes": ["FDIC to complete its resolution of Silicon Valley Bank ... in a manner that fully protects all depositors", "a similar systemic risk exception for Signature Bank, New York, New York, which was closed today by its state chartering authority. All depositors of this institution will be made whole"]},
+      {"source": "NYDFS press release 2023-03-12: Superintendent Harris; DFS took possession of Signature Bank under Section 606 NY Banking Law; FDIC appointed receiver", "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20230312"}
+    ]
+  },
+  "control_contamination": {
+    "TUSD": "DIRECT: ~USD 800M (~40% of bank balances) reserve deposits at Signature; protected by the same 3/12 systemic risk exception",
+    "USDP": "MINOR DIRECT: Paxos-entity USD 250M at Signature; reserve-vs-corporate split undisclosed; >90% of reserves in T-bills/repo",
+    "USDT": "CLEAN (three explicit issuer zero statements)",
+    "GUSD": "CLEAN at Signature and SVB (explicit zeros; SVB per Anadu et al. 2024 note 23, revised 2026-12-17); Silvergate inferred zero",
+    "DAI": "No direct bank exposure; USDC channel modeled in-paper (code-dependent)",
+    "FRAX": "No direct bank exposure (structural); USDC channel modeled in-paper (code-dependent)",
+    "BUSD_excluded": "Issuer-entity Signature exposure via Paxos USD 250M; also pre-treatment NYDFS mint-halt shock (2023-02-13); already excluded from preferred DiD col D"
+  }
+}

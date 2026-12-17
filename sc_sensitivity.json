@@ -1,0 +1,216 @@
+{
+ "panel": {
+  "n_hours_wide": 64,
+  "n_pre_hours": 6,
+  "n_post_hours": 58,
+  "pre_event_hourly_coverage_of_72": {
+   "GUSD": 26,
+   "TUSD": 35,
+   "USDC": 72,
+   "USDP": 17,
+   "USDT": 72
+  },
+  "note": "Common pre-window is only 6 hours because thin-volume donors lack hourly observations; dropna() across the 5-column wide matrix keeps only jointly-observed hours."
+ },
+ "baseline_replication": {
+  "donor_weights": {
+   "USDT": 0.84,
+   "GUSD": 0.05,
+   "USDP": 0.01,
+   "TUSD": 0.1
+  },
+  "rmspe_pre": 0.029,
+  "rmspe_post": 4.9,
+  "post_pre_ratio_usdc": 168.66,
+  "placebo_ratios": {
+   "USDT": 11.43,
+   "GUSD": 9.45,
+   "USDP": 4.19,
+   "TUSD": 4.41,
+   "USDC": 168.66
+  },
+  "sc_placebo_p": 0.2,
+  "matches_of_record": true
+ },
+ "leave_one_out": {
+  "USDT": {
+   "pool": [
+    "GUSD",
+    "USDP",
+    "TUSD"
+   ],
+   "weights": {
+    "GUSD": 0.173,
+    "USDP": 0.37,
+    "TUSD": 0.458
+   },
+   "pre_rmspe": 0.1546,
+   "post_rmspe": 3.593,
+   "post_pre_ratio": 23.24,
+   "post_mean_abs_gap": 2.6853,
+   "reduced_pool_placebo_ratios": {
+    "USDC": 23.24,
+    "GUSD": 7.06,
+    "USDP": 3.17,
+    "TUSD": 6.84
+   },
+   "usdc_rank_on_ratio": 1,
+   "usdc_extreme_on_ratio": true,
+   "reduced_pool_placebo_mean_abs_gaps": {
+    "USDC": 2.6853,
+    "GUSD": 2.5837,
+    "USDP": 1.8772,
+    "TUSD": 3.0776
+   },
+   "usdc_rank_on_mean_abs_gap": 2,
+   "perm_p_ratio": 0.25,
+   "perm_p_floor": 0.25
+  },
+  "GUSD": {
+   "pool": [
+    "USDT",
+    "USDP",
+    "TUSD"
+   ],
+   "weights": {
+    "USDT": 0.886,
+    "USDP": 0.007,
+    "TUSD": 0.106
+   },
+   "pre_rmspe": 0.0369,
+   "post_rmspe": 5.1168,
+   "post_pre_ratio": 138.54,
+   "post_mean_abs_gap": 4.1809,
+   "reduced_pool_placebo_ratios": {
+    "USDC": 138.54,
+    "USDT": 9.34,
+    "USDP": 4.19,
+    "TUSD": 4.52
+   },
+   "usdc_rank_on_ratio": 1,
+   "usdc_extreme_on_ratio": true,
+   "reduced_pool_placebo_mean_abs_gaps": {
+    "USDC": 4.1809,
+    "USDT": 1.4704,
+    "USDP": 1.8577,
+    "TUSD": 1.266
+   },
+   "usdc_rank_on_mean_abs_gap": 1,
+   "perm_p_ratio": 0.25,
+   "perm_p_floor": 0.25
+  },
+  "USDP": {
+   "pool": [
+    "USDT",
+    "GUSD",
+    "TUSD"
+   ],
+   "weights": {
+    "USDT": 0.857,
+    "GUSD": 0.05,
+    "TUSD": 0.093
+   },
+   "pre_rmspe": 0.0293,
+   "post_rmspe": 4.9261,
+   "post_pre_ratio": 168.17,
+   "post_mean_abs_gap": 4.0249,
+   "reduced_pool_placebo_ratios": {
+    "USDC": 168.17,
+    "USDT": 7.87,
+    "GUSD": 9.45,
+    "TUSD": 4.41
+   },
+   "usdc_rank_on_ratio": 1,
+   "usdc_extreme_on_ratio": true,
+   "reduced_pool_placebo_mean_abs_gaps": {
+    "USDC": 4.0249,
+    "USDT": 2.408,
+    "GUSD": 3.5029,
+    "TUSD": 0.9907
+   },
+   "usdc_rank_on_mean_abs_gap": 1,
+   "perm_p_ratio": 0.25,
+   "perm_p_floor": 0.25
+  },
+  "TUSD": {
+   "pool": [
+    "USDT",
+    "GUSD",
+    "USDP"
+   ],
+   "weights": {
+    "USDT": 0.933,
+    "GUSD": 0.067,
+    "USDP": 0.0
+   },
+   "pre_rmspe": 0.0552,
+   "post_rmspe": 4.9047,
+   "post_pre_ratio": 88.78,
+   "post_mean_abs_gap": 4.034,
+   "reduced_pool_placebo_ratios": {
+    "USDC": 88.78,
+    "USDT": 10.48,
+    "GUSD": 9.5,
+    "USDP": 4.19
+   },
+   "usdc_rank_on_ratio": 1,
+   "usdc_extreme_on_ratio": true,
+   "reduced_pool_placebo_mean_abs_gaps": {
+    "USDC": 4.034,
+    "USDT": 2.8442,
+    "GUSD": 3.6137,
+    "USDP": 1.8577
+   },
+   "usdc_rank_on_mean_abs_gap": 1,
+   "perm_p_ratio": 0.25,
+   "perm_p_floor": 0.25
+  }
+ },
+ "per_unit_table_full_pool": {
+  "USDT": {
+   "pre_rmspe": 0.181,
+   "post_rmspe": 2.0685,
+   "ratio": 11.43,
+   "post_mean_abs_gap": 1.7345
+  },
+  "GUSD": {
+   "pre_rmspe": 0.4538,
+   "post_rmspe": 4.2887,
+   "ratio": 9.45,
+   "post_mean_abs_gap": 3.5029
+  },
+  "USDP": {
+   "pre_rmspe": 0.5313,
+   "post_rmspe": 2.2245,
+   "ratio": 4.19,
+   "post_mean_abs_gap": 1.8577
+  },
+  "TUSD": {
+   "pre_rmspe": 0.5032,
+   "post_rmspe": 2.2185,
+   "ratio": 4.41,
+   "post_mean_abs_gap": 0.9907
+  },
+  "USDC": {
+   "pre_rmspe": 0.0291,
+   "post_rmspe": 4.9002,
+   "ratio": 168.66,
+   "post_mean_abs_gap": 3.9992
+  }
+ },
+ "pre_rmspe_pathology_note": "Denominator pathology runs in USDC's favor: USDC's pre-RMSPE (0.029, fit over only 6 common pre hours, USDC pre-sd 0.035) is 6x to 18x SMALLER than every placebo's (USDT 0.181, GUSD 0.454, USDP 0.531, TUSD 0.503), so USDC's 168.66 ratio is inflated by a near-zero denominator as much as by its large post gap. Post-RMSPE levels are far closer: USDC 4.90 vs GUSD 4.29. The level statistic in section 3 removes the denominator entirely.",
+ "alternative_statistic": {
+  "statistic": "post-period mean absolute gap (pp), 5-unit permutation",
+  "values": {
+   "USDT": 1.7345,
+   "GUSD": 3.5029,
+   "USDP": 1.8577,
+   "TUSD": 0.9907,
+   "USDC": 3.9992
+  },
+  "usdc_rank": 1,
+  "perm_p": 0.2,
+  "perm_p_floor": 0.2,
+  "usdc_to_nearest_placebo_multiple": 1.1
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "column_names": [
+      "blockchain",
+      "min_price",
+      "p01_price",
+      "p05_price",
+      "n_trades",
+      "total_usd"
+    ],
+    "result_set_bytes": 338,
+    "row_count": 3,
+    "total_result_set_bytes": 136,
+    "total_row_count": 3,
+    "datapoint_count": 18
+  },
+  "rows": [
+    {
+      "blockchain": "bnb",
+      "min_price": 0.8563844925484698,
+      "n_trades": 3770,
+      "p01_price": 0.8908138845780126,
+      "p05_price": 0.9546899084941808,
+      "total_usd": 3248712.9539540582
+    },
+    {
+      "blockchain": "ethereum",
+      "min_price": 0.9797739771135177,
+      "n_trades": 239,
+      "p01_price": 0.9798647657093293,
+      "p05_price": 0.9799700378083938,
+      "total_usd": 1492381.7442447108
+    },
+    {
+      "blockchain": "opbnb",
+      "min_price": 0.9893640436915876,
+      "n_trades": 311,
+      "p01_price": 0.9893733870259094,
+      "p05_price": 0.9896460101120073,
+      "total_usd": 4847.309643899536
+    }
+  ]
+}

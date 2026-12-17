@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:53:39Z
+url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm
+http_status: 200
+content_type: text/html
+bytes: 82047
+sha256: 49e6d4465ab601aba8b560ac8d225a92b66ab59ffb8b0438642e805b5c6a677b
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

@@ -1,0 +1,318 @@
+================================================================================
+GENIUS ACT (PUBLIC LAW 119-27) -- RESERVE PROVISIONS, VERBATIM STATUTORY TEXT
+================================================================================
+
+PURPOSE OF THIS FILE
+  Primary-source capture of the payment-stablecoin RESERVE provisions of the
+  GENIUS Act, saved for the A5 SVB causal paper's policy section. The load-
+  bearing question is whether the statute imposes a per-bank / per-depository
+  CONCENTRATION LIMIT on where reserves are held (which would bear on the
+  Circle-at-SVB single-bank concentration argument).
+
+SOURCE (authoritative primary, enrolled Public Law text):
+  Public Law 119-27, "Guiding and Establishing National Innovation for U.S.
+  Stablecoins Act" ("GENIUS Act"), 139 Stat. 419 (enacted July 18, 2025).
+  Enrolled/enacted from S. 1582, 119th Congress.
+  URL fetched : https://www.congress.gov/119/plaws/publ27/PLAW-119publ27.pdf
+  GovInfo record (same Public Law): https://www.govinfo.gov/app/details/PLAW-119publ27
+  Access date : 2026-07-11
+  Retrieval   : PDF downloaded in full (10 pages, 315,625 bytes), converted
+                with pdftotext -layout, then the reserve section extracted
+                verbatim. Reserve provisions appear at 139 Stat. 425-428.
+  Version read: ENACTED PUBLIC LAW (the enrolled text as signed), NOT an
+                introduced or engrossed committee version. This is the highest-
+                authority statutory version.
+
+TRANSCRIPTION NOTE
+  The quoted block below is verbatim from the Public Law. Two mechanical
+  artifacts of PDF-to-text conversion are present and are NOT part of the
+  operative statutory language: (1) short right-margin side-notes from the
+  Statutes at Large (e.g. "Time period.", "Web posting.", "Compliance.",
+  "Public information.", "Procedures.", "Notice.", "Advance approval.",
+  "Determination.", "12 USC 5901 note.") float inline; (2) hyphenated line-end
+  word breaks (e.g. "out-/standing", "deposi-/tory") reflect the original line
+  wrapping. The statutory wording itself is unaltered. Em-dashes and en-dashes
+  inside the quoted statute are the source's own punctuation, preserved for
+  fidelity.
+
+READER VERIFICATION INSTRUCTION
+  Before relying on this for a filed or published claim, re-open the source PDF
+  and confirm Section 4(a)(1)(A) clauses (i)-(viii) and Section 4(a)(4)(A)(iii)
+  read as quoted; statutory text is stable once enacted, but re-derive from the
+  source rather than from this capture if the claim is load-bearing.
+
+================================================================================
+VERDICT ON THE CLAIM
+================================================================================
+
+CLAIM TESTED: "The GENIUS Act reserve provisions constrain the COMPOSITION of
+permitted reserve assets (cash, short-dated Treasuries, repos, money-market
+funds) with 1:1 backing, but they do NOT impose a per-bank / per-depository
+CONCENTRATION LIMIT on where reserves are held."
+
+VERDICT: PARTIAL (leans toward TRUE, with one material qualification).
+
+  TRUE part: The statute DOES constrain reserve COMPOSITION with a hard 1:1
+  backing floor. Section 4(a)(1)(A) requires reserves "on an at least 1 to 1
+  basis" and enumerates a CLOSED list of permitted reserve assets (clauses
+  (i)-(viii): coins/currency and Federal Reserve balances; insured-depository
+  demand deposits/insured shares; Treasury bills/notes/bonds with 93-days-or-
+  less maturity; overnight Treasury repos; overnight Treasury reverse repos;
+  government money-market funds invested only in the foregoing; other liquid
+  Federal-Government-issued assets approved by the regulator; and tokenized
+  forms of the same).
+
+  ALSO TRUE: The statute itself sets NO hard per-bank / per-depository
+  concentration CAP. There is no numeric ceiling, no "not more than X percent
+  at any one bank," and no self-executing diversification requirement anywhere
+  in the enacted text. Greps of the full Public Law for "concentration,"
+  "diversif," "single," "any one," "per bank," "not more than ... deposit," and
+  "percent" return NO self-executing per-bank reserve cap. The words
+  "concentration" and "diversification" each appear exactly ONCE in the entire
+  Act, both in the same clause (see qualification below).
+
+  QUALIFICATION (why PARTIAL, not a clean TRUE): The Act is NOT silent on
+  deposit concentration. Section 4(a)(4)(A)(iii) expressly DIRECTS the primary
+  Federal payment stablecoin regulators (or the State regulator) to "issue
+  regulations implementing ... reserve asset diversification, including deposit
+  concentration at banking institutions." That is a DELEGATION to future
+  rulemaking, not a statutory cap. Separately, Section 4(a)(1)(A)(ii) makes
+  bank-deposit reserves "subject to limitations established by the Corporation
+  [FDIC] and the National Credit Union Administration ... to address safety and
+  soundness risks of such insured depository institution." So the statute
+  anticipates deposit-concentration control but defers the actual limit to
+  regulators.
+
+  BOTTOM LINE FOR THE PAPER: At the STATUTE level the claim holds: composition
+  and 1:1 backing are fixed; no per-bank concentration cap is imposed by the
+  Act's own terms, so the single-bank transmission surface is not closed by the
+  statute. But the paper should NOT say the Act "ignores" or is "silent on"
+  concentration. The accurate framing is: the GENIUS Act mandates high-quality
+  reserve COMPOSITION and 1:1 backing but DEFERS any per-bank deposit-
+  concentration limit to implementing rulemaking, which had not been finalized
+  as of the last verification (see rulemaking status below). Whether the
+  Circle-at-SVB style single-bank exposure is actually constrained therefore
+  turns on regulations that did not yet exist, leaving the transmission surface
+  open under the statute as enacted.
+
+DECISIVE QUOTES (verbatim, source punctuation preserved):
+
+  1. 1:1 backing + closed composition list -- Sec. 4(a)(1)(A):
+     "maintain identifiable reserves backing the outstanding payment
+      stablecoins of the permitted payment stablecoin issuer on an at least 1
+      to 1 basis, with reserves comprising--" [then clauses (i)-(viii)].
+
+  2. The ONLY deposit-concentration language, and it is a rulemaking
+     delegation, not a cap -- Sec. 4(a)(4)(A)(iii):
+     "reserve asset diversification, including deposit concentration at banking
+      institutions, and interest rate risk management standards applicable to
+      permitted payment stablecoin issuers".
+     Its chapeau (Sec. 4(a)(4)(A)): "The primary Federal payment stablecoin
+      regulators shall, or in the case of a State qualified payment stablecoin
+      issuer, the State payment stablecoin regulator shall, consistent with
+      section 13, issue regulations implementing--".
+
+  3. Deposit reserves deferred to regulator safety-and-soundness limits --
+     Sec. 4(a)(1)(A)(ii):
+     "funds held as demand deposits ... or insured shares at an insured
+      depository institution ..., subject to limitations established by the
+      Corporation and the National Credit Union Administration, as applicable,
+      to address safety and soundness risks of such insured depository
+      institution".
+
+ENACTMENT FACTS:
+  Public Law number : 119-27
+  Bill              : S. 1582, 119th Congress
+  Signed / approved : July 18, 2025 ("Approved July 18, 2025.")
+  Statutes at Large : 139 Stat. 419 (Act begins); reserve section at 139 Stat.
+                      425-428
+  Codification      : 12 U.S.C. 5901 et seq. (Section 4 = 12 U.S.C. 5903)
+  Effective date    : Sec. 20 -- the EARLIER of (1) 18 months after enactment
+                      (i.e., on or about January 18, 2027, by calculation from
+                      the July 18, 2025 enactment) OR (2) 120 days after the
+                      primary Federal payment stablecoin regulators issue any
+                      final implementing regulations. NOTE: this is a delayed
+                      effective date; the reserve requirements were not
+                      operative on the enactment date.
+
+CHICAGO AUTHOR-DATE REFERENCE-LIST ENTRY (statute style):
+  GENIUS Act. 2025. Guiding and Establishing National Innovation for U.S.
+    Stablecoins Act. Public Law 119-27. U.S. Statutes at Large 139: 419-447.
+    Codified at 12 U.S.C. sec. 5901 et seq.
+  In-text citation: (GENIUS Act 2025). Pinpoint to the reserve section:
+    GENIUS Act, sec. 4(a), 139 Stat. 425-428 (codified at 12 U.S.C. 5903(a)).
+
+IMPLEMENTING-RULEMAKING STATUS (caveat: the statute is not the whole story):
+  Reserve-composition detail and any deposit-concentration limit are delegated
+  by Sec. 4(a)(4)(A) to regulator rulemaking. As of the last verified check:
+    - U.S. Department of the Treasury, "GENIUS Act Implementation," ADVANCE
+      NOTICE OF PROPOSED RULEMAKING (ANPRM), 90 Fed. Reg., published
+      September 19, 2025 (document 2025-18226). Comment stage, not a final rule.
+      Source: https://www.federalregister.gov/documents/2025/09/19/2025-18226/genius-act-implementation
+      (fetched via API https://www.federalregister.gov/api/v1/documents/2025-18226.json ; access date 2026-07-11).
+    - No FINAL rule setting reserve-asset diversification or a per-bank deposit-
+      concentration limit was confirmed in effect as of the access date. If the
+      paper's argument depends on the ABSENCE of a per-bank cap, re-check the
+      Federal Register and the primary regulators' final rules at publication
+      time, because a final rule issued under Sec. 4(a)(4)(A)(iii) could
+      introduce a deposit-concentration limit that the statute itself does not.
+
+================================================================================
+VERBATIM STATUTORY TEXT -- SECTION 4 RESERVE PROVISIONS AND SECTION 20
+(source-fidelity block; the em-dashes/en-dashes and margin side-notes below are
+the original document's, not the note-author's)
+================================================================================
+
+SEC. 4. REQUIREMENTS FOR ISSUING PAYMENT STABLECOINS.                                                 12 USC 5903.
+(a) STANDARDS FOR THE ISSUANCE OF PAYMENT STABLECOINS.—
+(1) IN GENERAL.—A permitted payment stablecoin issuer
+shall—
+(A) maintain identifiable reserves backing the out-
+standing payment stablecoins of the permitted payment
+stablecoin issuer on an at least 1 to 1 basis, with reserves
+comprising—
+(i) United States coins and currency (including
+Federal Reserve notes) or money standing to the credit
+of an account with a Federal Reserve Bank;
+(ii) funds held as demand deposits (or other
+deposits that may be withdrawn upon request at any
+time) or insured shares at an insured depository
+institution (including any foreign branches or agents,
+including correspondent banks, of an insured deposi-
+tory institution), subject to limitations established by
+the Corporation and the National Credit Union
+Administration, as applicable, to address safety and
+soundness risks of such insured depository institution;
+(iii) Treasury bills, notes, or bonds—                                          Time period.
+(I) with a remaining maturity of 93 days or
+less; or
+(II) issued with a maturity of 93 days or less;
+(iv) money received under repurchase agreements,                                Time period.
+with the permitted payment stablecoin issuer acting
+as a seller of securities and with an overnight maturity,
+that are backed by Treasury bills with a maturity
+of 93 days or less;
+(v) reverse repurchase agreements, with the per-
+mitted payment stablecoin issuer acting as a purchaser
+of securities and with an overnight maturity, that are
+collateralized by Treasury notes, bills, or bonds on
+an overnight basis, subject to overcollateralization in
+line with standard market terms, that are—
+(I) tri-party;
+(II) centrally cleared through a clearing agency
+registered with the Securities and Exchange
+Commission; or
+(III) bilateral with a counterparty that the
+issuer has determined to be adequately credit-
+worthy even in the event of severe market stress;
+(vi) securities issued by an investment company
+registered under section 8(a) of the Investment Com-
+pany Act of 1940 (15 U.S.C. 80a–8(a)), or other reg-
+istered Government money market fund, and that are
+invested solely in underlying assets described in
+clauses (i) through (v);
+(vii) any other similarly liquid Federal Govern-
+ment-issued asset approved by the primary Federal
+payment stablecoin regulator, in consultation with the
+State payment stablecoin regulator, if applicable, of
+the permitted payment stablecoin issuer; or
+Compliance.                                   (viii) any reserve described in clause (i) through
+(iii) or clause (vi) through (vii) in tokenized form, pro-
+vided that such reserves comply with all applicable
+laws and regulations;
+Public                                  (B) publicly disclose the issuer’s redemption policy,
+information.                       which shall—
+Procedures.                                   (i) establish clear and conspicuous procedures for
+timely redemption of outstanding payment stablecoins,
+provided that any discretionary limitations on timely
+redemptions can only be imposed by a State qualified
+payment stablecoin regulator, the Corporation, the
+Comptroller, or the Board, consistent with section 7;
+and
+Time period.                                  (ii) publicly, clearly, and conspicuously disclose in
+Notice.                                 plain language all fees associated with purchasing or
+redeeming the payment stablecoins, provided that such
+fees can only be changed upon not less than 7 days’
+prior notice to consumers; and
+Web posting.                            (C) publish the monthly composition of the issuer’s
+reserves on the website of the issuer, containing—
+(i) the total number of outstanding payment
+stablecoins issued by the issuer; and
+(ii) the amount and composition of the reserves
+described in subparagraph (A), including the average
+tenor and geographic location of custody of each cat-
+egory of reserve instruments.
+(2) PROHIBITION ON REHYPOTHECATION.—Reserves required
+under paragraph (1)(A) may not be pledged, rehypothecated,
+or reused by the permitted payment stablecoin issuer, either
+directly or indirectly, except for the purpose of—
+(A) satisfying margin obligations in connection with
+investments in permitted reserves under clauses (iv) and
+(v) of paragraph (1)(A);
+(B) satisfying obligations associated with the use,
+receipt, or provision of standard custodial services; or
+Time period.                            (C) creating liquidity to meet reasonable expectations
+of requests to redeem payment stablecoins, such that
+reserves in the form of Treasury bills may be sold as
+purchased securities for repurchase agreements with a
+maturity of 93 days or less, provided that either—
+(i) the repurchase agreements are cleared by a
+clearing agency registered with the Securities and
+Exchange Commission; or
+(ii) the permitted payment stablecoin issuer                                     Advance
+receives the prior approval of its primary Federal pay-                               approval.
+ment stablecoin regulator or State payment stablecoin
+regulator, as applicable.
+
+----- [Section 4(a)(4) CAPITAL, LIQUIDITY, AND RISK MANAGEMENT REQUIREMENTS -- the ONLY diversification/deposit-concentration language in the Act] -----
+
+(4) CAPITAL, LIQUIDITY, AND RISK MANAGEMENT REQUIRE-
+MENTS.—
+(A) IN GENERAL.—The primary Federal payment
+stablecoin regulators shall, or in the case of a State quali-
+fied payment stablecoin issuer, the State payment
+stablecoin regulator shall, consistent with section 13, issue
+regulations implementing—
+(i) capital requirements applicable to permitted
+payment stablecoin issuers that—
+(I) are tailored to the business model and risk
+profile of permitted payment stablecoin issuers;
+(II) do not exceed requirements that are suffi-
+cient to ensure the ongoing operations of permitted
+payment stablecoin issuers; and
+(III) in the case of the primary Federal pay-                              Determination.
+ment stablecoin regulators, if the primary Federal
+payment stablecoin regulators determine that a
+capital buffer is necessary to ensure the ongoing
+operations of permitted payment stablecoin
+issuers, may include capital buffers that are tai-
+lored to the business model and risk profile of
+permitted payment stablecoin issuers;
+(ii) the liquidity standard under paragraph (1)(A);
+(iii) reserve asset diversification, including deposit
+concentration at banking institutions, and interest rate
+risk management standards applicable to permitted
+payment stablecoin issuers that—
+(I) are tailored to the business model and risk
+profile of permitted payment stablecoin issuers;
+and
+(II) do not exceed standards that are sufficient
+to ensure the ongoing operations of permitted pay-
+ment stablecoin issuers; and
+
+----- [Section 20 EFFECTIVE DATE] -----
+
+12 USC 5901             SEC. 20. EFFECTIVE DATE.
+note.
+This Act, and the amendments made by this Act, shall take
+effect on the earlier of
+(1) the date that is 18 months after the date of enactment
+of this Act; or
+(2) the date that is 120 days after the date on which
+the primary Federal payment stablecoin regulators issue any
+final regulations implementing this Act.
+Approved July 18, 2025.
+
+================================================================================
+END OF CAPTURE. Source: Public Law 119-27 (PLAW-119publ27.pdf), congress.gov / govinfo.gov. Access date 2026-07-11.
+================================================================================

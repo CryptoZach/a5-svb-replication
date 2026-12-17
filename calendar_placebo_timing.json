@@ -1,0 +1,1512 @@
+{
+  "method": {
+    "outcome_primary": "USDC depeg percentage minus USDT depeg percentage",
+    "statistic": "mean outcome in the six hours after the anchor minus mean outcome in the six hours before the anchor",
+    "placebo_set": "all available dates in the 60-day panel at the same UTC hour, requiring complete pre and post windows",
+    "p_value": "two-sided absolute-rank p, with the observed date included; Holm adjustment across the two primary timing hypotheses",
+    "interpretation_limit": "the analysis is retrospective and not preregistered; calendar-placebo inference requires date exchangeability after same-hour matching and does not create randomized treatment assignment"
+  },
+  "panel": {
+    "start": "2023-02-15 00:00:00",
+    "end": "2023-04-15 23:00:00",
+    "joint_usdc_usdt_hours": 1437
+  },
+  "usdc_usdt_spread": {
+    "primary": {
+      "circle_quantified_exposure": {
+        "anchor_utc": "2023-03-11 03:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -6.2523,
+        "abs_rank": 1,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.017241379310344827,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.7862,
+        "post_mean_pp": -7.0385,
+        "holm_adjusted_p_two_tests": 0.034483,
+        "predicted_direction": "negative"
+      },
+      "fdic_backstop": {
+        "anchor_utc": "2023-03-12 22:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": 3.0088,
+        "abs_rank": 1,
+        "n_same_hour_dates": 57,
+        "two_sided_rank_p": 0.017543859649122806,
+        "attainable_floor": 0.017543859649122806,
+        "pre_mean_pp": -4.5477,
+        "post_mean_pp": -1.5389,
+        "holm_adjusted_p_two_tests": 0.034483,
+        "predicted_direction": "positive"
+      }
+    },
+    "sensitivity": {
+      "circle_quantified_exposure": {
+        "three_hour": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 3,
+          "effect_pp": -3.3527,
+          "abs_rank": 1,
+          "n_same_hour_dates": 59,
+          "two_sided_rank_p": 0.01694915254237288,
+          "attainable_floor": 0.01694915254237288,
+          "pre_mean_pp": -1.3217,
+          "post_mean_pp": -4.6745
+        },
+        "twelve_hour": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 12,
+          "effect_pp": -7.651,
+          "abs_rank": 1,
+          "n_same_hour_dates": 57,
+          "two_sided_rank_p": 0.017543859649122806,
+          "attainable_floor": 0.017543859649122806,
+          "pre_mean_pp": -0.3817,
+          "post_mean_pp": -8.0327
+        },
+        "first_full_post_hour_six_hour": {
+          "anchor_utc": "2023-03-11 04:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": -6.6774,
+          "abs_rank": 1,
+          "n_same_hour_dates": 58,
+          "two_sided_rank_p": 0.017241379310344827,
+          "attainable_floor": 0.017241379310344827,
+          "pre_mean_pp": -1.284,
+          "post_mean_pp": -7.9615
+        }
+      },
+      "fdic_backstop": {
+        "three_hour": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 3,
+          "effect_pp": 2.416,
+          "abs_rank": 1,
+          "n_same_hour_dates": 59,
+          "two_sided_rank_p": 0.01694915254237288,
+          "attainable_floor": 0.01694915254237288,
+          "pre_mean_pp": -4.3182,
+          "post_mean_pp": -1.9023
+        },
+        "twelve_hour": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 12,
+          "effect_pp": 3.2893,
+          "abs_rank": 2,
+          "n_same_hour_dates": 57,
+          "two_sided_rank_p": 0.03508771929824561,
+          "attainable_floor": 0.017543859649122806,
+          "pre_mean_pp": -4.6866,
+          "post_mean_pp": -1.3973
+        },
+        "first_full_post_hour_six_hour": {
+          "anchor_utc": "2023-03-12 23:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": 2.8868,
+          "abs_rank": 1,
+          "n_same_hour_dates": 58,
+          "two_sided_rank_p": 0.017241379310344827,
+          "attainable_floor": 0.017241379310344827,
+          "pre_mean_pp": -4.1524,
+          "post_mean_pp": -1.2656
+        }
+      }
+    }
+  },
+  "usdc_only_sensitivity": {
+    "primary": {
+      "circle_quantified_exposure": {
+        "anchor_utc": "2023-03-11 03:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -6.0089,
+        "abs_rank": 1,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.017241379310344827,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.4751,
+        "post_mean_pp": -6.484,
+        "holm_adjusted_p_two_tests": 0.034483,
+        "predicted_direction": "negative"
+      },
+      "fdic_backstop": {
+        "anchor_utc": "2023-03-12 22:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": 2.8777,
+        "abs_rank": 1,
+        "n_same_hour_dates": 57,
+        "two_sided_rank_p": 0.017543859649122806,
+        "attainable_floor": 0.017543859649122806,
+        "pre_mean_pp": -3.8797,
+        "post_mean_pp": -1.002,
+        "holm_adjusted_p_two_tests": 0.034483,
+        "predicted_direction": "positive"
+      }
+    },
+    "sensitivity": {
+      "circle_quantified_exposure": {
+        "three_hour": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 3,
+          "effect_pp": -3.3926,
+          "abs_rank": 1,
+          "n_same_hour_dates": 59,
+          "two_sided_rank_p": 0.01694915254237288,
+          "attainable_floor": 0.01694915254237288,
+          "pre_mean_pp": -0.8511,
+          "post_mean_pp": -4.2437
+        },
+        "twelve_hour": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 12,
+          "effect_pp": -7.3507,
+          "abs_rank": 1,
+          "n_same_hour_dates": 57,
+          "two_sided_rank_p": 0.017543859649122806,
+          "attainable_floor": 0.017543859649122806,
+          "pre_mean_pp": -0.2111,
+          "post_mean_pp": -7.5618
+        },
+        "first_full_post_hour_six_hour": {
+          "anchor_utc": "2023-03-11 04:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": -6.5342,
+          "abs_rank": 1,
+          "n_same_hour_dates": 58,
+          "two_sided_rank_p": 0.017241379310344827,
+          "attainable_floor": 0.017241379310344827,
+          "pre_mean_pp": -0.8955,
+          "post_mean_pp": -7.4297
+        }
+      },
+      "fdic_backstop": {
+        "three_hour": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 3,
+          "effect_pp": 2.2619,
+          "abs_rank": 1,
+          "n_same_hour_dates": 59,
+          "two_sided_rank_p": 0.01694915254237288,
+          "attainable_floor": 0.01694915254237288,
+          "pre_mean_pp": -3.606,
+          "post_mean_pp": -1.3441
+        },
+        "twelve_hour": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 12,
+          "effect_pp": 3.1251,
+          "abs_rank": 3,
+          "n_same_hour_dates": 57,
+          "two_sided_rank_p": 0.05263157894736842,
+          "attainable_floor": 0.017543859649122806,
+          "pre_mean_pp": -4.0943,
+          "post_mean_pp": -0.9693
+        },
+        "first_full_post_hour_six_hour": {
+          "anchor_utc": "2023-03-12 23:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": 2.7488,
+          "abs_rank": 1,
+          "n_same_hour_dates": 58,
+          "two_sided_rank_p": 0.017241379310344827,
+          "attainable_floor": 0.017241379310344827,
+          "pre_mean_pp": -3.5103,
+          "post_mean_pp": -0.7615
+        }
+      }
+    }
+  },
+  "silvergate_placebo": {
+    "anchor_utc": "2023-03-08 21:00:00",
+    "window_hours_each_side": 6,
+    "effect_pp": -0.0054,
+    "abs_rank": 45,
+    "n_same_hour_dates": 57,
+    "two_sided_rank_p": 0.7894736842105263,
+    "attainable_floor": 0.017543859649122806,
+    "pre_mean_pp": -0.0043,
+    "post_mean_pp": -0.0097
+  },
+  "silvergate_placebo_usdc_only": {
+    "anchor_utc": "2023-03-08 21:00:00",
+    "window_hours_each_side": 6,
+    "effect_pp": 0.0272,
+    "abs_rank": 20,
+    "n_same_hour_dates": 57,
+    "two_sided_rank_p": 0.3508771929824561,
+    "attainable_floor": 0.017543859649122806,
+    "pre_mean_pp": 0.0296,
+    "post_mean_pp": 0.0569
+  },
+  "silvergate_placebo_v3_6_anchor_before_the_announcement": {
+    "anchor_utc": "2023-03-08 00:00:00",
+    "window_hours_each_side": 6,
+    "effect_pp": -0.0153,
+    "abs_rank": 32,
+    "n_same_hour_dates": 58,
+    "two_sided_rank_p": 0.5517241379310345,
+    "attainable_floor": 0.017241379310344827,
+    "pre_mean_pp": 0.0014,
+    "post_mean_pp": -0.0139
+  },
+  "descriptive_additions": {
+    "disclosure_23_50": {
+      "note": "Circle's 23:50 UTC March 10 statement named SVB among six reserve banks without an amount; DESCRIPTIVE context only, not a third designated test. The six-hour post window overlaps the 03:11 quantified disclosure.",
+      "three_hour_clean_note": "A three-hour window at the same 23:00 bin ends at 02:00 UTC, before the 03:11 quantified disclosure, so it is clean of that overlap. It opens at 23:00, 50 minutes before the statement and during the decline that began at onset near 21:00, so it records a bin-level association, not an immediate response to the qualitative naming; the exact-minute contrasts around 23:50 are in usdc_minute_exact_2350. PRE-REGISTERED disposition (decided before observing the number): abs rank 3 or worse continues with a descriptive modest-response clause; abs rank 1 or 2 pauses before the freeze.",
+      "exact_time_utc": "2023-03-10 23:50:00",
+      "bin_anchor_utc": "2023-03-10 23:00:00",
+      "usdc_usdt_spread": {
+        "anchor_utc": "2023-03-10 23:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -2.0831,
+        "abs_rank": 2,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.034482758620689655,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.0572,
+        "post_mean_pp": -2.1403
+      },
+      "usdc_only": {
+        "anchor_utc": "2023-03-10 23:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -1.7006,
+        "abs_rank": 2,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.034482758620689655,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.0014,
+        "post_mean_pp": -1.702
+      },
+      "usdc_usdt_spread_three_hour_clean": {
+        "anchor_utc": "2023-03-10 23:00:00",
+        "window_hours_each_side": 3,
+        "effect_pp": -0.7013,
+        "abs_rank": 2,
+        "n_same_hour_dates": 59,
+        "two_sided_rank_p": 0.03389830508474576,
+        "attainable_floor": 0.01694915254237288,
+        "pre_mean_pp": -0.1093,
+        "post_mean_pp": -0.8106
+      },
+      "usdc_only_three_hour_clean": {
+        "anchor_utc": "2023-03-10 23:00:00",
+        "window_hours_each_side": 3,
+        "effect_pp": -0.4799,
+        "abs_rank": 2,
+        "n_same_hour_dates": 59,
+        "two_sided_rank_p": 0.03389830508474576,
+        "attainable_floor": 0.01694915254237288,
+        "pre_mean_pp": -0.0244,
+        "post_mean_pp": -0.5043
+      },
+      "first_full_hour_note": "The first full hour after the 23:50 statement starts at 00:00 UTC on March 11. A three-hour window there (pre 21:00 to 23:59, post 00:00 to 02:59) ends before the 03:11 disclosure and leaves the 23:00 hour, which holds the 50 minutes before the statement, in the pre window.",
+      "first_full_hour_utc": "2023-03-11 00:00:00",
+      "usdc_usdt_spread_first_full_hour_three_hour": {
+        "anchor_utc": "2023-03-11 00:00:00",
+        "window_hours_each_side": 3,
+        "effect_pp": -1.0711,
+        "abs_rank": 3,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.05172413793103448,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.2506,
+        "post_mean_pp": -1.3217
+      },
+      "usdc_only_first_full_hour_three_hour": {
+        "anchor_utc": "2023-03-11 00:00:00",
+        "window_hours_each_side": 3,
+        "effect_pp": -0.7521,
+        "abs_rank": 3,
+        "n_same_hour_dates": 58,
+        "two_sided_rank_p": 0.05172413793103448,
+        "attainable_floor": 0.017241379310344827,
+        "pre_mean_pp": -0.099,
+        "post_mean_pp": -0.8511
+      },
+      "usdc_minute_exact_2350": {
+        "statement_minute_utc": "2023-03-10 23:50:00",
+        "one_hour_each_side": {
+          "pre": {
+            "from_utc": "2023-03-10 22:50:00",
+            "to_utc_exclusive": "2023-03-10 23:50:00",
+            "mean_depeg_pp": -0.2012,
+            "n_minutes": 60
+          },
+          "post": {
+            "from_utc": "2023-03-10 23:50:00",
+            "to_utc_exclusive": "2023-03-11 00:50:00",
+            "mean_depeg_pp": -0.3226,
+            "n_minutes": 60
+          },
+          "change_pp": -0.1214
+        },
+        "three_hours_each_side": {
+          "pre": {
+            "from_utc": "2023-03-10 20:50:00",
+            "to_utc_exclusive": "2023-03-10 23:50:00",
+            "mean_depeg_pp": -0.0839,
+            "n_minutes": 180
+          },
+          "post": {
+            "from_utc": "2023-03-10 23:50:00",
+            "to_utc_exclusive": "2023-03-11 02:50:00",
+            "mean_depeg_pp": -0.7813,
+            "n_minutes": 180
+          },
+          "change_pp": -0.6974
+        },
+        "three_hours_before_to_disclosure": {
+          "pre": {
+            "from_utc": "2023-03-10 20:50:00",
+            "to_utc_exclusive": "2023-03-10 23:50:00",
+            "mean_depeg_pp": -0.0839,
+            "n_minutes": 180
+          },
+          "post": {
+            "from_utc": "2023-03-10 23:50:00",
+            "to_utc_exclusive": "2023-03-11 03:11:00",
+            "mean_depeg_pp": -0.8124,
+            "n_minutes": 201
+          },
+          "change_pp": -0.7284
+        },
+        "half_hour_before": {
+          "from_utc": "2023-03-10 23:20:00",
+          "to_utc_exclusive": "2023-03-10 23:50:00",
+          "mean_depeg_pp": -0.2324,
+          "n_minutes": 30
+        },
+        "half_hour_after": {
+          "from_utc": "2023-03-10 23:50:00",
+          "to_utc_exclusive": "2023-03-11 00:20:00",
+          "mean_depeg_pp": -0.2435,
+          "n_minutes": 30
+        },
+        "source": "data/usdc_minute_vwap.csv, depeg_pp = (vwap_usd - 1) x 100"
+      }
+    },
+    "tusd_exposure_resolution": {
+      "note": "TUSD held about $800M at Signature (about 40 percent of bank balances); the 22:15 backstop resolved both SVB and Signature. Two-sided prediction. DESCRIPTIVE; TUSD coverage is sparse so the same-hour placebo set is small.",
+      "bin_anchor_utc": "2023-03-12 22:00:00",
+      "tusd_only": {
+        "anchor_utc": "2023-03-12 22:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -0.171,
+        "abs_rank": 2,
+        "n_same_hour_dates": 3,
+        "two_sided_rank_p": 0.6666666666666666,
+        "attainable_floor": 0.3333333333333333,
+        "pre_mean_pp": 0.2492,
+        "post_mean_pp": 0.0782
+      },
+      "tusd_minus_usdt": {
+        "anchor_utc": "2023-03-12 22:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": -0.0399,
+        "abs_rank": 3,
+        "n_same_hour_dates": 3,
+        "two_sided_rank_p": 1.0,
+        "attainable_floor": 0.3333333333333333,
+        "pre_mean_pp": -0.4188,
+        "post_mean_pp": -0.4587
+      }
+    }
+  },
+  "halt3_watch": {
+    "disclosure_23_50_spread_abs_rank": 2,
+    "disclosure_23_50_rivals_0311_rank_le_2": true,
+    "disclosure_23_50_three_hour_clean_spread_abs_rank": 2,
+    "disclosure_23_50_three_hour_clean_spread_n_dates": 59,
+    "disclosure_23_50_three_hour_clean_rank_le_2": true,
+    "disclosure_23_50_three_hour_clean_usdc_only_abs_rank": 2,
+    "disclosure_23_50_three_hour_clean_usdc_only_n_dates": 59,
+    "tusd_only_abs_rank": 2,
+    "tusd_only_n_dates": 3,
+    "tusd_minus_usdt_abs_rank": 3,
+    "tusd_minus_usdt_n_dates": 3
+  },
+  "acceptance_gates": {
+    "circle_spread_effect_negative": true,
+    "fdic_spread_effect_positive": true,
+    "both_primary_spread_ranks_equal_one": true,
+    "both_primary_holm_p_below_0_05": true,
+    "usdc_only_primary_ranks_equal_one": true,
+    "spread_anchor_and_bandwidth_sensitivity_p_at_most_0_05": true,
+    "silvergate_not_extreme": true,
+    "manuscript_anchor_values_match": true,
+    "ALL_PASS": true
+  },
+  "reference_set_and_screen_sensitivity": {
+    "note": "Added 2026-12-17 for v3.8. Descriptive: no block here is a designated test, the Holm family stays at the two primary tests, and no value above changes.",
+    "excluded_anchor_dates": {
+      "panel_first_hour_utc": "2023-02-15 00:00:00",
+      "panel_last_hour_utc": "2023-04-15 23:00:00",
+      "rule": "a date enters a test only when all of its pre and post hours are in the joint USDC-USDT series; the series drops USDC rows priced below $0.80 and hours missing either token",
+      "circle_quantified_exposure": {
+        "three_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 1,
+          "excluded": [
+            {
+              "anchor_utc": "2023-02-19 03:00:00",
+              "missing_hours": [
+                "2023-02-19 02:00:00"
+              ],
+              "reasons": [
+                "2023-02-19 02:00:00: USDC VWAP 0.0697 removed by the panel's USDC screen (below $0.80)"
+              ]
+            }
+          ]
+        },
+        "six_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 2,
+          "excluded": [
+            {
+              "anchor_utc": "2023-02-15 03:00:00",
+              "missing_hours": [
+                "2023-02-14 21:00:00",
+                "2023-02-14 22:00:00",
+                "2023-02-14 23:00:00"
+              ],
+              "reasons": [
+                "3 window hour(s) fall outside the panel (2023-02-15 00:00:00 to 2023-04-15 23:00:00)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-02-19 03:00:00",
+              "missing_hours": [
+                "2023-02-19 02:00:00"
+              ],
+              "reasons": [
+                "2023-02-19 02:00:00: USDC VWAP 0.0697 removed by the panel's USDC screen (below $0.80)"
+              ]
+            }
+          ]
+        },
+        "twelve_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 3,
+          "excluded": [
+            {
+              "anchor_utc": "2023-02-15 03:00:00",
+              "missing_hours": [
+                "2023-02-14 15:00:00",
+                "2023-02-14 16:00:00",
+                "2023-02-14 17:00:00",
+                "2023-02-14 18:00:00",
+                "2023-02-14 19:00:00",
+                "2023-02-14 20:00:00",
+                "2023-02-14 21:00:00",
+                "2023-02-14 22:00:00",
+                "2023-02-14 23:00:00"
+              ],
+              "reasons": [
+                "9 window hour(s) fall outside the panel (2023-02-15 00:00:00 to 2023-04-15 23:00:00)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-02-19 03:00:00",
+              "missing_hours": [
+                "2023-02-19 02:00:00"
+              ],
+              "reasons": [
+                "2023-02-19 02:00:00: USDC VWAP 0.0697 removed by the panel's USDC screen (below $0.80)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-02-25 03:00:00",
+              "missing_hours": [
+                "2023-02-24 15:00:00",
+                "2023-02-24 16:00:00"
+              ],
+              "reasons": [
+                "2023-02-24 15:00:00: USDC VWAP 0.0007 removed by the panel's USDC screen (below $0.80)",
+                "2023-02-24 16:00:00: USDC VWAP 0.0076 removed by the panel's USDC screen (below $0.80)"
+              ]
+            }
+          ]
+        }
+      },
+      "fdic_backstop": {
+        "three_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 1,
+          "excluded": [
+            {
+              "anchor_utc": "2023-04-15 22:00:00",
+              "missing_hours": [
+                "2023-04-16 00:00:00"
+              ],
+              "reasons": [
+                "1 window hour(s) fall outside the panel (2023-02-15 00:00:00 to 2023-04-15 23:00:00)"
+              ]
+            }
+          ]
+        },
+        "six_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 3,
+          "excluded": [
+            {
+              "anchor_utc": "2023-02-18 22:00:00",
+              "missing_hours": [
+                "2023-02-19 02:00:00"
+              ],
+              "reasons": [
+                "2023-02-19 02:00:00: USDC VWAP 0.0697 removed by the panel's USDC screen (below $0.80)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-02-24 22:00:00",
+              "missing_hours": [
+                "2023-02-24 16:00:00"
+              ],
+              "reasons": [
+                "2023-02-24 16:00:00: USDC VWAP 0.0076 removed by the panel's USDC screen (below $0.80)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-04-15 22:00:00",
+              "missing_hours": [
+                "2023-04-16 00:00:00",
+                "2023-04-16 01:00:00",
+                "2023-04-16 02:00:00",
+                "2023-04-16 03:00:00"
+              ],
+              "reasons": [
+                "4 window hour(s) fall outside the panel (2023-02-15 00:00:00 to 2023-04-15 23:00:00)"
+              ]
+            }
+          ]
+        },
+        "twelve_hour": {
+          "n_candidate_dates": 60,
+          "n_excluded": 3,
+          "excluded": [
+            {
+              "anchor_utc": "2023-02-18 22:00:00",
+              "missing_hours": [
+                "2023-02-19 02:00:00"
+              ],
+              "reasons": [
+                "2023-02-19 02:00:00: USDC VWAP 0.0697 removed by the panel's USDC screen (below $0.80)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-02-24 22:00:00",
+              "missing_hours": [
+                "2023-02-24 15:00:00",
+                "2023-02-24 16:00:00"
+              ],
+              "reasons": [
+                "2023-02-24 15:00:00: USDC VWAP 0.0007 removed by the panel's USDC screen (below $0.80)",
+                "2023-02-24 16:00:00: USDC VWAP 0.0076 removed by the panel's USDC screen (below $0.80)"
+              ]
+            },
+            {
+              "anchor_utc": "2023-04-15 22:00:00",
+              "missing_hours": [
+                "2023-04-16 00:00:00",
+                "2023-04-16 01:00:00",
+                "2023-04-16 02:00:00",
+                "2023-04-16 03:00:00",
+                "2023-04-16 04:00:00",
+                "2023-04-16 05:00:00",
+                "2023-04-16 06:00:00",
+                "2023-04-16 07:00:00",
+                "2023-04-16 08:00:00",
+                "2023-04-16 09:00:00"
+              ],
+              "reasons": [
+                "10 window hour(s) fall outside the panel (2023-02-15 00:00:00 to 2023-04-15 23:00:00)"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "restored_screened_hours": {
+      "screened_usdc_hours": [
+        {
+          "hour_utc": "2023-02-19 02:00:00",
+          "usdc_vwap": 0.069716,
+          "usdc_depeg_pp": -93.0284,
+          "usdt_depeg_pp": 0.0479
+        },
+        {
+          "hour_utc": "2023-02-24 15:00:00",
+          "usdc_vwap": 0.000714,
+          "usdc_depeg_pp": -99.9286,
+          "usdt_depeg_pp": 0.1116
+        },
+        {
+          "hour_utc": "2023-02-24 16:00:00",
+          "usdc_vwap": 0.007551,
+          "usdc_depeg_pp": -99.2449,
+          "usdt_depeg_pp": 0.1656
+        }
+      ],
+      "variants": {
+        "screened_as_committed": {
+          "usdc_usdt_spread": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3527,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": -6.2523,
+                "abs_rank": 1,
+                "n_same_hour_dates": 58,
+                "two_sided_rank_p": 0.017241379310344827
+              },
+              "twelve_hour": {
+                "effect_pp": -7.651,
+                "abs_rank": 1,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.017543859649122806
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.416,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 3.0088,
+                "abs_rank": 1,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.017543859649122806
+              },
+              "twelve_hour": {
+                "effect_pp": 3.2893,
+                "abs_rank": 2,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.03508771929824561
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.034483,
+              "fdic_backstop": 0.034483
+            }
+          },
+          "usdc_only": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3926,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": -6.0089,
+                "abs_rank": 1,
+                "n_same_hour_dates": 58,
+                "two_sided_rank_p": 0.017241379310344827
+              },
+              "twelve_hour": {
+                "effect_pp": -7.3507,
+                "abs_rank": 1,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.017543859649122806
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.2619,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 2.8777,
+                "abs_rank": 1,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.017543859649122806
+              },
+              "twelve_hour": {
+                "effect_pp": 3.1251,
+                "abs_rank": 3,
+                "n_same_hour_dates": 57,
+                "two_sided_rank_p": 0.05263157894736842
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.034483,
+              "fdic_backstop": 0.034483
+            }
+          }
+        },
+        "par": {
+          "usdc_usdt_spread": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3527,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.2523,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.651,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.416,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 3.0088,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.2893,
+                "abs_rank": 2,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.03389830508474576
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          },
+          "usdc_only": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3926,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.0089,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.3507,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.2619,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 2.8777,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.1251,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          }
+        },
+        "linear_interpolation": {
+          "usdc_usdt_spread": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3527,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.2523,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.651,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.416,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 3.0088,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.2893,
+                "abs_rank": 2,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.03389830508474576
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          },
+          "usdc_only": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3926,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.0089,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.3507,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.2619,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 2.8777,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.1251,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          }
+        },
+        "usdt_same_hour": {
+          "usdc_usdt_spread": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3527,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.2523,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.651,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.416,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 3.0088,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.2893,
+                "abs_rank": 2,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.03389830508474576
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          },
+          "usdc_only": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3926,
+                "abs_rank": 1,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.016666666666666666
+              },
+              "six_hour": {
+                "effect_pp": -6.0089,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": -7.3507,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.2619,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 2.8777,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "twelve_hour": {
+                "effect_pp": 3.1251,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.033898,
+              "fdic_backstop": 0.033898
+            }
+          }
+        },
+        "raw_unscreened_impossible_prints": {
+          "usdc_usdt_spread": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3527,
+                "abs_rank": 2,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.03333333333333333
+              },
+              "six_hour": {
+                "effect_pp": -6.2523,
+                "abs_rank": 2,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.03389830508474576
+              },
+              "twelve_hour": {
+                "effect_pp": -7.651,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.416,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 3.0088,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              },
+              "twelve_hour": {
+                "effect_pp": 3.2893,
+                "abs_rank": 4,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.06779661016949153
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.067797,
+              "fdic_backstop": 0.067797
+            }
+          },
+          "usdc_only": {
+            "circle_quantified_exposure": {
+              "three_hour": {
+                "effect_pp": -3.3926,
+                "abs_rank": 2,
+                "n_same_hour_dates": 60,
+                "two_sided_rank_p": 0.03333333333333333
+              },
+              "six_hour": {
+                "effect_pp": -6.0089,
+                "abs_rank": 2,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.03389830508474576
+              },
+              "twelve_hour": {
+                "effect_pp": -7.3507,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              }
+            },
+            "fdic_backstop": {
+              "three_hour": {
+                "effect_pp": 2.2619,
+                "abs_rank": 1,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.01694915254237288
+              },
+              "six_hour": {
+                "effect_pp": 2.8777,
+                "abs_rank": 3,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.05084745762711865
+              },
+              "twelve_hour": {
+                "effect_pp": 3.1251,
+                "abs_rank": 5,
+                "n_same_hour_dates": 59,
+                "two_sided_rank_p": 0.0847457627118644
+              }
+            },
+            "holm_adjusted_p_six_hour": {
+              "circle_quantified_exposure": 0.067797,
+              "fdic_backstop": 0.067797
+            }
+          }
+        }
+      },
+      "screened_as_committed_reproduces_primary": true,
+      "note": "The three screened hours print USDC below $0.07 while the neighbouring hours trade within about 0.1 percent of par, so the raw variant keeps impossible prints and is shown only to document what the screen removes; par, interpolation and USDT's same-hour value are the plausible restorations."
+    },
+    "weekend_only_reference_set": {
+      "usdc_usdt_spread": {
+        "circle_quantified_exposure": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": -6.2523,
+          "abs_rank": 1,
+          "n_dates": 16,
+          "two_sided_rank_p": 0.0625,
+          "attainable_floor": 0.0625,
+          "dates_by_abs_change": [
+            {
+              "anchor_utc": "2023-03-11 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -6.2523
+            },
+            {
+              "anchor_utc": "2023-03-12 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.3626
+            },
+            {
+              "anchor_utc": "2023-02-26 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0461
+            },
+            {
+              "anchor_utc": "2023-03-18 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0403
+            },
+            {
+              "anchor_utc": "2023-04-01 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0308
+            },
+            {
+              "anchor_utc": "2023-03-25 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0227
+            },
+            {
+              "anchor_utc": "2023-03-19 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0215
+            },
+            {
+              "anchor_utc": "2023-04-09 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0206
+            },
+            {
+              "anchor_utc": "2023-04-08 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0191
+            },
+            {
+              "anchor_utc": "2023-03-26 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0171
+            },
+            {
+              "anchor_utc": "2023-02-18 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0163
+            },
+            {
+              "anchor_utc": "2023-03-05 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0136
+            },
+            {
+              "anchor_utc": "2023-04-15 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0065
+            },
+            {
+              "anchor_utc": "2023-03-04 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.006
+            },
+            {
+              "anchor_utc": "2023-04-02 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0034
+            },
+            {
+              "anchor_utc": "2023-02-25 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.002
+            }
+          ]
+        },
+        "fdic_backstop": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": 3.0088,
+          "abs_rank": 1,
+          "n_dates": 15,
+          "two_sided_rank_p": 0.06666666666666667,
+          "attainable_floor": 0.06666666666666667,
+          "dates_by_abs_change": [
+            {
+              "anchor_utc": "2023-03-12 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 3.0088
+            },
+            {
+              "anchor_utc": "2023-03-11 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 2.0676
+            },
+            {
+              "anchor_utc": "2023-02-25 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0571
+            },
+            {
+              "anchor_utc": "2023-02-26 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.054
+            },
+            {
+              "anchor_utc": "2023-03-04 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0399
+            },
+            {
+              "anchor_utc": "2023-04-09 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.038
+            },
+            {
+              "anchor_utc": "2023-03-19 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.029
+            },
+            {
+              "anchor_utc": "2023-03-05 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0258
+            },
+            {
+              "anchor_utc": "2023-03-26 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0245
+            },
+            {
+              "anchor_utc": "2023-02-19 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0239
+            },
+            {
+              "anchor_utc": "2023-04-02 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0213
+            },
+            {
+              "anchor_utc": "2023-03-25 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.019
+            },
+            {
+              "anchor_utc": "2023-04-08 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0083
+            },
+            {
+              "anchor_utc": "2023-04-01 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0054
+            },
+            {
+              "anchor_utc": "2023-03-18 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0034
+            }
+          ]
+        }
+      },
+      "usdc_only": {
+        "circle_quantified_exposure": {
+          "anchor_utc": "2023-03-11 03:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": -6.0089,
+          "abs_rank": 1,
+          "n_dates": 16,
+          "two_sided_rank_p": 0.0625,
+          "attainable_floor": 0.0625,
+          "dates_by_abs_change": [
+            {
+              "anchor_utc": "2023-03-11 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -6.0089
+            },
+            {
+              "anchor_utc": "2023-03-12 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.2728
+            },
+            {
+              "anchor_utc": "2023-02-26 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0482
+            },
+            {
+              "anchor_utc": "2023-03-26 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0282
+            },
+            {
+              "anchor_utc": "2023-03-25 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0256
+            },
+            {
+              "anchor_utc": "2023-04-15 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0246
+            },
+            {
+              "anchor_utc": "2023-04-08 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0222
+            },
+            {
+              "anchor_utc": "2023-03-19 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.021
+            },
+            {
+              "anchor_utc": "2023-04-02 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0209
+            },
+            {
+              "anchor_utc": "2023-04-01 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": -0.0209
+            },
+            {
+              "anchor_utc": "2023-04-09 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0127
+            },
+            {
+              "anchor_utc": "2023-03-18 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0114
+            },
+            {
+              "anchor_utc": "2023-03-05 03:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0095
+            },
+            {
+              "anchor_utc": "2023-02-25 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0075
+            },
+            {
+              "anchor_utc": "2023-03-04 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0041
+            },
+            {
+              "anchor_utc": "2023-02-18 03:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0021
+            }
+          ]
+        },
+        "fdic_backstop": {
+          "anchor_utc": "2023-03-12 22:00:00",
+          "window_hours_each_side": 6,
+          "effect_pp": 2.8777,
+          "abs_rank": 1,
+          "n_dates": 15,
+          "two_sided_rank_p": 0.06666666666666667,
+          "attainable_floor": 0.06666666666666667,
+          "dates_by_abs_change": [
+            {
+              "anchor_utc": "2023-03-12 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 2.8777
+            },
+            {
+              "anchor_utc": "2023-03-11 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 2.0002
+            },
+            {
+              "anchor_utc": "2023-04-09 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0718
+            },
+            {
+              "anchor_utc": "2023-02-26 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0613
+            },
+            {
+              "anchor_utc": "2023-02-25 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.046
+            },
+            {
+              "anchor_utc": "2023-02-19 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.025
+            },
+            {
+              "anchor_utc": "2023-03-05 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": -0.0225
+            },
+            {
+              "anchor_utc": "2023-03-25 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0133
+            },
+            {
+              "anchor_utc": "2023-03-18 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0115
+            },
+            {
+              "anchor_utc": "2023-04-08 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0104
+            },
+            {
+              "anchor_utc": "2023-03-04 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0072
+            },
+            {
+              "anchor_utc": "2023-03-26 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0069
+            },
+            {
+              "anchor_utc": "2023-03-19 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0036
+            },
+            {
+              "anchor_utc": "2023-04-01 22:00:00",
+              "weekday": "Saturday",
+              "change_pp": 0.0004
+            },
+            {
+              "anchor_utc": "2023-04-02 22:00:00",
+              "weekday": "Sunday",
+              "change_pp": 0.0001
+            }
+          ]
+        }
+      },
+      "rule": "candidate dates whose anchor hour falls on a Saturday or Sunday (UTC); the 60-day panel holds 17 weekend days, so a set cannot exceed 17 dates and its two-sided p cannot fall below 1/17"
+    },
+    "state_matched_reference_set": {
+      "rule": "candidate dates whose six-hour pre-window mean USDC-USDT spread is below -1.0 percentage point, a depeg state like the backstop's own pre window",
+      "fdic_backstop_pre_window_mean_pp": -4.5477,
+      "fdic_backstop": {
+        "anchor_utc": "2023-03-12 22:00:00",
+        "window_hours_each_side": 6,
+        "effect_pp": 3.0088,
+        "abs_rank": 1,
+        "n_dates": 2,
+        "two_sided_rank_p": 0.5,
+        "attainable_floor": 0.5,
+        "dates_by_abs_change": [
+          {
+            "anchor_utc": "2023-03-12 22:00:00",
+            "weekday": "Sunday",
+            "change_pp": 3.0088
+          },
+          {
+            "anchor_utc": "2023-03-11 22:00:00",
+            "weekday": "Saturday",
+            "change_pp": 2.0676
+          }
+        ]
+      },
+      "not_computed_for_disclosure": "the disclosure's pre window averaged -0.7862 percentage points, inside the ordinary range, so its state-matched set is the full same-hour set already reported"
+    }
+  }
+}

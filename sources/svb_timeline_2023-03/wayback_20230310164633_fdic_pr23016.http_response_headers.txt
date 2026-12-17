@@ -1,0 +1,48 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+server: nginx
+date: Tue, 27 Oct 2026 01:55:42 GMT
+content-type: text/html
+x-archive-orig-transfer-encoding: chunked
+x-archive-orig-connection: keep-alive
+x-archive-orig-date: Fri, 10 Mar 2023 16:46:23 GMT
+x-archive-orig-access-control-allow-origin: *
+x-archive-orig-cache-control: max-age=30
+content-encoding: gzip
+x-archive-orig-expires: Fri, 10 Mar 2023 16:46:53 GMT
+x-archive-orig-x-amz-version-id: yNjjuWvFV2IHu_bVnpcuVKatkCR98div
+x-archive-orig-x-ua-compatible: IE=Edge,chrome=1
+x-archive-orig-x-vcap-request-id: 5b96f526-78a4-4912-56b7-1f898c1dabba
+x-archive-orig-x-frame-options: DENY
+x-archive-orig-strict-transport-security: max-age=31536000
+x-archive-orig-x-content-type-options: nosniff
+x-archive-orig-x-xss-protection: 1; mode=block
+x-archive-orig-vary: Accept-Encoding
+x-archive-orig-x-cache: Hit from cloudfront
+x-archive-orig-via: 1.1 41a22a47e185e82ca2d2e0862b90fc66.cloudfront.net (CloudFront)
+x-archive-orig-x-amz-cf-pop: SFO5-P1
+x-archive-orig-x-amz-cf-id: Bo1Y4ekKmwD2Nam2FXZEFh2a8a1XWkN7jLOe-ImiTI5LU29eQeUtSg==
+x-archive-orig-age: 10
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Fri, 10 Mar 2023 16:46:33 GMT
+link: <https://www.fdic.gov/news/press-releases/2023/pr23016.html>; rel="original", <https://web.archive.org/web/timemap/link/https://www.fdic.gov/news/press-releases/2023/pr23016.html>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/https://www.fdic.gov/news/press-releases/2023/pr23016.html>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: spn2-20230310172221/spn2-20230310163616-wwwb-spn22.us.archive.org-8004.warc.gz
+server-timing: captures_list;dur=0.389580, exclusion.robots;dur=0.040894, exclusion.robots.policy;dur=0.032855, esindex;dur=0.007866, cdx.remote;dur=7.375584, LoadShardBlock;dur=82.964934, PetaboxLoader3.datanode;dur=106.192727, PetaboxLoader3.resolve;dur=301.863615, load_resource;dur=407.374996
+x-app-server: wwwb-app220-dc8
+x-ts: 200
+x-tr: 545
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
+cache-control: private
+x-location: All
+x-as: 7738
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: V tal
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0

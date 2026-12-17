@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:48:19Z
+url: https://www.sec.gov/Archives/edgar/data/1312109/000131210923000058/ex991sipressrelease3x8x23.htm
+http_status: 200
+content_type: text/html
+bytes: 9045
+sha256: ee109b7c1d67dc4fd041dbdc226201f23101b209369fc05595b586df39dfd9a8
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

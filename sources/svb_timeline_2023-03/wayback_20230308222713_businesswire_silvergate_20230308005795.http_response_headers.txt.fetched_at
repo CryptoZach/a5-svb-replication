@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T02:05:46Z
+url: https://web.archive.org/web/20230308222713id_/https://www.businesswire.com/news/home/20230308005795/en/
+http_status: 200
+content_type: text/plain (HTTP response headers of the capture request; Set-Cookie lines removed)
+bytes: 2442
+sha256: fbf8f262a9e5b3dddcbbe81781a5262a1344e767610ed3db9095fe724fe00956
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

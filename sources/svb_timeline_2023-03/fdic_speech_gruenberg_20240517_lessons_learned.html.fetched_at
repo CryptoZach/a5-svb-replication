@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:47:09Z
+url: https://www.fdic.gov/news/speeches/2024/lessons-learned-us-regional-bank-failures-2023
+http_status: 200
+content_type: text/html; charset=UTF-8
+bytes: 84966
+sha256: 0aeb2f8451e8a611346557cd6ef1031bdc7f1ad46b6bfcc017bd955123292927
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

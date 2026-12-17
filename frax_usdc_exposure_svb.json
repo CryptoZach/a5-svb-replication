@@ -1,0 +1,1766 @@
+{
+ "question": "FRAX's USDC-backed share of FRAX liabilities on DAI's basis (USDC the protocol holds over all tokens issued, at the last block before the hour of SVB's March 8, 2023 announcement)",
+ "same_basis_share": null,
+ "same_basis_share_readable": false,
+ "why_not_readable": [
+  "47.3% of the collateral FRAX counted (globalCollateralValue $1,077.53M) is FRAX held by the protocol's own AMOs, counted at the collateral ratio: it is FRAX, not USDC",
+  "of the remaining $568.20M, 94.4% is records rather than balances Ethereum state can show: a bot-stored tracker figure and USDC sent to other chains, recorded at principal",
+  "so the USDC share on DAI's basis lies between the readable lower bound and the upper bound below, and no read at the pin narrows it to a value"
+ ],
+ "pin": "pre_announcement",
+ "pin_bound_exclusive_utc": "2023-03-08T21:00:00Z",
+ "block": 16786062,
+ "collateral_ratio_at_pin": 0.92,
+ "shares_of_supply_at_pin": {
+  "collateral_ratio": 0.92,
+  "counted_collateral_over_supply": 1.031275,
+  "usdc_readable_on_ethereum": 0.016502,
+  "usdc_readable_incl_three_pool_value": 0.030195,
+  "upper_bound_if_every_record_is_usdc": 0.543789
+ },
+ "endpoints": [
+  "https://eth.drpc.org",
+  "https://rpc.mevblocker.io"
+ ],
+ "endpoints_agree_every_call": true,
+ "calls_compared": 600,
+ "disagreements": [],
+ "checks_passed": true,
+ "checks": [
+  {
+   "check": "FRAX symbol is FRAX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "USDC symbol is USDC with 6 decimals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "3pool coins(1) is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "3CRV is the 3pool's LP: pool balances over 3CRV supply equal the virtual price",
+   "ok": true,
+   "detail": "1.0239937472719207 vs 1.0239934980588523"
+  },
+  {
+   "check": "FRAX3CRV-f symbol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cUSDC underlying() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "aUSDC UNDERLYING_ASSET_ADDRESS() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x49ee75278820f409ecd67063d8d717b38d66bd71) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x96665d63c1b53f8335e3c9287ee255f306c93c45) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x2fe065e6ffef9ac95ab39e5042744d695f560729) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d legacy pool: USDC less unclaimed, at its price, equals collatDollarBalance (its collateral is USDC)",
+   "ok": true,
+   "detail": "500045661000000000000 vs 500045661000000000000"
+  },
+  {
+   "check": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "500.05 vs 500.045661"
+  },
+  {
+   "check": "0x49ee75278820f409ecd67063d8d717b38d66bd71 Curve AMO: USDC subtotal plus FRAX at the ratio equals collatDollarBalance",
+   "ok": true,
+   "detail": "385665290229951931943361269 vs 385665290229951000000000000"
+  },
+  {
+   "check": "0x49ee75278820f409ecd67063d8d717b38d66bd71 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "385665290.23 vs 385665290.229951"
+  },
+  {
+   "check": "0x96665d63c1b53f8335e3c9287ee255f306c93c45 FRAX-holding AMO: FRAX at the ratio is all but dust of collatDollarBalance",
+   "ok": true,
+   "detail": "residual 0.0"
+  },
+  {
+   "check": "0x96665d63c1b53f8335e3c9287ee255f306c93c45 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "16158130.78 vs 16158130.777513506"
+  },
+  {
+   "check": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6 FRAX-holding AMO: FRAX at the ratio is all but dust of collatDollarBalance",
+   "ok": true,
+   "detail": "residual 0.033138246918181534"
+  },
+  {
+   "check": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "11186812.0 vs 11186811.996158937"
+  },
+  {
+   "check": "0x2fe065e6ffef9ac95ab39e5042744d695f560729 FraxPoolV3 per-collateral values sum to collatDollarBalance",
+   "ok": true,
+   "detail": "10495261172927999999991725 vs 10495261172927999999991725"
+  },
+  {
+   "check": "0x2fe065e6ffef9ac95ab39e5042744d695f560729 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "10495261.17 vs 10495261.172928"
+  },
+  {
+   "check": "AMO minter collateral_token() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "AMO 0x66635dc1edeff19e839f152a67278151aa6e1b61: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2023517.4058802421, other -3.355443200000002e-09"
+  },
+  {
+   "check": "AMO 0x6e1a844afff1aa2a8ba3127db83088e196187110: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 17330195.683735184, other 4775193.991240969"
+  },
+  {
+   "check": "Bridger 0x6e1a844afff1aa2a8ba3127db83088e196187110: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "4775193991241000000000000 vs 4.775193991240969e+24"
+  },
+  {
+   "check": "AMO 0x8575ffe80b94fe58c8e0c735e11658a760109f53: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 4643560.851900104, other 27623649.471627004"
+  },
+  {
+   "check": "Bridger 0x8575ffe80b94fe58c8e0c735e11658a760109f53: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "27623649471627000000000000 vs 2.7623649471627004e+25"
+  },
+  {
+   "check": "AMO 0xba5478a712b5ea898af03206ab4c7e0608c3e69d: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 8827172.078052377, other 0.0"
+  },
+  {
+   "check": "Bridger 0xba5478a712b5ea898af03206ab4c7e0608c3e69d: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 251830.44977480956, other -4.1943040000000025e-10"
+  },
+  {
+   "check": "Bridger 0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs -419430400.00000024"
+  },
+  {
+   "check": "AMO 0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 14001000.000000006, other 249.99999999584514"
+  },
+  {
+   "check": "Bridger 0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "250000000000000000000 vs 2.4999999999584515e+20"
+  },
+  {
+   "check": "AMO 0xf3a21b5d9e11eeca3a50beb654276987164abc8d: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 750.0000000000003, other 500.0000000000003"
+  },
+  {
+   "check": "Bridger 0xf3a21b5d9e11eeca3a50beb654276987164abc8d: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "500000000000000000000 vs 5.0000000000000026e+20"
+  },
+  {
+   "check": "AMO 0x4572b68296a23b4c66696fad177c50cbc35c532f: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 0.0"
+  },
+  {
+   "check": "Bridger 0x4572b68296a23b4c66696fad177c50cbc35c532f: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xec8672dd770d59fad9a811591a5edd40e8f6a413: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 500985192.9999998"
+  },
+  {
+   "check": "AMO 0x977eadb6fa9b8e1a2a950ccde1a75a7b527a8cbb: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 1.0000000000000004, other 0.0"
+  },
+  {
+   "check": "AMO 0xc91bb4b0696e3b48c0c501b4ce8e7244fc363a79: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 5202779.430252526, other 16565.43851408818"
+  },
+  {
+   "check": "AMO 0x4828d4496ff8da2f5c1e7217dc282b5c69b83263: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 4000501.000000002, other 3243141.0324130002"
+  },
+  {
+   "check": "Bridger 0x4828d4496ff8da2f5c1e7217dc282b5c69b83263: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "3243141032413000000000000 vs 3.2431410324130003e+24"
+  },
+  {
+   "check": "AMO 0x7f35dc487a5422d6946aad733c6018f163084ed0: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2999174.7067762786, other 500.00000000511204"
+  },
+  {
+   "check": "Bridger 0x7f35dc487a5422d6946aad733c6018f163084ed0: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "500000000000000000000 vs 5.000000000051121e+20"
+  },
+  {
+   "check": "AMO 0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 1002.5000000000006"
+  },
+  {
+   "check": "Bridger 0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "1002500000000000000000 vs 1.0025000000000005e+21"
+  },
+  {
+   "check": "AMO 0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 10052.590726466327, other 0.0"
+  },
+  {
+   "check": "Bridger 0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 1050.0000000000005, other 1050.0000000000005"
+  },
+  {
+   "check": "Bridger 0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "1050000000000000000000 vs 1.0500000000000005e+21"
+  },
+  {
+   "check": "AMO 0x629c473e0e698fd101496e5fbda4bcb58da78dc4: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2900000.0000000014, other 0.0"
+  },
+  {
+   "check": "AMO 0x0ed8fa7fc63a8eb5487e7f87caf1ab3914ea4eca: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 51383305.01927666, other 0.0"
+  },
+  {
+   "check": "AMO 0xfc71e457dea9bd129c05cf2036b11568b15e2217: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 0.0"
+  },
+  {
+   "check": "AMO 0xf6e697e95d4008f81044337a749ecf4d15c30ea6: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 14010235.55145405, other 0.0"
+  },
+  {
+   "check": "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "654025226.69 vs 654025226.6851093"
+  },
+  {
+   "check": "pre_announcement: pools' collatDollarBalance sum to globalCollateralValue",
+   "ok": true,
+   "detail": "1077531220.92 vs 1077531220.9073217"
+  },
+  {
+   "check": "pre_announcement: every multisig-linked AMO names the same multisig",
+   "ok": true,
+   "detail": "['0xb1748c79709f4ba2dd82834b8c82d4a505003f27']"
+  },
+  {
+   "check": "FRAX symbol is FRAX",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "USDC symbol is USDC with 6 decimals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "3pool coins(1) is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "3CRV is the 3pool's LP: pool balances over 3CRV supply equal the virtual price",
+   "ok": true,
+   "detail": "1.0240450628815376 vs 1.0240299458484545"
+  },
+  {
+   "check": "FRAX3CRV-f symbol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "cUSDC underlying() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "aUSDC UNDERLYING_ASSET_ADDRESS() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x49ee75278820f409ecd67063d8d717b38d66bd71) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x96665d63c1b53f8335e3c9287ee255f306c93c45) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0x2fe065e6ffef9ac95ab39e5042744d695f560729) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "frax_pools(0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241) is true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d legacy pool: USDC less unclaimed, at its price, equals collatDollarBalance (its collateral is USDC)",
+   "ok": true,
+   "detail": "500045661000000000000 vs 500045661000000000000"
+  },
+  {
+   "check": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "500.05 vs 500.045661"
+  },
+  {
+   "check": "0x49ee75278820f409ecd67063d8d717b38d66bd71 Curve AMO: USDC subtotal plus FRAX at the ratio equals collatDollarBalance",
+   "ok": true,
+   "detail": "385729035025322321523016598 vs 385729035025322000000000000"
+  },
+  {
+   "check": "0x49ee75278820f409ecd67063d8d717b38d66bd71 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "385729035.02000004 vs 385729035.025322"
+  },
+  {
+   "check": "0x96665d63c1b53f8335e3c9287ee255f306c93c45 FRAX-holding AMO: FRAX at the ratio is all but dust of collatDollarBalance",
+   "ok": true,
+   "detail": "residual 0.0"
+  },
+  {
+   "check": "0x96665d63c1b53f8335e3c9287ee255f306c93c45 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "16158265.15 vs 16158265.153595686"
+  },
+  {
+   "check": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6 FRAX-holding AMO: FRAX at the ratio is all but dust of collatDollarBalance",
+   "ok": true,
+   "detail": "residual 0.033138246918181534"
+  },
+  {
+   "check": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "11186812.0 vs 11186811.996158937"
+  },
+  {
+   "check": "0x2fe065e6ffef9ac95ab39e5042744d695f560729 FraxPoolV3 per-collateral values sum to collatDollarBalance",
+   "ok": true,
+   "detail": "10495261172927999999991725 vs 10495261172927999999991725"
+  },
+  {
+   "check": "0x2fe065e6ffef9ac95ab39e5042744d695f560729 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "10495261.17 vs 10495261.172928"
+  },
+  {
+   "check": "AMO minter collateral_token() is USDC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "AMO 0x66635dc1edeff19e839f152a67278151aa6e1b61: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2023818.1818641785, other 0.0"
+  },
+  {
+   "check": "AMO 0x6e1a844afff1aa2a8ba3127db83088e196187110: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 17330195.683735184, other 4775193.991240969"
+  },
+  {
+   "check": "Bridger 0x6e1a844afff1aa2a8ba3127db83088e196187110: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "4775193991241000000000000 vs 4.775193991240969e+24"
+  },
+  {
+   "check": "AMO 0x8575ffe80b94fe58c8e0c735e11658a760109f53: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 4643560.851900104, other 27623649.471627004"
+  },
+  {
+   "check": "Bridger 0x8575ffe80b94fe58c8e0c735e11658a760109f53: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "27623649471627000000000000 vs 2.7623649471627004e+25"
+  },
+  {
+   "check": "AMO 0xba5478a712b5ea898af03206ab4c7e0608c3e69d: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 8827172.078052377, other 0.0"
+  },
+  {
+   "check": "Bridger 0xba5478a712b5ea898af03206ab4c7e0608c3e69d: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 251830.44977480956, other -4.1943040000000025e-10"
+  },
+  {
+   "check": "Bridger 0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs -419430400.00000024"
+  },
+  {
+   "check": "AMO 0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 14001000.000000006, other 249.99999999584514"
+  },
+  {
+   "check": "Bridger 0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "250000000000000000000 vs 2.4999999999584515e+20"
+  },
+  {
+   "check": "AMO 0xf3a21b5d9e11eeca3a50beb654276987164abc8d: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 750.0000000000003, other 500.0000000000003"
+  },
+  {
+   "check": "Bridger 0xf3a21b5d9e11eeca3a50beb654276987164abc8d: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "500000000000000000000 vs 5.0000000000000026e+20"
+  },
+  {
+   "check": "AMO 0x4572b68296a23b4c66696fad177c50cbc35c532f: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 0.0"
+  },
+  {
+   "check": "Bridger 0x4572b68296a23b4c66696fad177c50cbc35c532f: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xec8672dd770d59fad9a811591a5edd40e8f6a413: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 500985192.9999998"
+  },
+  {
+   "check": "AMO 0x977eadb6fa9b8e1a2a950ccde1a75a7b527a8cbb: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 1.0000000000000004, other 0.0"
+  },
+  {
+   "check": "AMO 0xc91bb4b0696e3b48c0c501b4ce8e7244fc363a79: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 5202779.430252526, other 16663.458575263212"
+  },
+  {
+   "check": "AMO 0x4828d4496ff8da2f5c1e7217dc282b5c69b83263: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 4000501.000000002, other 3243141.0324130002"
+  },
+  {
+   "check": "Bridger 0x4828d4496ff8da2f5c1e7217dc282b5c69b83263: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "3243141032413000000000000 vs 3.2431410324130003e+24"
+  },
+  {
+   "check": "AMO 0x7f35dc487a5422d6946aad733c6018f163084ed0: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2999174.7067762786, other 500.00000000511204"
+  },
+  {
+   "check": "Bridger 0x7f35dc487a5422d6946aad733c6018f163084ed0: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "500000000000000000000 vs 5.000000000051121e+20"
+  },
+  {
+   "check": "AMO 0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 1002.5000000000006"
+  },
+  {
+   "check": "Bridger 0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "1002500000000000000000 vs 1.0025000000000005e+21"
+  },
+  {
+   "check": "AMO 0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 10052.590726466327, other 0.0"
+  },
+  {
+   "check": "Bridger 0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "0 vs 0.0"
+  },
+  {
+   "check": "AMO 0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 1050.0000000000005, other 1050.0000000000005"
+  },
+  {
+   "check": "Bridger 0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85: its recorded collateral (showAllocations()[8]) equals its non-FRAX part by identity",
+   "ok": true,
+   "detail": "1050000000000000000000 vs 1.0500000000000005e+21"
+  },
+  {
+   "check": "AMO 0x629c473e0e698fd101496e5fbda4bcb58da78dc4: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 2900000.0000000014, other 0.0"
+  },
+  {
+   "check": "AMO 0x0ed8fa7fc63a8eb5487e7f87caf1ab3914ea4eca: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 51391660.43532195, other 0.0"
+  },
+  {
+   "check": "AMO 0xfc71e457dea9bd129c05cf2036b11568b15e2217: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 0.0, other 0.0"
+  },
+  {
+   "check": "AMO 0xf6e697e95d4008f81044337a749ecf4d15c30ea6: identity gives non-negative FRAX and non-FRAX parts",
+   "ok": true,
+   "detail": "FRAX 14011233.985202938, other -2.6843545600000016e-08"
+  },
+  {
+   "check": "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241 split sums to collatDollarBalance",
+   "ok": true,
+   "detail": "654025226.69 vs 654025226.6851093"
+  },
+  {
+   "check": "pre_onset: pools' collatDollarBalance sum to globalCollateralValue",
+   "ok": true,
+   "detail": "1077595100.0900002 vs 1077595100.078775"
+  },
+  {
+   "check": "pre_onset: every multisig-linked AMO names the same multisig",
+   "ok": true,
+   "detail": "['0xb1748c79709f4ba2dd82834b8c82d4a505003f27']"
+  },
+  {
+   "check": "FRAX pin block equals the DAI reader's pin block",
+   "ok": true,
+   "detail": "16786062 vs 16786062"
+  }
+ ],
+ "selectors": {
+  "UNDERLYING_ASSET_ADDRESS()": "0xb16a19de",
+  "allAMOAddresses()": "0xe05261ec",
+  "allCollaterals()": "0x81f17467",
+  "balanceOf(address)": "0x70a08231",
+  "balances(uint256)": "0x4903b0d1",
+  "bot_address()": "0xdbea953d",
+  "coins(uint256)": "0xc6610657",
+  "collatDollarBalance()": "0x17284c94",
+  "collatDollarBalanceStored()": "0x6325890d",
+  "collat_borrowed_balances(address)": "0x0cf2cb55",
+  "collat_borrowed_sum()": "0x526b1dfb",
+  "collateral_prices(uint256)": "0xdd7def73",
+  "collateral_token()": "0x2621db2f",
+  "correction_offsets_amos(address,uint256)": "0x10b5ed65",
+  "decimals()": "0x313ce567",
+  "dollarBalances()": "0xa4c3e73c",
+  "exchangeRateStored()": "0x182df0f5",
+  "fraxDollarBalanceStored()": "0x90074a51",
+  "frax_mint_balances(address)": "0x504ab912",
+  "frax_mint_sum()": "0x3f10ecbe",
+  "frax_pools(address)": "0x55189488",
+  "frax_pools_array(uint256)": "0x0f9d2001",
+  "freeCollatBalance(uint256)": "0x308e3157",
+  "getCollateralPrice()": "0xf7683bbc",
+  "get_virtual_price()": "0xbb7b8b80",
+  "globalCollateralValue()": "0xd2d97b06",
+  "global_collateral_ratio()": "0x2eb9771b",
+  "last_timestamp()": "0x4d23bfa0",
+  "missing_decimals(uint256)": "0x6283d27e",
+  "msig_address()": "0x0eb9a7d6",
+  "name()": "0x06fdde03",
+  "numPositions()": "0x5e71823b",
+  "showAllocations()": "0x7e34026e",
+  "symbol()": "0x95d89b41",
+  "totalSupply()": "0x18160ddd",
+  "unclaimedPoolCollateral()": "0x7b0461e9",
+  "underlying()": "0x6f307dc3"
+ },
+ "addresses": {
+  "FRAX": "0x853d955aCEf822Db058eb8505911ED77F175b99e",
+  "USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "Curve_3pool": "0xbEbc44782C7dB0a1A60Cb6fe97d0b483032FF1C7",
+  "3CRV": "0x6c3F90f043a72FA612cbac8115EE7e52BDe6E490",
+  "FRAX3CRV_f": "0xd632f22692FaC7611d2AA1C0D552930D43CAEd3B",
+  "aUSDC_v2": "0xBcca60bB61934080951369a648Fb03DF4F96263C",
+  "cUSDC": "0x39AA39c021dfbaE8faC545936693aC917d5E7563"
+ },
+ "pins": {
+  "pre_announcement": {
+   "bound_exclusive_utc": "2023-03-08T21:00:00Z",
+   "block": 16786062,
+   "block_time_utc": "2023-03-08T20:59:59Z",
+   "frax_total_supply": 1044853133.26,
+   "global_collateral_ratio": 0.92,
+   "global_collateral_value_usd": 1077531220.91,
+   "pools_array_length": 25,
+   "live_pools": [
+    "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d",
+    "0x49ee75278820f409ecd67063d8d717b38d66bd71",
+    "0x96665d63c1b53f8335e3c9287ee255f306c93c45",
+    "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6",
+    "0x2fe065e6ffef9ac95ab39e5042744d695f560729",
+    "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241"
+   ],
+   "split_of_counted_collateral_usd": {
+    "usdc_on_ethereum": 10495661.52,
+    "residual": 16530.72,
+    "frax_counted_at_ratio": 509335026.7,
+    "three_pool_valued_as_usdc": 21053521.98,
+    "stored_tracker_value": 500985193.0,
+    "usdc_bridged_recorded": 35645287.0
+   },
+   "split_share_of_counted_collateral": {
+    "usdc_on_ethereum": 0.0097,
+    "residual": 0.0,
+    "frax_counted_at_ratio": 0.4727,
+    "three_pool_valued_as_usdc": 0.0195,
+    "stored_tracker_value": 0.4649,
+    "usdc_bridged_recorded": 0.0331
+   },
+   "non_frax_counted_collateral_usd": 568196194.21,
+   "records_not_balances_share_of_non_frax": 0.9444,
+   "shares_of_supply": {
+    "collateral_ratio": 0.92,
+    "counted_collateral_over_supply": 1.031275,
+    "usdc_readable_on_ethereum": 0.016502,
+    "usdc_readable_incl_three_pool_value": 0.030195,
+    "upper_bound_if_every_record_is_usdc": 0.543789
+   },
+   "comptroller_multisig_holdings": {
+    "address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+    "usdc": 67987.029897,
+    "ausdc_v2": 1008594.683364,
+    "cusdc_as_usdc": 1007333.91,
+    "frax": 3231369.2110923273,
+    "usdc_type_total": 2083915.62
+   },
+   "pools": [
+    {
+     "address": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d",
+     "collatDollarBalance_usd": 500.05,
+     "usdc_held": 500.926472,
+     "type": "legacy FraxPool (single collateral)",
+     "split": {
+      "usdc_on_ethereum": 500.05,
+      "residual": -0.0
+     }
+    },
+    {
+     "address": "0x49ee75278820f409ecd67063d8d717b38d66bd71",
+     "collatDollarBalance_usd": 385665290.23,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "100000000000000000000",
+      "396317039400711882547131815",
+      "396317139400711882547131815",
+      "0",
+      "21053521981297",
+      "21053521981297",
+      "385665290229951",
+      "416613973783447123114322867",
+      "468344812074870291064080416",
+      "20560210607985203342161038",
+      "416613973783447123114322867"
+     ],
+     "type": "Curve FRAX3CRV AMO (its LP is in the FRAX/3CRV metapool)",
+     "frax_held": 396317139.4007119,
+     "three_pool_lp_claim": 20560210.607985202,
+     "three_pool_virtual_price": 1.0239934980588523,
+     "three_pool_usdc_share": 0.320425,
+     "usdc_look_through": 6746071.89,
+     "free_usdc": 0.0,
+     "split": {
+      "frax_counted_at_ratio": 364611768.25,
+      "three_pool_valued_as_usdc": 21053521.98,
+      "residual": -0.0
+     }
+    },
+    {
+     "address": "0x96665d63c1b53f8335e3c9287ee255f306c93c45",
+     "collatDollarBalance_usd": 16158130.78,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "24500000000000000000000",
+      "17538685627732072334308958",
+      "17563185627732072334308958"
+     ],
+     "type": "pool-level AMO holding FRAX",
+     "frax_held": 17563185.627732072,
+     "split": {
+      "frax_counted_at_ratio": 16158130.78,
+      "residual": -0.0
+     }
+    },
+    {
+     "address": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6",
+     "collatDollarBalance_usd": 11186812.0,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "12446782",
+      "414228086477269168",
+      "12159577806446576919776344",
+      "12159578220674663409492294"
+     ],
+     "type": "pool-level AMO holding FRAX (Uniswap v3 positions)",
+     "frax_held": 12159578.220674664,
+     "split": {
+      "frax_counted_at_ratio": 11186811.96,
+      "residual": 0.04
+     }
+    },
+    {
+     "address": "0x2fe065e6ffef9ac95ab39e5042744d695f560729",
+     "collatDollarBalance_usd": 10495261.17,
+     "usdc_held": 10495161.472928,
+     "type": "FraxPoolV3 (mint and redeem; several collateral types)",
+     "collaterals": [
+      {
+       "collateral": "0x5f98805a4e8be255a32880fdec7f6728c6568ba0",
+       "symbol": "LUSD",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x57ab1ec28d129707052df4df418d58a2d46d5f51",
+       "symbol": "sUSD",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x1456688345527be1f37e9e627da0837d6f08c925",
+       "symbol": "USDP",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x6b175474e89094c44da98b954eedeac495271d0f",
+       "symbol": "DAI",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x956f47f50a910163d8bf957cf5846d573e7f87ca",
+       "symbol": "FEI",
+       "free_balance": 99.69999999999999,
+       "price": 1.0,
+       "value_usd": 99.7
+      },
+      {
+       "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "symbol": "USDC",
+       "free_balance": 10495161.472928,
+       "price": 1.0,
+       "value_usd": 10495161.47
+      }
+     ],
+     "split": {
+      "usdc_on_ethereum": 10495161.47,
+      "residual": 99.7
+     }
+    },
+    {
+     "address": "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241",
+     "collatDollarBalance_usd": 654025226.69,
+     "usdc_held": 0.0,
+     "type": "FraxAMOMinter",
+     "collateral_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "amo_count_live": 20,
+     "collatDollarBalanceStored_usd": 654025226.69,
+     "fraxDollarBalanceStored_usd": 664232025.05,
+     "collat_borrowed_sum_usdc": 341357092.627661,
+     "frax_mint_sum": 517489758.40676916,
+     "amos": [
+      {
+       "address": "0x66635dc1edeff19e839f152a67278151aa6e1b61",
+       "name": null,
+       "frax_value_usd": 2023517.41,
+       "collateral_value_usd": 1861636.01,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 1720612.0413698598,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 2023517.41,
+       "non_frax_by_identity_usd": -0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0x6e1a844afff1aa2a8ba3127db83088e196187110",
+       "name": "FRAX Polygon MaticBridge Liquidity Bridger",
+       "frax_value_usd": 22105389.67,
+       "collateral_value_usd": 20718974.02,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 4775193.991241,
+       "frax_minted": 17327645.683735177,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 17330195.68,
+       "non_frax_by_identity_usd": 4775193.99,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 4775193.991241
+      },
+      {
+       "address": "0x8575ffe80b94fe58c8e0c735e11658a760109f53",
+       "name": "FRAX Fantom AnySwap Liquidity Bridger",
+       "frax_value_usd": 32267210.32,
+       "collateral_value_usd": 31895725.46,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 27623631.971627,
+       "frax_minted": 4641055.851900103,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 4643560.85,
+       "non_frax_by_identity_usd": 27623649.47,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 27623649.471627
+      },
+      {
+       "address": "0xba5478a712b5ea898af03206ab4c7e0608c3e69d",
+       "name": "FRAX Avalanche AnySwap Liquidity Bridger",
+       "frax_value_usd": 8827172.08,
+       "collateral_value_usd": 8120998.31,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 1000.0,
+       "frax_minted": 9324367.078052374,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 8827172.08,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375",
+       "name": "FRAX Arbitrum AnySwap Liquidity Bridger",
+       "frax_value_usd": 251830.45,
+       "collateral_value_usd": 231684.01,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 5495830.199774809,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 251830.45,
+       "non_frax_by_identity_usd": -0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac",
+       "name": "FRAX Moonriver AnySwap Liquidity Bridger",
+       "frax_value_usd": 14001250.0,
+       "collateral_value_usd": 12881170.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 12000000.0,
+       "usdc_held": 50.0,
+       "frax_held_by_identity": 14001000.0,
+       "non_frax_by_identity_usd": 250.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 250.0
+      },
+      {
+       "address": "0xf3a21b5d9e11eeca3a50beb654276987164abc8d",
+       "name": "FRAX Solana Wormhole V2 Liquidity Bridger",
+       "frax_value_usd": 1250.0,
+       "collateral_value_usd": 1190.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 431.0,
+       "frax_held_by_identity": 750.0,
+       "non_frax_by_identity_usd": 500.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 500.0
+      },
+      {
+       "address": "0x4572b68296a23b4c66696fad177c50cbc35c532f",
+       "name": "FRAX BSC AnySwap Liquidity Bridger",
+       "frax_value_usd": 0.0,
+       "collateral_value_usd": 0.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 3019539.2388174282,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xec8672dd770d59fad9a811591a5edd40e8f6a413",
+       "name": null,
+       "frax_value_usd": 500985193.0,
+       "collateral_value_usd": 500985193.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 500985193.0,
+       "kind": "stored tracker (bot-set dollarBalances)",
+       "bot_address": "0xbb437059584e30598b3af0154472e47e6e2a45b9",
+       "last_timestamp_utc": "2022-08-27T14:45:17Z",
+       "stored_values_usd": [
+        500985193.0,
+        500985193.0
+       ],
+       "age_at_block_days": 193.3
+      },
+      {
+       "address": "0x977eadb6fa9b8e1a2a950ccde1a75a7b527a8cbb",
+       "name": null,
+       "frax_value_usd": 1.0,
+       "collateral_value_usd": 0.92,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 305686227.742877,
+       "frax_minted": 365900390.69800645,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 1.0,
+       "non_frax_by_identity_usd": 0.0,
+       "msig_address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+       "kind": "Msig AMO (lends FRAX and USDC to a multisig; its own dollarBalances() carry ~0)",
+       "frax_lent_to_msig": 361900390.69800645,
+       "usdc_lent_to_msig": 305686227.742877
+      },
+      {
+       "address": "0xc91bb4b0696e3b48c0c501b4ce8e7244fc363a79",
+       "name": null,
+       "frax_value_usd": 5219344.87,
+       "collateral_value_usd": 4803122.51,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 2600000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 5202779.43,
+       "non_frax_by_identity_usd": 16565.44,
+       "kind": "AMO with non-FRAX holdings"
+      },
+      {
+       "address": "0x4828d4496ff8da2f5c1e7217dc282b5c69b83263",
+       "name": "FRAX Boba BobaGateway Liquidity Bridger",
+       "frax_value_usd": 7243642.03,
+       "collateral_value_usd": 6923601.95,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 3242640.032413,
+       "frax_minted": 9250000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 4000501.0,
+       "non_frax_by_identity_usd": 3243141.03,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 3243141.032413
+      },
+      {
+       "address": "0x7f35dc487a5422d6946aad733c6018f163084ed0",
+       "name": "FRAX Optimism Celer Liquidity Bridger",
+       "frax_value_usd": 2999674.71,
+       "collateral_value_usd": 2759740.73,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 1999074.7067762767,
+       "usdc_held": 400.0,
+       "frax_held_by_identity": 2999174.71,
+       "non_frax_by_identity_usd": 500.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 500.0
+      },
+      {
+       "address": "0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219",
+       "name": "FRAX Moonbeam Nomad Liquidity Bridger",
+       "frax_value_usd": 1002.5,
+       "collateral_value_usd": 1002.5,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": -2064124.0376010006,
+       "usdc_held": 902.5,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 1002.5,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 1002.5
+      },
+      {
+       "address": "0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27",
+       "name": "FRAX Harmony Celer Liquidity Bridger",
+       "frax_value_usd": 10052.59,
+       "collateral_value_usd": 9248.38,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 10052.59,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85",
+       "name": "FRAX Aurora Rainbow Liquidity Bridger",
+       "frax_value_usd": 2100.0,
+       "collateral_value_usd": 2016.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 750.0,
+       "frax_held_by_identity": 1050.0,
+       "non_frax_by_identity_usd": 1050.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 1050.0
+      },
+      {
+       "address": "0x629c473e0e698fd101496e5fbda4bcb58da78dc4",
+       "name": null,
+       "frax_value_usd": 2900000.0,
+       "collateral_value_usd": 2668000.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 5000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 2900000.0,
+       "non_frax_by_identity_usd": 0.0,
+       "msig_address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+       "kind": "AMO linked to a multisig, holding FRAX",
+       "frax_held": 2900000.0
+      },
+      {
+       "address": "0x0ed8fa7fc63a8eb5487e7f87caf1ab3914ea4eca",
+       "name": null,
+       "frax_value_usd": 51383305.02,
+       "collateral_value_usd": 47272640.62,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 51000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 51383305.02,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0xfc71e457dea9bd129c05cf2036b11568b15e2217",
+       "name": null,
+       "frax_value_usd": 0.0,
+       "collateral_value_usd": 0.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0xf6e697e95d4008f81044337a749ecf4d15c30ea6",
+       "name": "FraxlendAMOV3",
+       "frax_value_usd": 14010235.55,
+       "collateral_value_usd": 12889416.71,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 14000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 14010235.55,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      }
+     ],
+     "live_sum_of_amo_collateral_usd": 654025361.14,
+     "stored_minus_live_usd": -134.46,
+     "split": {
+      "frax_counted_at_ratio": 117378315.71,
+      "stored_tracker_value": 500985193.0,
+      "usdc_bridged_recorded": 35645287.0,
+      "residual": 16430.98
+     }
+    }
+   ]
+  },
+  "pre_onset": {
+   "bound_exclusive_utc": "2023-03-10T21:00:00Z",
+   "block": 16800254,
+   "block_time_utc": "2023-03-10T20:59:59Z",
+   "frax_total_supply": 1044853133.26,
+   "global_collateral_ratio": 0.92,
+   "global_collateral_value_usd": 1077595100.08,
+   "pools_array_length": 25,
+   "live_pools": [
+    "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d",
+    "0x49ee75278820f409ecd67063d8d717b38d66bd71",
+    "0x96665d63c1b53f8335e3c9287ee255f306c93c45",
+    "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6",
+    "0x2fe065e6ffef9ac95ab39e5042744d695f560729",
+    "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241"
+   ],
+   "split_of_counted_collateral_usd": {
+    "usdc_on_ethereum": 10495661.52,
+    "residual": 7648.47,
+    "frax_counted_at_ratio": 509411021.79,
+    "three_pool_valued_as_usdc": 21050288.3,
+    "stored_tracker_value": 500985193.0,
+    "usdc_bridged_recorded": 35645287.0
+   },
+   "split_share_of_counted_collateral": {
+    "usdc_on_ethereum": 0.0097,
+    "residual": 0.0,
+    "frax_counted_at_ratio": 0.4727,
+    "three_pool_valued_as_usdc": 0.0195,
+    "stored_tracker_value": 0.4649,
+    "usdc_bridged_recorded": 0.0331
+   },
+   "non_frax_counted_collateral_usd": 568184078.29,
+   "records_not_balances_share_of_non_frax": 0.9445,
+   "shares_of_supply": {
+    "collateral_ratio": 0.92,
+    "counted_collateral_over_supply": 1.031336,
+    "usdc_readable_on_ethereum": 0.017993,
+    "usdc_readable_incl_three_pool_value": 0.030192,
+    "upper_bound_if_every_record_is_usdc": 0.543786
+   },
+   "comptroller_multisig_holdings": {
+    "address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+    "usdc": 67987.029897,
+    "ausdc_v2": 1008670.59654,
+    "cusdc_as_usdc": 1007412.46,
+    "frax": 24724979.02613933,
+    "usdc_type_total": 2084070.09
+   },
+   "pools": [
+    {
+     "address": "0x1864ca3d47aab98ee78d11fc9dcc5e7badda1c0d",
+     "collatDollarBalance_usd": 500.05,
+     "usdc_held": 500.926472,
+     "type": "legacy FraxPool (single collateral)",
+     "split": {
+      "usdc_on_ethereum": 500.05,
+      "residual": -0.0
+     }
+    },
+    {
+     "address": "0x49ee75278820f409ecd67063d8d717b38d66bd71",
+     "collatDollarBalance_usd": 385729035.03,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "100000000000000000000",
+      "396389842088903610351104998",
+      "396389942088903610351104998",
+      "0",
+      "21050288303531",
+      "21050288303531",
+      "385729035025322",
+      "416613973783447123114322867",
+      "466265770777603221581881544",
+      "20556321022517183581035050",
+      "416613973783447123114322867"
+     ],
+     "type": "Curve FRAX3CRV AMO (its LP is in the FRAX/3CRV metapool)",
+     "frax_held": 396389942.0889036,
+     "three_pool_lp_claim": 20556321.022517182,
+     "three_pool_virtual_price": 1.0240299458484545,
+     "three_pool_usdc_share": 0.39449,
+     "usdc_look_through": 8304126.91,
+     "free_usdc": 0.0,
+     "split": {
+      "frax_counted_at_ratio": 364678746.72,
+      "three_pool_valued_as_usdc": 21050288.3,
+      "residual": 0.0
+     }
+    },
+    {
+     "address": "0x96665d63c1b53f8335e3c9287ee255f306c93c45",
+     "collatDollarBalance_usd": 16158265.15,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "24500000000000000000000",
+      "17538831688690962556728927",
+      "17563331688690962556728927"
+     ],
+     "type": "pool-level AMO holding FRAX",
+     "frax_held": 17563331.688690964,
+     "split": {
+      "frax_counted_at_ratio": 16158265.15,
+      "residual": 0.0
+     }
+    },
+    {
+     "address": "0x3814307b86b54b1d8e7b2ac34662de9125f8f4e6",
+     "collatDollarBalance_usd": 11186812.0,
+     "usdc_held": 0.0,
+     "showAllocations": [
+      "12446782",
+      "414228086477269168",
+      "12159577806446576919776344",
+      "12159578220674663409492294"
+     ],
+     "type": "pool-level AMO holding FRAX (Uniswap v3 positions)",
+     "frax_held": 12159578.220674664,
+     "split": {
+      "frax_counted_at_ratio": 11186811.96,
+      "residual": 0.04
+     }
+    },
+    {
+     "address": "0x2fe065e6ffef9ac95ab39e5042744d695f560729",
+     "collatDollarBalance_usd": 10495261.17,
+     "usdc_held": 10495161.472928,
+     "type": "FraxPoolV3 (mint and redeem; several collateral types)",
+     "collaterals": [
+      {
+       "collateral": "0x5f98805a4e8be255a32880fdec7f6728c6568ba0",
+       "symbol": "LUSD",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x57ab1ec28d129707052df4df418d58a2d46d5f51",
+       "symbol": "sUSD",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x1456688345527be1f37e9e627da0837d6f08c925",
+       "symbol": "USDP",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x6b175474e89094c44da98b954eedeac495271d0f",
+       "symbol": "DAI",
+       "free_balance": 0.0,
+       "price": 1.0,
+       "value_usd": 0.0
+      },
+      {
+       "collateral": "0x956f47f50a910163d8bf957cf5846d573e7f87ca",
+       "symbol": "FEI",
+       "free_balance": 99.69999999999999,
+       "price": 1.0,
+       "value_usd": 99.7
+      },
+      {
+       "collateral": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+       "symbol": "USDC",
+       "free_balance": 10495161.472928,
+       "price": 1.0,
+       "value_usd": 10495161.47
+      }
+     ],
+     "split": {
+      "usdc_on_ethereum": 10495161.47,
+      "residual": 99.7
+     }
+    },
+    {
+     "address": "0xcf37b62109b537fa0cb9a90af4ca72f6fb85e241",
+     "collatDollarBalance_usd": 654025226.69,
+     "usdc_held": 0.0,
+     "type": "FraxAMOMinter",
+     "collateral_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+     "amo_count_live": 20,
+     "collatDollarBalanceStored_usd": 654025226.69,
+     "fraxDollarBalanceStored_usd": 664232025.05,
+     "collat_borrowed_sum_usdc": 341357092.627661,
+     "frax_mint_sum": 517489758.40676916,
+     "amos": [
+      {
+       "address": "0x66635dc1edeff19e839f152a67278151aa6e1b61",
+       "name": null,
+       "frax_value_usd": 2023818.18,
+       "collateral_value_usd": 1861912.73,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 1720612.0413698598,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 2023818.18,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0x6e1a844afff1aa2a8ba3127db83088e196187110",
+       "name": "FRAX Polygon MaticBridge Liquidity Bridger",
+       "frax_value_usd": 22105389.67,
+       "collateral_value_usd": 20718974.02,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 4775193.991241,
+       "frax_minted": 17327645.683735177,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 17330195.68,
+       "non_frax_by_identity_usd": 4775193.99,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 4775193.991241
+      },
+      {
+       "address": "0x8575ffe80b94fe58c8e0c735e11658a760109f53",
+       "name": "FRAX Fantom AnySwap Liquidity Bridger",
+       "frax_value_usd": 32267210.32,
+       "collateral_value_usd": 31895725.46,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 27623631.971627,
+       "frax_minted": 4641055.851900103,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 4643560.85,
+       "non_frax_by_identity_usd": 27623649.47,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 27623649.471627
+      },
+      {
+       "address": "0xba5478a712b5ea898af03206ab4c7e0608c3e69d",
+       "name": "FRAX Avalanche AnySwap Liquidity Bridger",
+       "frax_value_usd": 8827172.08,
+       "collateral_value_usd": 8120998.31,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 1000.0,
+       "frax_minted": 9324367.078052374,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 8827172.08,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xddf6b5b2ba110a0267bffb86aeabfe2637cb8375",
+       "name": "FRAX Arbitrum AnySwap Liquidity Bridger",
+       "frax_value_usd": 251830.45,
+       "collateral_value_usd": 231684.01,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 5495830.199774809,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 251830.45,
+       "non_frax_by_identity_usd": -0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xc7f48fb6dbb6f8a3eed90553017cdf5725dc44ac",
+       "name": "FRAX Moonriver AnySwap Liquidity Bridger",
+       "frax_value_usd": 14001250.0,
+       "collateral_value_usd": 12881170.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 12000000.0,
+       "usdc_held": 50.0,
+       "frax_held_by_identity": 14001000.0,
+       "non_frax_by_identity_usd": 250.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 250.0
+      },
+      {
+       "address": "0xf3a21b5d9e11eeca3a50beb654276987164abc8d",
+       "name": "FRAX Solana Wormhole V2 Liquidity Bridger",
+       "frax_value_usd": 1250.0,
+       "collateral_value_usd": 1190.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 431.0,
+       "frax_held_by_identity": 750.0,
+       "non_frax_by_identity_usd": 500.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 500.0
+      },
+      {
+       "address": "0x4572b68296a23b4c66696fad177c50cbc35c532f",
+       "name": "FRAX BSC AnySwap Liquidity Bridger",
+       "frax_value_usd": 0.0,
+       "collateral_value_usd": 0.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 3019539.2388174282,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xec8672dd770d59fad9a811591a5edd40e8f6a413",
+       "name": null,
+       "frax_value_usd": 500985193.0,
+       "collateral_value_usd": 500985193.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 500985193.0,
+       "kind": "stored tracker (bot-set dollarBalances)",
+       "bot_address": "0xbb437059584e30598b3af0154472e47e6e2a45b9",
+       "last_timestamp_utc": "2022-08-27T14:45:17Z",
+       "stored_values_usd": [
+        500985193.0,
+        500985193.0
+       ],
+       "age_at_block_days": 195.3
+      },
+      {
+       "address": "0x977eadb6fa9b8e1a2a950ccde1a75a7b527a8cbb",
+       "name": null,
+       "frax_value_usd": 1.0,
+       "collateral_value_usd": 0.92,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 305686227.742877,
+       "frax_minted": 365900390.69800645,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 1.0,
+       "non_frax_by_identity_usd": 0.0,
+       "msig_address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+       "kind": "Msig AMO (lends FRAX and USDC to a multisig; its own dollarBalances() carry ~0)",
+       "frax_lent_to_msig": 361900390.69800645,
+       "usdc_lent_to_msig": 305686227.742877
+      },
+      {
+       "address": "0xc91bb4b0696e3b48c0c501b4ce8e7244fc363a79",
+       "name": null,
+       "frax_value_usd": 5219442.89,
+       "collateral_value_usd": 4803220.53,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 2600000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 5202779.43,
+       "non_frax_by_identity_usd": 16663.46,
+       "kind": "AMO with non-FRAX holdings"
+      },
+      {
+       "address": "0x4828d4496ff8da2f5c1e7217dc282b5c69b83263",
+       "name": "FRAX Boba BobaGateway Liquidity Bridger",
+       "frax_value_usd": 7243642.03,
+       "collateral_value_usd": 6923601.95,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 3242640.032413,
+       "frax_minted": 9250000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 4000501.0,
+       "non_frax_by_identity_usd": 3243141.03,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 3243141.032413
+      },
+      {
+       "address": "0x7f35dc487a5422d6946aad733c6018f163084ed0",
+       "name": "FRAX Optimism Celer Liquidity Bridger",
+       "frax_value_usd": 2999674.71,
+       "collateral_value_usd": 2759740.73,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 1999074.7067762767,
+       "usdc_held": 400.0,
+       "frax_held_by_identity": 2999174.71,
+       "non_frax_by_identity_usd": 500.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 500.0
+      },
+      {
+       "address": "0xa5924d9baa4fed0fbd100cb47cbcb61ea5e33219",
+       "name": "FRAX Moonbeam Nomad Liquidity Bridger",
+       "frax_value_usd": 1002.5,
+       "collateral_value_usd": 1002.5,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": -2064124.0376010006,
+       "usdc_held": 902.5,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 1002.5,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 1002.5
+      },
+      {
+       "address": "0x8d0a8f07f5ea7f0982ed116993200c331e4cdd27",
+       "name": "FRAX Harmony Celer Liquidity Bridger",
+       "frax_value_usd": 10052.59,
+       "collateral_value_usd": 9248.38,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 10052.59,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 0.0
+      },
+      {
+       "address": "0xd4f638819ed2c349e9cfb6b5168d9e810a9d4f85",
+       "name": "FRAX Aurora Rainbow Liquidity Bridger",
+       "frax_value_usd": 2100.0,
+       "collateral_value_usd": 2016.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 750.0,
+       "frax_held_by_identity": 1050.0,
+       "non_frax_by_identity_usd": 1050.0,
+       "kind": "Liquidity Bridger (assets sent to another chain, recorded at principal)",
+       "collateral_bridged_recorded": 1050.0
+      },
+      {
+       "address": "0x629c473e0e698fd101496e5fbda4bcb58da78dc4",
+       "name": null,
+       "frax_value_usd": 2900000.0,
+       "collateral_value_usd": 2668000.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 5000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 2900000.0,
+       "non_frax_by_identity_usd": 0.0,
+       "msig_address": "0xb1748c79709f4ba2dd82834b8c82d4a505003f27",
+       "kind": "AMO linked to a multisig, holding FRAX",
+       "frax_held": 2900000.0
+      },
+      {
+       "address": "0x0ed8fa7fc63a8eb5487e7f87caf1ab3914ea4eca",
+       "name": null,
+       "frax_value_usd": 51391660.44,
+       "collateral_value_usd": 47280327.6,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 51000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 51391660.44,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0xfc71e457dea9bd129c05cf2036b11568b15e2217",
+       "name": null,
+       "frax_value_usd": 0.0,
+       "collateral_value_usd": 0.0,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 0.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 0.0,
+       "non_frax_by_identity_usd": 0.0,
+       "kind": "AMO holding FRAX"
+      },
+      {
+       "address": "0xf6e697e95d4008f81044337a749ecf4d15c30ea6",
+       "name": "FraxlendAMOV3",
+       "frax_value_usd": 14011233.99,
+       "collateral_value_usd": 12890335.27,
+       "correction_offsets": [
+        0,
+        0
+       ],
+       "usdc_borrowed": 0.0,
+       "frax_minted": 14000000.0,
+       "usdc_held": 0.0,
+       "frax_held_by_identity": 14011233.99,
+       "non_frax_by_identity_usd": -0.0,
+       "kind": "AMO holding FRAX"
+      }
+     ],
+     "live_sum_of_amo_collateral_usd": 654034341.42,
+     "stored_minus_live_usd": -9114.73,
+     "split": {
+      "frax_counted_at_ratio": 117387197.96,
+      "stored_tracker_value": 500985193.0,
+      "usdc_bridged_recorded": 35645287.0,
+      "residual": 7548.73
+     }
+    }
+   ]
+  }
+ }
+}

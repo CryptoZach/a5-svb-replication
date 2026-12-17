@@ -1,0 +1,29 @@
+{
+ "threshold": 0.97,
+ "fdusd_binance_1m": {
+  "minutes": 4320,
+  "low": 0.8726,
+  "low_minute_utc": "2025-04-02T15:53:00Z",
+  "minutes_low_below_0.97": 60,
+  "minutes_close_below_0.97": 53,
+  "longest_run_close_below_0.97_minutes": 21,
+  "first_close_below_0.97_utc": "2025-04-02T15:44:00Z",
+  "last_close_below_0.97_utc": "2025-04-02T17:45:00Z",
+  "first_close_at_or_above_0.99_after_low_utc": "2025-04-02T16:11:00Z"
+ },
+ "usdc_hourly_dex_vwap": {
+  "hourly_low": 0.9025470793600144,
+  "hourly_low_event_hour": 10,
+  "hours_below_0.97": 38,
+  "longest_run_hours_below_0.97": 21,
+  "first_hour_below_0.97": "2023-03-11 04:00:00",
+  "last_hour_below_0.97": "2023-03-12 21:00:00"
+ },
+ "usdc_minute_dex_vwap": {
+  "minutes_observed": 5757,
+  "minutes_below_0.97": 2301,
+  "first_minute_below_0.97": "2023-03-11 03:45:00.000 UTC",
+  "last_minute_below_0.97": "2023-03-12 22:19:00.000 UTC",
+  "minute_low": 0.8900169999999998
+ }
+}

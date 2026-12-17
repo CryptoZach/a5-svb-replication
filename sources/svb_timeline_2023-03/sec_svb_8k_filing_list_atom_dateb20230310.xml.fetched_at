@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:45:17Z
+url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000719739&type=8-K&dateb=20230310&owner=include&count=40&output=atom
+http_status: 200
+content_type: application/atom+xml
+bytes: 66184
+sha256: 4bda885f4400d4fa6a71372b10be82b69f6128dadeb516a08a0f671681f56686
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

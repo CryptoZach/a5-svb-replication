@@ -1,0 +1,314 @@
+{
+ "query_id": 7691262,
+ "execution_id": "01KTRJ61CG39ZRYBXTYTKPP42Y",
+ "credits": 0.357,
+ "takers_top50": [
+  {
+   "addr": "0x00000000008c4fb1c916e0c88fd4cc402d935e7d",
+   "usd_bought": 986324093.1421957,
+   "vwap": 0.9348573307024737,
+   "n_trades": 2063
+  },
+  {
+   "addr": "0x7122db0ebe4eb9b434a9f2ffe6760bc03bfbd0e0",
+   "usd_bought": 912074404.939246,
+   "vwap": 0.9329644956395626,
+   "n_trades": 6462
+  },
+  {
+   "addr": "0xc79c30ef1941002c54293a028cf252dfb0ddd2aa",
+   "usd_bought": 509681213.91322505,
+   "vwap": 0.9360839606850068,
+   "n_trades": 442
+  },
+  {
+   "addr": "0x22f9dcf4647084d6c31b2765f6910cd85c178c18",
+   "usd_bought": 236270614.83782065,
+   "vwap": 0.9421940553618917,
+   "n_trades": 888
+  },
+  {
+   "addr": "0xef1c6e67703c7bd7107eed8303fbe6ec2554bf6b",
+   "usd_bought": 231322113.5318892,
+   "vwap": 0.9381642584045349,
+   "n_trades": 3545
+  },
+  {
+   "addr": "0x05656db19ec9ff8dfb437475b3d76ca9a29e968f",
+   "usd_bought": 228646755.2480655,
+   "vwap": 0.9333165236799094,
+   "n_trades": 60
+  },
+  {
+   "addr": "0x0000000099cb7fc48a935bceb9f05bbae54e8987",
+   "usd_bought": 209066222.5513857,
+   "vwap": 0.9382435912197682,
+   "n_trades": 567
+  },
+  {
+   "addr": "0x000000000dfde7deaf24138722987c9a6991e2d4",
+   "usd_bought": 205501367.65732786,
+   "vwap": 0.9461667245148377,
+   "n_trades": 1233
+  },
+  {
+   "addr": "0xe3e53f468d5658d217412203463246af76d7db37",
+   "usd_bought": 168333591.41078585,
+   "vwap": 0.937509024149561,
+   "n_trades": 191
+  },
+  {
+   "addr": "0xf2bdcb1ec8810c35bf9b947371820c199bd775db",
+   "usd_bought": 139442751.1946677,
+   "vwap": 0.9419214081430203,
+   "n_trades": 681
+  },
+  {
+   "addr": "0x99a58482bd75cbab83b27ec03ca68ff489b5788f",
+   "usd_bought": 135472301.49671146,
+   "vwap": 0.9325927191822788,
+   "n_trades": 852
+  },
+  {
+   "addr": "0x7858e59e0c01ea06df3af3d20ac7b0003275d4bf",
+   "usd_bought": 129339031.4993379,
+   "vwap": 0.9351445677983392,
+   "n_trades": 685
+  },
+  {
+   "addr": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+   "usd_bought": 124349571.32189183,
+   "vwap": 0.9342648186234538,
+   "n_trades": 1644
+  },
+  {
+   "addr": "0x9dd864d39fbfdf7648402746263e451cd4f36af0",
+   "usd_bought": 124123278.46125853,
+   "vwap": 0.9452893482928004,
+   "n_trades": 278
+  },
+  {
+   "addr": "0x80d4230c0a68fc59cb264329d3a717fcaa472a13",
+   "usd_bought": 112298314.5940863,
+   "vwap": 0.9345642446965701,
+   "n_trades": 860
+  },
+  {
+   "addr": "0x280027dd00ee0050d3f9d168efd6b40090009246",
+   "usd_bought": 106340034.03034726,
+   "vwap": 0.9588759527733357,
+   "n_trades": 972
+  },
+  {
+   "addr": "0x0000000000a84d1a9b0063a910315c7ffa9cd248",
+   "usd_bought": 104999191.21196057,
+   "vwap": 0.9281060366771465,
+   "n_trades": 1099
+  },
+  {
+   "addr": "0x00000000003b3cc22af3ae1eac0440bcee416b40",
+   "usd_bought": 95452472.88820554,
+   "vwap": 0.9358973943434419,
+   "n_trades": 194
+  },
+  {
+   "addr": "0xdecf04ca46d287b3cb99692ad512e568ba276140",
+   "usd_bought": 93418340.01776817,
+   "vwap": 0.9373732816804448,
+   "n_trades": 1321
+  },
+  {
+   "addr": "0xd8c07491caa1edf960db3ceff387426d53942ea0",
+   "usd_bought": 92583512.59107116,
+   "vwap": 0.9548323279491078,
+   "n_trades": 77
+  },
+  {
+   "addr": "0xe0554a476a092703abdb3ef35c80e0d76d32939f",
+   "usd_bought": 77212789.08319719,
+   "vwap": 0.9324900124975323,
+   "n_trades": 450
+  },
+  {
+   "addr": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "usd_bought": 76636462.42502736,
+   "vwap": 0.9344169623560709,
+   "n_trades": 820
+  },
+  {
+   "addr": "0x3c0756ba2b1d702f8f63629555625b11be81546f",
+   "usd_bought": 70302561.2201014,
+   "vwap": 0.9471620616246137,
+   "n_trades": 311
+  },
+  {
+   "addr": "0x9db7378614d8d9d7149c4ee4763f88c38f9b1517",
+   "usd_bought": 69716156.90091772,
+   "vwap": 0.9457227675681241,
+   "n_trades": 217
+  },
+  {
+   "addr": "0xe4960655ccc03f16323d7c14810e3ec368dab690",
+   "usd_bought": 63406481.60538895,
+   "vwap": 0.9536248191057694,
+   "n_trades": 8
+  },
+  {
+   "addr": "0x00000000000747d525e898424e8774f7eb317d00",
+   "usd_bought": 61324602.43546373,
+   "vwap": 0.953333384314686,
+   "n_trades": 51
+  },
+  {
+   "addr": "0x03c609c569993913aab877a94c8e58aec13e67cc",
+   "usd_bought": 60197490.58376463,
+   "vwap": 0.9287010849340539,
+   "n_trades": 348
+  },
+  {
+   "addr": "0x0b3f6d4a5d6835137ccb2c1248f5a7d882c0dbda",
+   "usd_bought": 59047363.30362087,
+   "vwap": 0.9528053925330484,
+   "n_trades": 244
+  },
+  {
+   "addr": "0x000000000035b5e5ad9019092c665357240f594e",
+   "usd_bought": 55322244.79885996,
+   "vwap": 0.933048730626786,
+   "n_trades": 178
+  },
+  {
+   "addr": "0xe8c060f8052e07423f71d445277c61ac5138a2e5",
+   "usd_bought": 44504366.3268037,
+   "vwap": 0.9267062468448559,
+   "n_trades": 110
+  },
+  {
+   "addr": "0x9008d19f58aabd9ed0d60971565aa8510560ab41",
+   "usd_bought": 43423558.913129516,
+   "vwap": 0.9370921065918726,
+   "n_trades": 376
+  },
+  {
+   "addr": "0xd1742b3c4fbb096990c8950fa635aec75b30781a",
+   "usd_bought": 40019310.563397996,
+   "vwap": 0.9268357433287878,
+   "n_trades": 622
+  },
+  {
+   "addr": "0xe592427a0aece92de3edee1f18e0157c05861564",
+   "usd_bought": 36956838.790723436,
+   "vwap": 0.947136221446955,
+   "n_trades": 577
+  },
+  {
+   "addr": "0x84d99aa569d93a9ca187d83734c8c4a519c4e9b1",
+   "usd_bought": 36136986.43136616,
+   "vwap": 0.9332171098522807,
+   "n_trades": 636
+  },
+  {
+   "addr": "0x0eae044f00b0af300500f090ea00027097d03000",
+   "usd_bought": 34596422.31870314,
+   "vwap": 0.9470370306479253,
+   "n_trades": 425
+  },
+  {
+   "addr": "0xd050e0a4838d74769228b49dff97241b4ef3805d",
+   "usd_bought": 32000012.332969636,
+   "vwap": 0.9435561768789956,
+   "n_trades": 92
+  },
+  {
+   "addr": "0xe8cfad4c75a5e1caf939fd80afcf837dde340a69",
+   "usd_bought": 27858416.02841423,
+   "vwap": 0.952228545961348,
+   "n_trades": 126
+  },
+  {
+   "addr": "0x00000000032962b51589768828ad878876299e14",
+   "usd_bought": 27176910.491807744,
+   "vwap": 0.9223032835425966,
+   "n_trades": 8
+  },
+  {
+   "addr": "0x1111111254eeb25477b68fb85ed929f73a960582",
+   "usd_bought": 25449446.152816325,
+   "vwap": 0.9403594173563132,
+   "n_trades": 647
+  },
+  {
+   "addr": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+   "usd_bought": 25276470.544758566,
+   "vwap": 0.9366947326197456,
+   "n_trades": 160
+  },
+  {
+   "addr": "0xdef1c0ded9bec7f1a1670819833240f027b25eff",
+   "usd_bought": 24455918.766089145,
+   "vwap": 0.9407591833127861,
+   "n_trades": 607
+  },
+  {
+   "addr": "0x86ecd42504fead01409901f41cda45a0f8c54e71",
+   "usd_bought": 20216334.4022814,
+   "vwap": 0.9339204464636985,
+   "n_trades": 112
+  },
+  {
+   "addr": "0x000000c0524f353223d94fb76efab586a2ff8664",
+   "usd_bought": 18115361.996135782,
+   "vwap": 0.940219486184517,
+   "n_trades": 60
+  },
+  {
+   "addr": "0x98c3d3183c4b8a650614ad179a1a98be0a8d6b8e",
+   "usd_bought": 17399448.537346568,
+   "vwap": 0.9488781646794645,
+   "n_trades": 334
+  },
+  {
+   "addr": "0xed77777586d73c58eb4d6bebdf9c85c2d5f56c2d",
+   "usd_bought": 17155451.424154695,
+   "vwap": 0.945033545586212,
+   "n_trades": 435
+  },
+  {
+   "addr": "0xa8d7fb04877c3fbf175de76fa3d2fa66c770537f",
+   "usd_bought": 16052791.813526062,
+   "vwap": 0.94422927647538,
+   "n_trades": 9
+  },
+  {
+   "addr": "0x2339d36bce71c97772e54c76ff6b4c74c9dd8f86",
+   "usd_bought": 15431921.433573788,
+   "vwap": 0.9237855276149883,
+   "n_trades": 148
+  },
+  {
+   "addr": "0xbf61595c0f53f01e92cc210663dccd7ab237b1d9",
+   "usd_bought": 14364899.659521218,
+   "vwap": 0.9368473536828543,
+   "n_trades": 145
+  },
+  {
+   "addr": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "usd_bought": 12897469.841522014,
+   "vwap": 0.9154219637565467,
+   "n_trades": 34
+  },
+  {
+   "addr": "0xf68feaa1bbd88797558f5b0e2f45cec8ad7933fc",
+   "usd_bought": 12679566.815936502,
+   "vwap": 0.9286592278956401,
+   "n_trades": 43
+  }
+ ],
+ "total": {
+  "usd": 6923282051.832217,
+  "usdc": 7389153694.958107,
+  "distinct_takers": 6414,
+  "trades": 51652
+ },
+ "filters": "dex.trades ethereum block_date 2023-03-11..2023-03-13 token_bought=USDC 0.50<=amount_usd/token_bought_amount<0.97"
+}

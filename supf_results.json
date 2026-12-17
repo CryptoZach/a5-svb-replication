@@ -1,0 +1,441 @@
+{
+ "supf_chow": {
+  "argmax_hour": 15,
+  "sup_F": 100.9884,
+  "F_at_49": 7.4127,
+  "rank_of_49_among_51_candidates": 22,
+  "local_maxima_hours": [
+   12,
+   15,
+   18,
+   36,
+   49
+  ],
+  "post_trough_argmax_hour_25_61": 25,
+  "post_trough_max_F_25_61": 22.5421,
+  "n_candidates": 51
+ },
+ "supf_hac": {
+  "argmax_hour": 15,
+  "sup_F": 106.1923,
+  "F_at_49": 12.7054,
+  "rank_of_49_among_51_candidates": 16,
+  "local_maxima_hours": [
+   15,
+   34,
+   50
+  ],
+  "post_trough_argmax_hour_25_61": 50,
+  "post_trough_max_F_25_61": 22.4684,
+  "n_candidates": 51
+ },
+ "f_path": [
+  {
+   "break_hour": 11,
+   "chow_F": 92.2257,
+   "hac_wald_F": 34.8894
+  },
+  {
+   "break_hour": 12,
+   "chow_F": 96.1149,
+   "hac_wald_F": 42.4663
+  },
+  {
+   "break_hour": 13,
+   "chow_F": 95.0948,
+   "hac_wald_F": 67.616
+  },
+  {
+   "break_hour": 14,
+   "chow_F": 96.3976,
+   "hac_wald_F": 91.1518
+  },
+  {
+   "break_hour": 15,
+   "chow_F": 100.9884,
+   "hac_wald_F": 106.1923
+  },
+  {
+   "break_hour": 16,
+   "chow_F": 97.1832,
+   "hac_wald_F": 92.8605
+  },
+  {
+   "break_hour": 17,
+   "chow_F": 96.9024,
+   "hac_wald_F": 77.9784
+  },
+  {
+   "break_hour": 18,
+   "chow_F": 99.0569,
+   "hac_wald_F": 63.2102
+  },
+  {
+   "break_hour": 19,
+   "chow_F": 96.5229,
+   "hac_wald_F": 44.5883
+  },
+  {
+   "break_hour": 20,
+   "chow_F": 92.2475,
+   "hac_wald_F": 28.622
+  },
+  {
+   "break_hour": 21,
+   "chow_F": 73.4881,
+   "hac_wald_F": 16.3881
+  },
+  {
+   "break_hour": 22,
+   "chow_F": 55.4617,
+   "hac_wald_F": 9.8106
+  },
+  {
+   "break_hour": 23,
+   "chow_F": 43.3534,
+   "hac_wald_F": 6.554
+  },
+  {
+   "break_hour": 24,
+   "chow_F": 29.9595,
+   "hac_wald_F": 4.1967
+  },
+  {
+   "break_hour": 25,
+   "chow_F": 22.5421,
+   "hac_wald_F": 3.0823
+  },
+  {
+   "break_hour": 26,
+   "chow_F": 18.9814,
+   "hac_wald_F": 2.5392
+  },
+  {
+   "break_hour": 27,
+   "chow_F": 16.1972,
+   "hac_wald_F": 2.1675
+  },
+  {
+   "break_hour": 28,
+   "chow_F": 13.2536,
+   "hac_wald_F": 1.8308
+  },
+  {
+   "break_hour": 29,
+   "chow_F": 10.6416,
+   "hac_wald_F": 1.5805
+  },
+  {
+   "break_hour": 30,
+   "chow_F": 8.8828,
+   "hac_wald_F": 1.5055
+  },
+  {
+   "break_hour": 31,
+   "chow_F": 7.6469,
+   "hac_wald_F": 1.6467
+  },
+  {
+   "break_hour": 32,
+   "chow_F": 6.9332,
+   "hac_wald_F": 1.9403
+  },
+  {
+   "break_hour": 33,
+   "chow_F": 6.5302,
+   "hac_wald_F": 2.2768
+  },
+  {
+   "break_hour": 34,
+   "chow_F": 6.3639,
+   "hac_wald_F": 2.4161
+  },
+  {
+   "break_hour": 35,
+   "chow_F": 6.3752,
+   "hac_wald_F": 2.2567
+  },
+  {
+   "break_hour": 36,
+   "chow_F": 6.4026,
+   "hac_wald_F": 2.066
+  },
+  {
+   "break_hour": 37,
+   "chow_F": 6.3476,
+   "hac_wald_F": 1.9458
+  },
+  {
+   "break_hour": 38,
+   "chow_F": 6.2596,
+   "hac_wald_F": 1.8521
+  },
+  {
+   "break_hour": 39,
+   "chow_F": 6.1115,
+   "hac_wald_F": 1.7994
+  },
+  {
+   "break_hour": 40,
+   "chow_F": 6.0877,
+   "hac_wald_F": 1.7271
+  },
+  {
+   "break_hour": 41,
+   "chow_F": 5.9832,
+   "hac_wald_F": 1.7024
+  },
+  {
+   "break_hour": 42,
+   "chow_F": 5.9812,
+   "hac_wald_F": 1.7061
+  },
+  {
+   "break_hour": 43,
+   "chow_F": 6.0486,
+   "hac_wald_F": 1.7619
+  },
+  {
+   "break_hour": 44,
+   "chow_F": 6.2663,
+   "hac_wald_F": 1.9169
+  },
+  {
+   "break_hour": 45,
+   "chow_F": 6.4448,
+   "hac_wald_F": 2.1392
+  },
+  {
+   "break_hour": 46,
+   "chow_F": 6.5602,
+   "hac_wald_F": 2.4182
+  },
+  {
+   "break_hour": 47,
+   "chow_F": 6.7373,
+   "hac_wald_F": 2.9745
+  },
+  {
+   "break_hour": 48,
+   "chow_F": 7.0906,
+   "hac_wald_F": 4.9001
+  },
+  {
+   "break_hour": 49,
+   "chow_F": 7.4127,
+   "hac_wald_F": 12.7054
+  },
+  {
+   "break_hour": 50,
+   "chow_F": 6.968,
+   "hac_wald_F": 22.4684
+  },
+  {
+   "break_hour": 51,
+   "chow_F": 5.694,
+   "hac_wald_F": 20.9681
+  },
+  {
+   "break_hour": 52,
+   "chow_F": 4.5542,
+   "hac_wald_F": 17.6304
+  },
+  {
+   "break_hour": 53,
+   "chow_F": 3.5633,
+   "hac_wald_F": 13.2909
+  },
+  {
+   "break_hour": 54,
+   "chow_F": 2.7866,
+   "hac_wald_F": 9.5385
+  },
+  {
+   "break_hour": 55,
+   "chow_F": 2.1703,
+   "hac_wald_F": 6.3377
+  },
+  {
+   "break_hour": 56,
+   "chow_F": 1.7254,
+   "hac_wald_F": 4.2422
+  },
+  {
+   "break_hour": 57,
+   "chow_F": 1.4075,
+   "hac_wald_F": 3.0467
+  },
+  {
+   "break_hour": 58,
+   "chow_F": 1.1681,
+   "hac_wald_F": 2.3072
+  },
+  {
+   "break_hour": 59,
+   "chow_F": 0.9543,
+   "hac_wald_F": 1.4024
+  },
+  {
+   "break_hour": 60,
+   "chow_F": 0.7852,
+   "hac_wald_F": 0.6799
+  },
+  {
+   "break_hour": 61,
+   "chow_F": 0.6739,
+   "hac_wald_F": 0.4584
+  }
+ ],
+ "andrews_supW_montecarlo": {
+  "method": "sup_{pi in [0.15,0.85]} BB_p(pi)'BB_p(pi)/(pi(1-pi)); Brownian bridge on 2000-point grid; 100,000 reps; seed 20260610",
+  "p1_supW_cv": {
+   "90": 7.13,
+   "95": 8.7,
+   "99": 12.17
+  },
+  "p1_validation_anchor": "published Andrews (1993) Table I p=1 pi0=0.15 5pct sup-F cv = 8.85 (Zivot 2003 lecture notes, Sec 4.2)",
+  "p2_supW_cv": {
+   "90": 9.95,
+   "95": 11.65,
+   "99": 15.39
+  },
+  "p2_supF_cv_Fform": {
+   "90": 4.98,
+   "95": 5.82,
+   "99": 7.69
+  },
+  "note": "F form for p=2: sup-F = sup-W / 2. Compare classical sup-F path max against p2_supF_cv_Fform; asymptotic CVs assume homoskedastic errors for the classical statistic."
+ },
+ "supf_meta": {
+  "spec": "USDC post-event +0..+72h N=73; depeg_pct ~ t + post_b + t_b; candidate break hours 11..61 (15 pct trim of t/72); classical Chow F df (2,69) and HAC Newey-West maxlag 5 joint Wald F df (2,69); panel-clean per clii_hac_extensions.py"
+ },
+ "minute_randomization": {
+  "spec": "usdc_minute_vwap.csv; depeg_pct = (vwap-1)*100; contrast(ts) = mean(depeg, [ts, ts+6h)) - mean(depeg, [ts-6h, ts)); feasible placebo minutes require full 6h buffers (>=300 obs each side) inside 2023-03-10 00:00:00..2023-03-13 23:59:00; p = share of feasible minutes with contrast >= actual; episodes cluster qualifying minutes with gap > 5 min",
+  "of_record_anchor_2200": {
+   "anchor": "2023-03-12 22:00:00",
+   "actual_contrast_pp": 2.8128,
+   "n_feasible_placebo_minutes": 5039,
+   "n_contrast_ge_actual": 389,
+   "randomization_p": 0.0772,
+   "rank_of_anchor_minute": 389,
+   "n_contiguous_episodes_ge_actual": 2,
+   "episodes_ge_actual": [
+    [
+     "2023-03-11 15:23:00",
+     "2023-03-11 20:55:00"
+    ],
+    [
+     "2023-03-12 22:00:00",
+     "2023-03-12 22:55:00"
+    ]
+   ]
+  },
+  "sensitivity_anchor_2215": {
+   "anchor": "2023-03-12 22:15:00",
+   "actual_contrast_pp": 2.888,
+   "n_feasible_placebo_minutes": 5039,
+   "n_contrast_ge_actual": 350,
+   "randomization_p": 0.0695,
+   "rank_of_anchor_minute": 350,
+   "n_contiguous_episodes_ge_actual": 2,
+   "episodes_ge_actual": [
+    [
+     "2023-03-11 15:29:00",
+     "2023-03-11 20:50:00"
+    ],
+    [
+     "2023-03-12 22:15:00",
+     "2023-03-12 22:42:00"
+    ]
+   ]
+  },
+  "top5_minutes": [
+   {
+    "minute": "2023-03-11 17:15:00",
+    "contrast_pp": 3.7134
+   },
+   {
+    "minute": "2023-03-11 17:14:00",
+    "contrast_pp": 3.712
+   },
+   {
+    "minute": "2023-03-11 17:16:00",
+    "contrast_pp": 3.7114
+   },
+   {
+    "minute": "2023-03-11 17:13:00",
+    "contrast_pp": 3.7107
+   },
+   {
+    "minute": "2023-03-11 17:17:00",
+    "contrast_pp": 3.7094
+   }
+  ]
+ },
+ "minute_path_backstop_to_psm_reopening": {
+  "spec": "usdc_minute_vwap.csv, depeg_pct = (vwap-1)*100; announcement minute 22:15 UTC March 12; PSM reopening = first autoline increase after it in dai_psm_svb_state.json; trailing ten-minute means end at the named minute; descriptive, no test",
+  "psm_reopening_utc": "2023-03-12 23:37:47",
+  "psm_reopening_minute_utc": "2023-03-12 23:37:00",
+  "minutes_announcement_to_reopening": 82,
+  "levels": {
+   "six_hours_before_announcement": {
+    "from_utc": "2023-03-12 16:15:00",
+    "to_utc_exclusive": "2023-03-12 22:15:00",
+    "mean_depeg_pp": -3.8313,
+    "n_minutes": 359
+   },
+   "hour_before_announcement": {
+    "from_utc": "2023-03-12 21:15:00",
+    "to_utc_exclusive": "2023-03-12 22:15:00",
+    "mean_depeg_pp": -3.3821,
+    "n_minutes": 60
+   },
+   "announcement_to_reopening": {
+    "from_utc": "2023-03-12 22:15:00",
+    "to_utc_exclusive": "2023-03-12 23:37:00",
+    "mean_depeg_pp": -1.7184,
+    "n_minutes": 82
+   },
+   "last_15_minutes_before_reopening": {
+    "from_utc": "2023-03-12 23:22:00",
+    "to_utc_exclusive": "2023-03-12 23:37:00",
+    "mean_depeg_pp": -0.9979,
+    "n_minutes": 15
+   },
+   "first_15_minutes_after_reopening": {
+    "from_utc": "2023-03-12 23:37:00",
+    "to_utc_exclusive": "2023-03-12 23:52:00",
+    "mean_depeg_pp": -0.8267,
+    "n_minutes": 15
+   },
+   "reopening_to_six_hours_after_announcement": {
+    "from_utc": "2023-03-12 23:37:00",
+    "to_utc_exclusive": "2023-03-13 04:15:00",
+    "mean_depeg_pp": -0.7146,
+    "n_minutes": 278
+   },
+   "six_hours_after_announcement": {
+    "from_utc": "2023-03-12 22:15:00",
+    "to_utc_exclusive": "2023-03-13 04:15:00",
+    "mean_depeg_pp": -0.9432,
+    "n_minutes": 360
+   }
+  },
+  "trailing_10_minute_mean_pp": {
+   "2023-03-12 22:14:00": -3.5279,
+   "2023-03-12 22:30:00": -2.7448,
+   "2023-03-12 22:45:00": -1.7775,
+   "2023-03-12 23:00:00": -1.3625,
+   "2023-03-12 23:15:00": -1.2361,
+   "2023-03-12 23:36:00": -0.9759,
+   "2023-03-12 23:52:00": -0.8376,
+   "2023-03-13 04:00:00": -0.7862
+  },
+  "share_of_rise_before_reopening": {
+   "trailing_10_minute_form": 0.9269,
+   "trailing_10_minute_form_definition": "(trailing ten-minute mean at the minute before the reopening minus the mean of the hour before the announcement) over (trailing ten-minute mean at 04:00 UTC March 13, the end of the six-hour bin window, minus the same pre-announcement mean)",
+   "window_mean_form": 0.8938,
+   "window_mean_form_definition": "(mean of the 15 minutes before the reopening minus the mean of the hour before the announcement) over (mean from the reopening to 04:15 UTC March 13 minus the same pre-announcement mean)"
+  }
+ }
+}

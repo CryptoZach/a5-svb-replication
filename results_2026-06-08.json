@@ -1,0 +1,105 @@
+{
+ "panel": {
+  "N_pref": 860,
+  "tokens": [
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ],
+  "G": 7
+ },
+ "baseline": {
+  "beta": -1.7,
+  "se": 0.659,
+  "p_clusterT": 0.0417,
+  "N": 860,
+  "G": 7
+ },
+ "randomization_inference": {
+  "usdc_beta": -1.7,
+  "placebos": {
+   "DAI": -1.207,
+   "FRAX": -1.66,
+   "GUSD": -1.075,
+   "TUSD": 2.064,
+   "USDC": -1.7,
+   "USDP": 0.853,
+   "USDT": 2.817
+  },
+  "usdc_abs_rank": 3,
+  "n_tokens": 7,
+  "ri_p": 0.429,
+  "min_achievable_p": 0.143
+ },
+ "event_study": {
+  "trough_k": 10,
+  "trough_beta": -9.77,
+  "pre_mean_abs": 0.03,
+  "n_pre_coefs": 71
+ },
+ "structural_break_FDIC": {
+  "slope_pre_fdic": 0.007,
+  "slope_change": 0.033,
+  "slope_change_p_HAC": 0.5747,
+  "chow_F": 7.41,
+  "chow_p": 0.00121,
+  "N": 73
+ },
+ "minute_event_study": {
+  "n_minutes": 5757,
+  "trough_dep": -11.0,
+  "trough_minute": "2023-03-11 08:10:00",
+  "mean_6h_pre_fdic": -3.87,
+  "mean_6h_post_fdic": -1.06,
+  "recovery_6h": 2.81
+ },
+ "primary_market_freeze": {
+  "circle_tx_per_hr_weekday": 42.6,
+  "circle_tx_per_hr_weekend": 40.1,
+  "circle_vol_weekday_total": 7274.5,
+  "circle_vol_weekend_total": 3534.9
+ },
+ "psm_drawdown": {
+  "net_change_crisis_total_musd": 1828.2,
+  "worst_day": "2023-03-14",
+  "worst_day_net_musd": -246.8
+ },
+ "curve_3pool": {
+  "DAI": {
+   "inflow_musd": 1571.1,
+   "outflow_musd": 1542.0
+  },
+  "USDC": {
+   "inflow_musd": 3399.2,
+   "outflow_musd": 3364.5
+  },
+  "USDT": {
+   "inflow_musd": 3031.0,
+   "outflow_musd": 3225.2
+  }
+ },
+ "synthetic_control": {
+  "donor_weights": {
+   "USDT": 0.84,
+   "GUSD": 0.05,
+   "USDP": 0.01,
+   "TUSD": 0.1
+  },
+  "rmspe_pre": 0.029,
+  "rmspe_post": 4.9,
+  "post_pre_ratio_usdc": 168.66,
+  "placebo_ratios": {
+   "USDC": 168.66,
+   "USDT": 11.43,
+   "GUSD": 9.45,
+   "USDP": 4.19,
+   "TUSD": 4.41
+  },
+  "sc_placebo_p": 0.2,
+  "n_units": 5
+ }
+}

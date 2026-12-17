@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:55:13Z
+url: https://web.archive.org/cdx/search/cdx?url=fdic.gov/news/press-releases/2023/pr23016.html&from=20230310&to=20230311&output=json&fl=timestamp,original,mimetype,statuscode,digest,length
+http_status: 200
+content_type: application/json
+bytes: 36370
+sha256: af0c1ccb243357584e70be3efc40469b7757f744752a8365a33bb6cabe4e42ae
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

@@ -1,0 +1,8 @@
+fetched_at_utc: 2026-10-27T01:58:30Z
+url: https://dfpi.ca.gov/wp-content/uploads/sites/337/2023/03/SVB-DRAFT-Order-for-Liquidation.pdf
+http_status: 200
+content_type: application/pdf
+bytes: 19543
+sha256: 13bdb890b1c2b381c4847cdfc00b6e40ece67644a59e8f600ba97c9dc3cd26cf
+user_agent: Tokenization Systems research (tokenization.systems)
+client: curl (no email address in any request header)

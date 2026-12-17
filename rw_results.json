@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "tokens": [
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ],
+  "G": 7,
+  "N": 860,
+  "n_treated_units": 1,
+  "exact_perm_floor": 0.1429,
+  "seed": 2026,
+  "B_boot": 9999
+ },
+ "anchors": {
+  "baseline_beta": -1.7,
+  "baseline_se": 0.659,
+  "baseline_p_clusterT": 0.0417,
+  "ri_p": 0.429,
+  "usdc_abs_rank": 3,
+  "per_token_did": {
+   "DAI": -1.207,
+   "FRAX": -1.66,
+   "GUSD": -1.075,
+   "TUSD": 2.064,
+   "USDC": -1.7,
+   "USDP": 0.853,
+   "USDT": 2.817
+  },
+  "anchor_check_passes": true
+ },
+ "baseline_did_triangulation": {
+  "cluster_t_p": 0.0417,
+  "token_RI_p": 0.429,
+  "wild_cluster_bootstrap_p": 0.3625,
+  "reading": "the cluster-t (G-1=6 df) reports 0.042, but the assumption-free token randomization inference reports 0.429 (USDC ranks 3 of 7 in |effect|; control tokens carried large flight-to-quality premia), and the Webb wild-cluster bootstrap reports 0.362. With a single treated cluster even the bootstrap is fragile (MacKinnon and Webb), so the RI is the trustworthy route: the cross-sectional DiD is not significant. A5 identification rests on the time-series FDIC structural break (chow p = 0.00121, not subject to the cross-sectional floor), the synthetic-control magnitude (USDC post/pre ratio 168.7 vs max placebo 11.4), and the mechanism evidence."
+ },
+ "rw_core_validation": {
+  "independence_limit": {
+   "raw_le_rw": true,
+   "rw_le_bonferroni": true,
+   "rw_top_vs_sidak_absdiff": 0.003,
+   "rw_top": 0.096,
+   "bonferroni_top": 0.1035
+  },
+  "full_dependence_limit": {
+   "rw_equals_raw": true,
+   "rw_value": 0.0705,
+   "raw_value": 0.0705
+  },
+  "monotone": true,
+  "m1_degeneracy": true,
+  "seed_stability_max_p_diff": 0.0019
+ },
+ "ill_posed_event_study_family": {
+  "why": "with a single treated unit and token fixed effects, each per-horizon treated x event-time coefficient is exactly identified off essentially one cluster, so the cluster-robust se collapses toward zero and the studentized statistic diverges (observed |t| ~ 1e15). Per-horizon cluster-robust inference is not well-defined here, and the paper does not make per-horizon significance claims; the event study supports a shape-and-timing argument, reported via the placebo-permutation envelope in phase2_inference.py, not a horizon FWER family.",
+  "disposition": "dropped from the RW family as ill-posed; documented, not buried."
+ },
+ "verdict": "A5 is single-treated-unit randomization-inference territory, not multiplicity-correction territory. The reusable RW core is validated (see rw_core_validation) and ready to port to B2, where 52 cross-sectional units and a coherent single-null family make Romano-Wolf the right tool. This confirms the (c) target evaluation.",
+ "acceptance_gate": {
+  "anchor_check": true,
+  "indep_raw_le_rw": true,
+  "indep_rw_le_bonferroni": true,
+  "fulldep_rw_equals_raw": true,
+  "monotone": true,
+  "m1_degeneracy": true,
+  "ALL_PASS": true
+ }
+}

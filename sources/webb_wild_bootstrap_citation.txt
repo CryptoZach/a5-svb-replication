@@ -1,0 +1,135 @@
+CITATION VERIFICATION: Webb six-point weights for the wild cluster bootstrap
+Verified for: A5 (SVB causal) replication, wild-cluster-bootstrap inference with few clusters
+Access date (UTC): 2026-07-11
+Verified by: Claude Code (Opus 4.8), working only from fetched authoritative sources
+
+================================================================================
+CANONICAL CITATION (Chicago author-date)
+================================================================================
+
+Working paper (origin of the six-point weights; near-universal attribution as "Webb 2014"):
+
+  Webb, Matthew D. 2014. "Reworking Wild Bootstrap Based Inference for Clustered
+  Errors." Queen's Economics Department Working Paper No. 1315. Kingston, ON:
+  Department of Economics, Queen's University.
+  https://www.econ.queensu.ca/research/working-papers/1315
+  PDF: http://qed.econ.queensu.ca/working_papers/papers/qed_wp_1315.pdf
+  RePEc handle: RePEc:qed:wpaper:1315
+
+Published version (later peer-reviewed journal article):
+
+  Webb, Matthew D. 2023. "Reworking wild bootstrap-based inference for clustered
+  errors." Canadian Journal of Economics/Revue canadienne d'economique 56 (3):
+  839-858. https://doi.org/10.1111/caje.12661
+
+NOTE ON WHICH TO CITE:
+The six-point ("Webb") weight distribution was introduced in the 2014 Queen's
+Economics Department Working Paper No. 1315, which circulated and was cited for
+roughly nine years before the journal version appeared. The wild-cluster-bootstrap
+literature (MacKinnon and Webb; Roodman, MacKinnon, Nielsen and Webb; Stata's
+official wildbootstrap manual; the fwildclusterboot documentation) overwhelmingly
+attributes the six-point weights to the working paper, cited as "Webb (2014)."
+The peer-reviewed version is Webb (2023, Canadian Journal of Economics 56(3)).
+Either is defensible; if a single canonical citation is wanted, use the 2014
+working paper (matching the literature's attribution) and optionally add the 2023
+published version. A minor year ambiguity exists: some secondary docs cite "Webb
+(2013)", but the working-paper PDF cover is dated 11-2014 (November 2014), and
+RePEc/IDEAS and Queen's list the year as 2014.
+
+================================================================================
+SIX-POINT WEIGHTS ATTRIBUTION (confirmed)
+================================================================================
+
+CONFIRMED: QED WP 1315 (Webb 2014) is the paper that introduces/proposes the
+six-point wild-bootstrap weight distribution, extending the base wild cluster
+bootstrap of Cameron, Gelbach and Miller (2008).
+
+Primary-source verbatim quotes from the Webb paper itself (qed_wp_1315.pdf):
+  - Abstract: "...evidence that a 6-point bootstrap weight distribution improves
+    the reliability of inference."
+  - Body (Cameron-Gelbach-Miller is the base): "A common correction for the small
+    clusters problem is to use a wild cluster bootstrap, due to Cameron, Gelbach
+    and Miller (2008) (CGM)."
+  - Body (Webb proposes the six-point distribution): "I propose a 6-point
+    distribution, which mimics features of the Rademacher distribution."
+  - Body: "Expanding the 2-point wild cluster bootstrap to a 6-point distribution
+    appears to perform well, even in settings with fe[wer clusters]."
+
+Secondary-source verbatim confirmation:
+  - fwildclusterboot documentation: "Webb weights draw from a six-point
+    distribution, each with probability 1/6. Possible values are +/-1.5, +/-1,
+    +/-0.5." and "If G is small - i.e. smaller than 12 - it is therefore often
+    recommended to use Webb weights with 6^G unique possible draws (see Webb
+    (2013))." [Note: this doc uses the 2013 year label; the WP cover says 2014.]
+  - Stata wildbootstrap manual: "The Webb distribution, on the other hand, has
+    six outcomes and therefore 6^G possible combinations." and the six-point
+    distribution "assigns probability of 1/6 to the points +/-sqrt(1/2), +/-1,
+    and +/-sqrt(3/2)." [Stata's canonical parameterization of the Webb weights.]
+
+================================================================================
+FULL BIBLIOGRAPHIC DETAILS (verbatim from authoritative sources)
+================================================================================
+
+Author full name: Matthew D. Webb (affiliation on WP cover: University of Calgary;
+  now Carleton University). Single author.
+
+Working paper:
+  Title (as printed on cover): "Reworking Wild Bootstrap Based Inference for
+    Clustered Errors"
+  Series: Queen's Economics Department Working Paper (Economics Department,
+    Queen's University, 94 University Avenue, Kingston, Ontario, Canada K7L 3N6)
+  Number: 1315
+  Date on PDF cover: 11-2014 (November 2014)
+  Year (RePEc/IDEAS + Queen's): 2014
+  JEL codes: C15, C21, C23
+  Keywords: CRVE, grouped data, clustered data, panel data, wild bootstrap, wild
+    cluster bootstrap, difference in differences, placebo laws
+  RePEc handle: RePEc:qed:wpaper:1315
+
+Published version:
+  Title: "Reworking wild bootstrap-based inference for clustered errors"
+  Journal: Canadian Journal of Economics/Revue canadienne d'economique
+  Year: 2023 (August 2023 issue)
+  Volume: 56
+  Issue: 3
+  Pages: 839-858
+  DOI: 10.1111/caje.12661
+  Publisher: John Wiley & Sons
+
+================================================================================
+SOURCES FETCHED (URLs + what each confirmed)
+================================================================================
+
+1. http://qed.econ.queensu.ca/working_papers/papers/qed_wp_1315.pdf
+   PRIMARY SOURCE. Full WP PDF (10 pages). Cover: title, author, affiliation,
+   "Working Paper No. 1315", date "11-2014". Body: the six-point distribution
+   proposal and the CGM (2008) base. Downloaded and read this turn.
+
+2. https://ideas.repec.org/p/qed/wpaper/1315.html
+   RePEc/IDEAS working-paper record. Author, title, year 2014, series, handle
+   RePEc:qed:wpaper:1315, abstract.
+
+3. https://www.econ.queensu.ca/research/working-papers/1315
+   Queen's Economics Department official WP page. Author, title, number 1315,
+   JEL codes, keywords, abstract with the "6-point bootstrap weight distribution"
+   sentence.
+
+4. https://ideas.repec.org/a/wly/canjec/v56y2023i3p839-858.html
+   RePEc/IDEAS journal-article record for the published version. Journal, year
+   2023, volume 56, issue 3, pages 839-858, DOI 10.1111/caje.12661.
+
+5. https://onlinelibrary.wiley.com/doi/10.1111/caje.12661
+   Wiley Online Library DOI landing page for the published Canadian Journal of
+   Economics version.
+
+6. https://s3alfisc.github.io/fwildclusterboot/articles/wild_bootstrap.html
+   fwildclusterboot (R package) vignette. Verbatim "Webb weights" six-point
+   description and the 6^G recommendation for G < 12.
+
+7. https://www.stata.com/manuals/rwildbootstrap.pdf
+   Stata official wildbootstrap manual. "Webb distribution ... six outcomes ...
+   6^G possible combinations"; six-point values +/-sqrt(1/2), +/-1, +/-sqrt(3/2).
+
+================================================================================
+END
+================================================================================

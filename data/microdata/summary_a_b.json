@@ -1,0 +1,579 @@
+{
+ "burn": [
+  {
+   "part": "burn_by_initiator",
+   "addr": "0x55fe002aeff02f77364de339a1292923a15844b8",
+   "day": null,
+   "v1": 5181237454.889999,
+   "v2": 1609656397.1599998,
+   "v3": 10930233963.45,
+   "n": 2791
+  },
+  {
+   "part": "burn_by_initiator",
+   "addr": "0x5b6122c109b78c6755486966148c1d70a50a47d7",
+   "day": null,
+   "v1": 15832281.030000001,
+   "v2": 5285413.109999999,
+   "v3": 25700120.459999997,
+   "n": 17
+  },
+  {
+   "part": "burn_by_initiator",
+   "addr": "0x895f07957b863f4ab6086035a6990d8366bc3266",
+   "day": null,
+   "v1": 226.5,
+   "v2": 0,
+   "v3": 976.63,
+   "n": 12
+  },
+  {
+   "part": "burn_by_initiator",
+   "addr": "0x19a932fc5a8320939c3575302a8705147a7f27d8",
+   "day": null,
+   "v1": 114.39,
+   "v2": 0,
+   "v3": 338.19,
+   "n": 3
+  }
+ ],
+ "circle_top_stress": [
+  {
+   "part": "circle_in_sender",
+   "addr": "0xad4ac4eb660d2b2d78a062bf136610af15defd80",
+   "day": null,
+   "v1": 2045897124.77,
+   "v2": 979407177.0200001,
+   "v3": 2245897124.77,
+   "n": 32
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x0000000000000000000000000000000000000000",
+   "day": null,
+   "v1": 1607394675.0400004,
+   "v2": 2290792251.9900017,
+   "v3": 1964157102.4099998,
+   "n": 616
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x2cc5146929a893d1d73bc34fb37815cc1a44ae33",
+   "day": null,
+   "v1": 1286001017,
+   "v2": 0,
+   "v3": 4178001018,
+   "n": 23
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xac44f2d75876ead509a2ceb099bc14f9547b5db6",
+   "day": null,
+   "v1": 306943707.122888,
+   "v2": 382980653.30205613,
+   "v3": 773089876.4296229,
+   "n": 141
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x1b8b6098bd71314e4a4e1bb9a0f898399a16c9cc",
+   "day": null,
+   "v1": 285581200,
+   "v2": 0,
+   "v3": 287275846.22,
+   "n": 10
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x575b83d47861531fd6722ac42a8fe1a821f61e4b",
+   "day": null,
+   "v1": 222325482,
+   "v2": 6500000,
+   "v3": 222325482,
+   "n": 11
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x36a7bf354606ed78dc996a9d596152cc6bb07640",
+   "day": null,
+   "v1": 169680672.71480298,
+   "v2": 0,
+   "v3": 169680795.71480298,
+   "n": 17
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xb1ebd7f0c712943a757bb310282fd72ba7df00c2",
+   "day": null,
+   "v1": 138500550,
+   "v2": 16500000,
+   "v3": 142600679,
+   "n": 30
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x57d453c7511ffa4ca522498cfb106837365f1b45",
+   "day": null,
+   "v1": 68748597.62,
+   "v2": 16818318.3,
+   "v3": 69548777.72,
+   "n": 17
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xc3cb8e43928abaa156c249a9fd0a0c1c6ff5df38",
+   "day": null,
+   "v1": 56649283.175647005,
+   "v2": 0,
+   "v3": 56649283.175647005,
+   "n": 6
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xf1a4e203e822c4769d15a010a47600b650d20531",
+   "day": null,
+   "v1": 55000000,
+   "v2": 20627119.87,
+   "v3": 89618451.04,
+   "n": 39
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xbe84c0e15c37b1fd5b278496b1bd3f06198f8308",
+   "day": null,
+   "v1": 50000006.45,
+   "v2": 0,
+   "v3": 70000006.45,
+   "n": 2
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x3c7a3dd5fbbcb59cf61c50a212f7c581c4d77f21",
+   "day": null,
+   "v1": 37381367.35,
+   "v2": 2500000,
+   "v3": 37381367.35,
+   "n": 5
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x9efd7c11e578546e3335ade54a3af9fe07cf1995",
+   "day": null,
+   "v1": 31544984.5,
+   "v2": 0,
+   "v3": 31545085.5,
+   "n": 5
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x5392bd00571157fa11103b0ee6d492c9563a6799",
+   "day": null,
+   "v1": 26942585.000478,
+   "v2": 0,
+   "v3": 26942585.000478,
+   "n": 6
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xcd6746619c68950e82a03f6a12c696d523dc7716",
+   "day": null,
+   "v1": 25000000,
+   "v2": 0,
+   "v3": 25000000,
+   "n": 1
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x8d789c76e9599118eafd7f5fd6999f6671cff55a",
+   "day": null,
+   "v1": 25000000,
+   "v2": 0,
+   "v3": 25000000,
+   "n": 1
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x0306dcef95821ac04452d77c0b48ff2bd8b78e82",
+   "day": null,
+   "v1": 25000000,
+   "v2": 0,
+   "v3": 25000000,
+   "n": 1
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x32970999970880eec36ec84886b6b0ac4211a2e7",
+   "day": null,
+   "v1": 25000000,
+   "v2": 0,
+   "v3": 25000000,
+   "n": 1
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x23b2f02aff7fbc06dd864126363cf5804e1d3594",
+   "day": null,
+   "v1": 23685233,
+   "v2": 21000990,
+   "v3": 37385331,
+   "n": 28
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xce1ec96afdb8fe17dc4cf4add23ced210a7a5cac",
+   "day": null,
+   "v1": 22455013.23,
+   "v2": 50985437.97,
+   "v3": 22455068.330000002,
+   "n": 72
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xcd3fb585e910ee012138647408fc4aacd317bd94",
+   "day": null,
+   "v1": 21350099,
+   "v2": 0,
+   "v3": 21350099,
+   "n": 3
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xaa7cba9da65b43efcb8109553f3eb14744d31c1b",
+   "day": null,
+   "v1": 21181976.704099998,
+   "v2": 0,
+   "v3": 21181976.704099998,
+   "n": 9
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x55219a5bbbb7d57445895bbe985c8510d6623b19",
+   "day": null,
+   "v1": 20306100,
+   "v2": 50,
+   "v3": 20306300,
+   "n": 26
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x34e5638223b148404930375558bcb918ce286da0",
+   "day": null,
+   "v1": 20110858.31381,
+   "v2": 0,
+   "v3": 20110858.31381,
+   "n": 5
+  }
+ ],
+ "circle_top_base": [
+  {
+   "part": "circle_in_sender",
+   "addr": "0x0000000000000000000000000000000000000000",
+   "day": null,
+   "v1": 1607394675.0400004,
+   "v2": 2290792251.9900017,
+   "v3": 1964157102.4099998,
+   "n": 616
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xad4ac4eb660d2b2d78a062bf136610af15defd80",
+   "day": null,
+   "v1": 2045897124.77,
+   "v2": 979407177.0200001,
+   "v3": 2245897124.77,
+   "n": 32
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xac44f2d75876ead509a2ceb099bc14f9547b5db6",
+   "day": null,
+   "v1": 306943707.122888,
+   "v2": 382980653.30205613,
+   "v3": 773089876.4296229,
+   "n": 141
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x9b8ebf12f2e45f24e54deef525d063a14766bd53",
+   "day": null,
+   "v1": 18999987.4,
+   "v2": 54999990.6,
+   "v3": 18999987.4,
+   "n": 6
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xce1ec96afdb8fe17dc4cf4add23ced210a7a5cac",
+   "day": null,
+   "v1": 22455013.23,
+   "v2": 50985437.97,
+   "v3": 22455068.330000002,
+   "n": 72
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x23b2f02aff7fbc06dd864126363cf5804e1d3594",
+   "day": null,
+   "v1": 23685233,
+   "v2": 21000990,
+   "v3": 37385331,
+   "n": 28
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x2a1dde228f8e9918a4e92415d8c4a879ca62b644",
+   "day": null,
+   "v1": 5681055.6523589995,
+   "v2": 20958497.570532,
+   "v3": 5681055.6523589995,
+   "n": 39
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0xf1a4e203e822c4769d15a010a47600b650d20531",
+   "day": null,
+   "v1": 55000000,
+   "v2": 20627119.87,
+   "v3": 89618451.04,
+   "n": 39
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x57d453c7511ffa4ca522498cfb106837365f1b45",
+   "day": null,
+   "v1": 68748597.62,
+   "v2": 16818318.3,
+   "v3": 69548777.72,
+   "n": 17
+  },
+  {
+   "part": "circle_in_sender",
+   "addr": "0x2a8f86da8667b00838fd98fc7faff9b5bad22620",
+   "day": null,
+   "v1": 16193182.661409,
+   "v2": 16600108.337899998,
+   "v3": 25118906.818045,
+   "n": 62
+  }
+ ],
+ "circle_total": {
+  "part": "circle_in_total",
+  "addr": null,
+  "day": null,
+  "v1": 7165798528.393186,
+  "v2": 4048523989.1653934,
+  "v3": 11340791060.97697,
+  "n": 4410
+ },
+ "circle_distinct": {
+  "part": "circle_in_distinct",
+  "addr": null,
+  "day": null,
+  "v1": 669,
+  "v2": 329,
+  "v3": 936,
+  "n": 1186
+ },
+ "psm_top": [
+  {
+   "part": "psm_in_sender",
+   "addr": "0x7122db0ebe4eb9b434a9f2ffe6760bc03bfbd0e0",
+   "day": null,
+   "v1": 729607668.064029,
+   "v2": 1551516862.6844978,
+   "v3": null,
+   "n": 719
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x22f9dcf4647084d6c31b2765f6910cd85c178c18",
+   "day": null,
+   "v1": 191059716.04224402,
+   "v2": 211156801.97002903,
+   "v3": null,
+   "n": 59
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xdef171fe48cf0115b1d80b88dc8eab59176fee57",
+   "day": null,
+   "v1": 83492843.42646599,
+   "v2": 134489931.886009,
+   "v3": null,
+   "n": 163
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xd8c07491caa1edf960db3ceff387426d53942ea0",
+   "day": null,
+   "v1": 104341619.324113,
+   "v2": 107927555.67452599,
+   "v3": null,
+   "n": 10
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xdecf04ca46d287b3cb99692ad512e568ba276140",
+   "day": null,
+   "v1": 47236828.826762006,
+   "v2": 86752239.914619,
+   "v3": null,
+   "n": 101
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xf2bdcb1ec8810c35bf9b947371820c199bd775db",
+   "day": null,
+   "v1": 61202063.808143005,
+   "v2": 73313096.80916901,
+   "v3": null,
+   "n": 31
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x00000000000747d525e898424e8774f7eb317d00",
+   "day": null,
+   "v1": 53781032.075151995,
+   "v2": 53781093.253552996,
+   "v3": null,
+   "n": 13
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x079b68be414c6401e23ecd836f22f64be4b3b5d6",
+   "day": null,
+   "v1": 1837448.174897,
+   "v2": 37762286.740425,
+   "v3": null,
+   "n": 36
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x110eb1a8945a209f6453145f9e46f63922a9ec12",
+   "day": null,
+   "v1": 0,
+   "v2": 34001098.869021,
+   "v3": null,
+   "n": 1
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x555b6ee8fab3dfdbcca9121721c435fd4c7a1fd1",
+   "day": null,
+   "v1": 21395330.864102,
+   "v2": 24640068.720584,
+   "v3": null,
+   "n": 37
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xd050e0a4838d74769228b49dff97241b4ef3805d",
+   "day": null,
+   "v1": 17966374.782566,
+   "v2": 18515489.703062,
+   "v3": null,
+   "n": 10
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x62aa57dd00c3d77f984379892c857bef58fc7722",
+   "day": null,
+   "v1": 10944923.730713,
+   "v2": 16841231.289104,
+   "v3": null,
+   "n": 7
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x9db7378614d8d9d7149c4ee4763f88c38f9b1517",
+   "day": null,
+   "v1": 13241281.217900999,
+   "v2": 14008297.765189,
+   "v3": null,
+   "n": 13
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0x3c0756ba2b1d702f8f63629555625b11be81546f",
+   "day": null,
+   "v1": 11053160.241184,
+   "v2": 13700216.969077,
+   "v3": null,
+   "n": 44
+  },
+  {
+   "part": "psm_in_sender",
+   "addr": "0xec001d0000004536cad29291f4000000d029abb2",
+   "day": null,
+   "v1": 0,
+   "v2": 11028165.776035,
+   "v3": null,
+   "n": 1
+  }
+ ],
+ "psm_total": {
+  "part": "psm_in_total",
+  "addr": null,
+  "day": null,
+  "v1": 1388364922.1367705,
+  "v2": 2464063104.624833,
+  "v3": null,
+  "n": 1361
+ },
+ "psm_distinct": {
+  "part": "psm_in_distinct",
+  "addr": null,
+  "day": null,
+  "v1": 42,
+  "v2": 63,
+  "v3": null,
+  "n": 64
+ },
+ "psm_daily": [
+  {
+   "part": "psm_daily",
+   "addr": null,
+   "day": "2023-03-11 00:00:00.000 UTC",
+   "v1": 1388364922.136771,
+   "v2": 86137271.870202,
+   "v3": 1302227650.266569,
+   "n": null
+  },
+  {
+   "part": "psm_daily",
+   "addr": null,
+   "day": "2023-03-12 00:00:00.000 UTC",
+   "v1": 723605103.7420871,
+   "v2": 16813778.008126,
+   "v3": 706791325.7339611,
+   "n": null
+  },
+  {
+   "part": "psm_daily",
+   "addr": null,
+   "day": "2023-03-10 00:00:00.000 UTC",
+   "v1": 352093078.74597496,
+   "v2": 137328772.943952,
+   "v3": 214764305.80202296,
+   "n": null
+  },
+  {
+   "part": "psm_daily",
+   "addr": null,
+   "day": "2023-03-13 00:00:00.000 UTC",
+   "v1": 190083808.01866502,
+   "v2": 338910609.94150096,
+   "v3": -148826801.92283595,
+   "n": null
+  },
+  {
+   "part": "psm_daily",
+   "addr": null,
+   "day": "2023-03-09 00:00:00.000 UTC",
+   "v1": 34359059.551084004,
+   "v2": 60651329.50809199,
+   "v3": -26292269.95700799,
+   "n": null
+  }
+ ]
+}

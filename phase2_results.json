@@ -1,0 +1,25 @@
+{
+ "conley_taber": {
+  "beta_usdc": -1.7,
+  "placebo_effects": [
+   -1.207,
+   -1.66,
+   -1.075,
+   2.064,
+   0.853,
+   2.817
+  ],
+  "ci90": [
+   -4.03,
+   0.15
+  ],
+  "covers_zero": true,
+  "rank_p": 0.429
+ },
+ "es_placebo_envelope": {
+  "usdc_trough": -9.77,
+  "most_extreme_control": -9.95,
+  "usdc_outside_post_hours": 31,
+  "n_post_hours": 73
+ }
+}

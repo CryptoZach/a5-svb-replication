@@ -1,0 +1,483 @@
+{
+ "rules": {
+  "min_trades": 5,
+  "usdc_screen": "price below 0.80 dropped, every series",
+  "anchors_utc": [
+   "2023-03-11 03:00:00",
+   "2023-03-12 22:00:00"
+  ],
+  "onset_utc": "2023-03-10 21:00:00"
+ },
+ "series": {
+  "committed": {
+   "joint_hours": 1437,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.2523,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.0088,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.0089,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 2.8777,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.0221,
+    "value_at_plus_10_pp": -9.7674,
+    "minimum_pp": -9.7674,
+    "minimum_hour": 10,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.90255,
+    "hour_utc": "2023-03-11 07:00:00"
+   }
+  },
+  "majors_sold_leg": {
+   "joint_hours": 1437,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -7.1229,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.696,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.7268,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.082,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.0556,
+    "value_at_plus_10_pp": -11.3732,
+    "minimum_pp": -12.0011,
+    "minimum_hour": 15,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.88054,
+    "hour_utc": "2023-03-11 12:00:00"
+   }
+  },
+  "median_ratio": {
+   "joint_hours": 1440,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -7.058,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.132,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.033898,
+     "fdic_backstop": 0.033898
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.6637,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.0502,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.033898,
+     "fdic_backstop": 0.033898
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.116,
+    "value_at_plus_10_pp": -11.252,
+    "minimum_pp": -11.252,
+    "minimum_hour": 10,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.88864,
+    "hour_utc": "2023-03-11 07:00:00"
+   }
+  },
+  "majors_bought_leg_same_trades": {
+   "joint_hours": 1437,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.2522,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.0123,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.0524,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 2.8615,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.0224,
+    "value_at_plus_10_pp": -9.7572,
+    "minimum_pp": -9.7572,
+    "minimum_hour": 10,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.90265,
+    "hour_utc": "2023-03-11 07:00:00"
+   }
+  },
+  "majors_sold_leg_no_minimum": {
+   "joint_hours": 1437,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -7.1229,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.696,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.7268,
+     "abs_rank": 1,
+     "n_same_hour_dates": 58,
+     "two_sided_rank_p": 0.017241379310344827
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.082,
+     "abs_rank": 1,
+     "n_same_hour_dates": 57,
+     "two_sided_rank_p": 0.017543859649122806
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.034483,
+     "fdic_backstop": 0.034483
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.0556,
+    "value_at_plus_10_pp": -11.3732,
+    "minimum_pp": -12.0011,
+    "minimum_hour": 15,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.88054,
+    "hour_utc": "2023-03-11 12:00:00"
+   }
+  },
+  "median_ratio_no_minimum": {
+   "joint_hours": 1440,
+   "usdc_usdt_spread": {
+    "circle_quantified_exposure": {
+     "effect_pp": -7.058,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.132,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.033898,
+     "fdic_backstop": 0.033898
+    }
+   },
+   "usdc_only": {
+    "circle_quantified_exposure": {
+     "effect_pp": -6.6637,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "fdic_backstop": {
+     "effect_pp": 3.0502,
+     "abs_rank": 1,
+     "n_same_hour_dates": 59,
+     "two_sided_rank_p": 0.01694915254237288
+    },
+    "holm_adjusted_p": {
+     "circle_quantified_exposure": 0.033898,
+     "fdic_backstop": 0.033898
+    }
+   },
+   "event_path": {
+    "hour_minus_1_depeg_pp": 0.116,
+    "value_at_plus_10_pp": -11.252,
+    "minimum_pp": -11.252,
+    "minimum_hour": 10,
+    "hours_with_values": 73
+   },
+   "usdc_hourly_low_mar10_13": {
+    "price": 0.88864,
+    "hour_utc": "2023-03-11 07:00:00"
+   }
+  }
+ },
+ "committed_reproduces_printed": {
+  "trough_minus_9_7674": true,
+  "disclosure_minus_6_2523_rank_1_of_58": true,
+  "backstop_plus_3_0088_rank_1_of_57": true
+ },
+ "valuation_legs": {
+  "USDC": {
+   "trades_priced_both_legs": 101920,
+   "share_of_trades": {
+    "bought_only": 0.7881,
+    "sold_only": 0.0026,
+    "both": 0.2093,
+    "neither": 0.0
+   },
+   "share_of_amount_usd": {
+    "bought_only": 0.8216,
+    "sold_only": 0.0035,
+    "both": 0.1749,
+    "neither": 0.0
+   }
+  },
+  "USDT": {
+   "trades_priced_both_legs": 97528,
+   "share_of_trades": {
+    "bought_only": 0.7301,
+    "sold_only": 0.0033,
+    "both": 0.2665,
+    "neither": 0.0
+   },
+   "share_of_amount_usd": {
+    "bought_only": 0.7738,
+    "sold_only": 0.0043,
+    "both": 0.2219,
+    "neither": 0.0
+   }
+  },
+  "DAI": {
+   "trades_priced_both_legs": 23769,
+   "share_of_trades": {
+    "bought_only": 0.7763,
+    "sold_only": 0.0034,
+    "both": 0.2202,
+    "neither": 0.0
+   },
+   "share_of_amount_usd": {
+    "bought_only": 0.8137,
+    "sold_only": 0.0041,
+    "both": 0.1822,
+    "neither": 0.0
+   }
+  },
+  "period": "UTC days 2023-03-10 to 2023-03-13, trades whose bought and sold tokens both have a Dune minute price"
+ },
+ "minute_lows": {
+  "committed": {
+   "price": 0.890017,
+   "minute_utc": "2023-03-11 08:10",
+   "trades": 28
+  },
+  "at_least_5_trades": {
+   "majors_sold_leg": {
+    "price": 0.736864,
+    "minute_utc": "2023-03-12 16:51",
+    "trades": 5
+   },
+   "median_ratio": {
+    "price": 0.880625,
+    "minute_utc": "2023-03-11 07:37",
+    "trades": 20
+   },
+   "usdt_sold_at_par": {
+    "price": 0.805239,
+    "minute_utc": "2023-03-11 09:16",
+    "trades": 17
+   }
+  },
+  "at_least_10_trades": {
+   "majors_sold_leg": {
+    "price": 0.860469,
+    "minute_utc": "2023-03-11 05:53",
+    "trades": 13
+   },
+   "median_ratio": {
+    "price": 0.880625,
+    "minute_utc": "2023-03-11 07:37",
+    "trades": 20
+   },
+   "usdt_sold_at_par": {
+    "price": 0.805239,
+    "minute_utc": "2023-03-11 09:16",
+    "trades": 17
+   }
+  }
+ },
+ "venues": {
+  "whole_window": {
+   "uniswap_v3_share": 0.609,
+   "curve_share": 0.257,
+   "uniswap_v3_plus_curve_share": 0.866,
+   "buy_volume_usd": 66910458280.0
+  },
+  "mar10_13": {
+   "uniswap_v3_share": 0.5408,
+   "curve_share": 0.4162,
+   "uniswap_v3_plus_curve_share": 0.957,
+   "buy_volume_usd": 26226343133.0
+  },
+  "scope": "USDC, USDT and DAI buys pooled, amount_usd; mar10_13 is 2023-03-10 00:00 to 2023-03-14 00:00 UTC"
+ },
+ "coverage": {
+  "measure": "share of each token's buy volume (amount_usd) on trades whose sold token is outside the ten panel tokens and has a Dune minute price; usdt_sold: the share whose sold token is USDT",
+  "USDC": {
+   "2023-03-10": {
+    "priced_non_panel_sold_leg": 0.5383,
+    "usdt_sold": 0.3962
+   },
+   "2023-03-11": {
+    "priced_non_panel_sold_leg": 0.3138,
+    "usdt_sold": 0.4841
+   },
+   "2023-03-12": {
+    "priced_non_panel_sold_leg": 0.2487,
+    "usdt_sold": 0.5897
+   },
+   "2023-03-13": {
+    "priced_non_panel_sold_leg": 0.3157,
+    "usdt_sold": 0.5623
+   }
+  },
+  "USDT": {
+   "2023-03-10": {
+    "priced_non_panel_sold_leg": 0.0987,
+    "usdt_sold": 0.0
+   },
+   "2023-03-11": {
+    "priced_non_panel_sold_leg": 0.2204,
+    "usdt_sold": 0.0
+   },
+   "2023-03-12": {
+    "priced_non_panel_sold_leg": 0.1917,
+    "usdt_sold": 0.0
+   },
+   "2023-03-13": {
+    "priced_non_panel_sold_leg": 0.1839,
+    "usdt_sold": 0.0
+   }
+  },
+  "DAI": {
+   "2023-03-10": {
+    "priced_non_panel_sold_leg": 0.1708,
+    "usdt_sold": 0.3987
+   },
+   "2023-03-11": {
+    "priced_non_panel_sold_leg": 0.0775,
+    "usdt_sold": 0.2596
+   },
+   "2023-03-12": {
+    "priced_non_panel_sold_leg": 0.0567,
+    "usdt_sold": 0.3771
+   },
+   "2023-03-13": {
+    "priced_non_panel_sold_leg": 0.1185,
+    "usdt_sold": 0.5013
+   }
+  },
+  "usdc_mar11_13_range": [
+   0.2487,
+   0.3157
+  ]
+ }
+}

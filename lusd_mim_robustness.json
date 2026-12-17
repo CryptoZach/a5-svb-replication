@@ -1,0 +1,323 @@
+{
+ "task": "excluded-token-restored robustness for the narrow-window preferred DiD (specs F, G, H), gated on exact column D reproduction",
+ "as_of": "2026-07-10",
+ "panel": "data/svb_did_panel_hourly.csv",
+ "uniform_clean_rules": "drop USDC rows with price < 0.80; keep timestamp within +-72h of 2023-03-10 21:00 UTC, inclusive; drop rows with missing depeg_pct; the token set is the only thing varied across specs",
+ "estimator": "OLS depeg_pct ~ treated*post, no fixed effects; cluster-robust by token; p from t with df = G-1",
+ "gate_colD": {
+  "expected": {
+   "beta_2dp": -1.7,
+   "se_2dp": 0.66,
+   "p_3dp": 0.042,
+   "N": 860,
+   "G": 7
+  },
+  "observed": {
+   "beta_2dp": -1.7,
+   "se_2dp": 0.66,
+   "p_3dp": 0.042,
+   "N": 860,
+   "G": 7
+  },
+  "tokens": [
+   "DAI",
+   "FRAX",
+   "GUSD",
+   "TUSD",
+   "USDC",
+   "USDP",
+   "USDT"
+  ],
+  "pass": true
+ },
+ "specs": [
+  {
+   "key": "D",
+   "label": "preferred seven (gate anchor, Table 3 column D)",
+   "did_colD": {
+    "beta": -1.6997,
+    "se": 0.6586,
+    "t": -2.581,
+    "df": 6,
+    "p_clusterT_df_Gminus1": 0.0417,
+    "N": 860,
+    "G": 7,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   }
+  },
+  {
+   "key": "F",
+   "label": "preferred + LUSD (G = 8)",
+   "did_colD": {
+    "beta": -2.0511,
+    "se": 0.6521,
+    "t": -3.145,
+    "df": 7,
+    "p_clusterT_df_Gminus1": 0.0163,
+    "N": 996,
+    "G": 8,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   }
+  },
+  {
+   "key": "G",
+   "label": "preferred + LUSD + MIM (G = 9)",
+   "did_colD": {
+    "beta": -1.7762,
+    "se": 0.6611,
+    "t": -2.687,
+    "df": 8,
+    "p_clusterT_df_Gminus1": 0.0276,
+    "N": 1062,
+    "G": 9,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "MIM",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   }
+  },
+  {
+   "key": "H",
+   "label": "all ten tokens: preferred + LUSD + MIM + BUSD (G = 10)",
+   "did_colD": {
+    "beta": -3.9012,
+    "se": 2.1611,
+    "t": -1.805,
+    "df": 9,
+    "p_clusterT_df_Gminus1": 0.1045,
+    "N": 1199,
+    "G": 10,
+    "tokens": [
+     "BUSD",
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "MIM",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   }
+  }
+ ],
+ "lusd_artifact_hour": {
+  "timestamp_utc": "2023-02-15 21:00:00",
+  "present_in_raw_panel": true,
+  "raw_panel_price": 45.5763,
+  "raw_panel_hours_from_event": -552,
+  "window_lo": "2023-03-07 21:00:00",
+  "window_hi": "2023-03-13 21:00:00",
+  "in_narrow_window": false,
+  "lusd_rows_in_window_at_artifact_ts": 0,
+  "lusd_max_price_in_window": 1.48,
+  "lusd_max_abs_depeg_in_window_pp": 47.997
+ },
+ "narrow_window_token_rows": {
+  "BUSD": 137,
+  "DAI": 145,
+  "FRAX": 145,
+  "GUSD": 86,
+  "LUSD": 136,
+  "MIM": 66,
+  "TUSD": 105,
+  "USDC": 145,
+  "USDP": 89,
+  "USDT": 145
+ },
+ "restored_token_narrow_window_depeg_pp": {
+  "LUSD": {
+   "n": 136,
+   "mean_pp": 1.104,
+   "min_pp": -2.443,
+   "max_pp": 47.997,
+   "pre_mean_pp": 0.689,
+   "post_mean_pp": 1.462
+  },
+  "MIM": {
+   "n": 66,
+   "mean_pp": -3.727,
+   "min_pp": -38.018,
+   "max_pp": -0.158,
+   "pre_mean_pp": -0.724,
+   "post_mean_pp": -5.333
+  },
+  "BUSD": {
+   "n": 137,
+   "mean_pp": 8.569,
+   "min_pp": -2.737,
+   "max_pp": 1155.673,
+   "pre_mean_pp": 0.0,
+   "post_mean_pp": 16.082
+  }
+ },
+ "artifact_screen_rule": "added 2026-12-17: drop any row with |depeg_pct| > 20 (hourly VWAP more than 20 percent from par), every token, as in control_peg_contagion.py section 11; otherwise the same sample and estimator as specs",
+ "specs_artifact_screen": [
+  {
+   "key": "D",
+   "label": "preferred seven, artifact screen",
+   "did_colD": {
+    "beta": -1.6997,
+    "se": 0.6586,
+    "t": -2.581,
+    "df": 6,
+    "p_clusterT_df_Gminus1": 0.0417,
+    "N": 860,
+    "G": 7,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "rows_removed": 0,
+   "removed": []
+  },
+  {
+   "key": "F",
+   "label": "preferred + LUSD (G = 8), artifact screen",
+   "did_colD": {
+    "beta": -1.9512,
+    "se": 0.6067,
+    "t": -3.216,
+    "df": 7,
+    "p_clusterT_df_Gminus1": 0.0147,
+    "N": 995,
+    "G": 8,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "rows_removed": 1,
+   "removed": [
+    {
+     "token": "LUSD",
+     "hours_from_event": 11,
+     "price": 1.48,
+     "depeg_pct": 47.997
+    }
+   ]
+  },
+  {
+   "key": "G",
+   "label": "preferred + LUSD + MIM (G = 9), artifact screen",
+   "did_colD": {
+    "beta": -1.7516,
+    "se": 0.593,
+    "t": -2.954,
+    "df": 8,
+    "p_clusterT_df_Gminus1": 0.0183,
+    "N": 1060,
+    "G": 9,
+    "tokens": [
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "MIM",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "rows_removed": 2,
+   "removed": [
+    {
+     "token": "LUSD",
+     "hours_from_event": 11,
+     "price": 1.48,
+     "depeg_pct": 47.997
+    },
+    {
+     "token": "MIM",
+     "hours_from_event": 7,
+     "price": 0.6198,
+     "depeg_pct": -38.018
+    }
+   ]
+  },
+  {
+   "key": "H",
+   "label": "all ten tokens (G = 10), artifact screen",
+   "did_colD": {
+    "beta": -1.9835,
+    "se": 0.5644,
+    "t": -3.514,
+    "df": 9,
+    "p_clusterT_df_Gminus1": 0.0066,
+    "N": 1196,
+    "G": 10,
+    "tokens": [
+     "BUSD",
+     "DAI",
+     "FRAX",
+     "GUSD",
+     "LUSD",
+     "MIM",
+     "TUSD",
+     "USDC",
+     "USDP",
+     "USDT"
+    ]
+   },
+   "rows_removed": 3,
+   "removed": [
+    {
+     "token": "BUSD",
+     "hours_from_event": 28,
+     "price": 12.5567,
+     "depeg_pct": 1155.673
+    },
+    {
+     "token": "LUSD",
+     "hours_from_event": 11,
+     "price": 1.48,
+     "depeg_pct": 47.997
+    },
+    {
+     "token": "MIM",
+     "hours_from_event": 7,
+     "price": 0.6198,
+     "depeg_pct": -38.018
+    }
+   ]
+  }
+ ]
+}

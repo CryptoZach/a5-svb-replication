@@ -1,0 +1,9 @@
+Gate,Estimate,P_value,Status
+G1: Pre-event |mean| (event study),0.0296 pp abs,visual,PASS
+G2: Main DiD (full TWFE),-1.4634 pp,0.1625,FAIL
+G2: Narrow window OLS,-4.0792 pp,0.1460,MARGINAL
+G2: USDC vs USDT only,-3.6376 pp,0.0000,PASS 5%
+G3a: Placebo Feb 17,-2.4772 pp,0.3225,PASS
+G3b: Placebo Silvergate,-0.0526 pp,0.3004,PASS
+G4: Dose-response (|depeg|),-1.0187 pp/unit,0.7444,CHECK
+G5: CLII x Post (full panel),not reported,N/A,"cross-sectional scope and temporal validity preclude causal interpretation; deferred to Paper 2"
